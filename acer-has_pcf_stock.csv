@@ -1,2 +1,3 @@
 pcf_id,ingram_part,description,vendor_name,vendor_part,customer_price,available_qty,category,subcategory,api_status,mayorista,lista,stock_pcf,stock_raw,nombre_pcf,precio_normal,precio_oferta,ficha_vacia,stock_detail,error,catalog_provider,solotodo_id,pcf_price,min_price,mode_price,mean_price
+58165,PNR-1095,AL15-410P-R9ND-3,Acer,NX.X0RAL.007.3,479000.0,212,Equipos,Hardware,ok,True,0,100,+100,"Notebook, Aspire Lite 15, AMD Ryzen 5 3500U, 15.6"" FHD, 16GB RAM, 512GB SSD, Windows 11 Home, Plata, NX.X0RAL.007.3",0,0,False,{},,acer,404374,,596540,,637840
 58899,SSD-0196,SSD 128GB TWSC TE3420F128,nan,KN.12800.002X,14522.0,44,Repuestos,Hardware,ok,True,0,30,+30,SSD 128GB TWSC TE3420F128,0,0,True,{},,acer,,,,,
