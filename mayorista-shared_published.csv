@@ -1,8 +1,8 @@
 pcf_id,ingram_part,description,vendor_name,vendor_part,customer_price,available_qty,category,subcategory,api_status,mayorista,lista,stock_pcf,stock_raw,nombre_pcf,precio_normal,precio_oferta,ficha_vacia,stock_detail,error,catalog_provider
 32854,1864239.0,CARTUCHO TINTA HP 950XL NEGRO 2300 PÃG,Hp,CN045AL,58.12,20.0,Suministros y Medios,Suministros Inyección de Tinta,ok,True,1,30,+30,Cartucho de Tinta Original HP 950 XL Negro ,0,0,False,{},,intcomex
-17102,2686054.0,CARTUCHO DE TINTA LC505M MAGENTA,Brother,LC505M,9.0,1.0,Suministros y Medios,Suministros Fax/Fotocopiadoras,ok,True,1,30,+30,Cartucho de Tinta Original Brother  LC505 Magenta,0,0,False,{},,intcomex
 17100,2686056.0,CARTUCHO DE TINTA LC509BK NEGRO,Brother,LC509BK,9.72,5.0,Suministros y Medios,Suministros Fax/Fotocopiadoras,ok,True,1,24,24,Cartucho de Tinta Original Brother  LC509 Negro,0,0,False,{},,intcomex
 17103,2686055.0,CARTUCHO DE TINTA LC505Y AMARILLO,Brother,LC505Y,9.0,1.0,Suministros y Medios,Suministros Fax/Fotocopiadoras,ok,True,1,30,+30,Cartucho de Tinta Original Brother  LC505 Amarillo,0,0,False,{},,intcomex
+17102,2686054.0,CARTUCHO DE TINTA LC505M MAGENTA,Brother,LC505M,9.0,1.0,Suministros y Medios,Suministros Fax/Fotocopiadoras,ok,True,1,30,+30,Cartucho de Tinta Original Brother  LC505 Magenta,0,0,False,{},,intcomex
 56099,2842835.0,WT425 - BLACK WIRELESS OPTICAL MOUSE,Asus,90XB0280-BMU000,15.69,359.0,Dispositivos de Entrada,Mouse,ok,True,1,50,+50,Mouse Inalámbrico WT425 - Negro,0,0,False,{},,intcomex
 51747,3238566.0,ThinkPad 15.6 Basic Backpack,Lenovo,4X40K09936,14.67,1200.0,Computadores Servidores y Notebooks,Bolsos y Mochilas p/Notebooks,ok,True,1,50,+50,"Mochila ThinkPad 15,6"" Negra",0,0,False,{},,intcomex
 32651,3348482.0,TINTA T748XXL420-AL AMARILLO 7K PAG,Epson,T748XXL420-AL,53.21,224.0,Suministros y Medios,Suministros Inyección de Tinta,ok,True,1,50,+50,Cartucho de Tinta Original Epson T748XXL420-AL Amarillo,0,0,False,{},,intcomex
