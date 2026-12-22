@@ -468,7 +468,7 @@
                 </div>
             </div>
             <div style="display: flex; align-items: center; gap: 1rem; flex-wrap: wrap;">
-                <div class="timestamp">21/12/2026 18:47:58 Chile</div>
+                <div class="timestamp">22/12/2026 09:23:58 Chile</div>
                 <a href="acer-report.xlsx" target="_blank" class="download-btn">⬇ Descargar Excel</a>
                 <a href="acer-publish_ready.csv" target="_blank" class="download-btn" style="background:#fef3c7;color:#92400e;">📊 CSV Publicados</a>
                 <a href="acer-need_creation.csv" target="_blank" class="download-btn" style="background:#fef3c7;color:#92400e;">📊 CSV por Crear</a>
@@ -545,7 +545,7 @@
                 <div class="stat-label">ID No Existe y Requieren Creacion</div>
             </div>
             <div class="stat-card clickable" onclick="switchTab('duplicates')">
-                <div class="stat-value cyan">321</div>
+                <div class="stat-value cyan">305</div>
                 <div class="stat-label">IDs Duplicados</div>
             </div>
         </div>
@@ -620,7 +620,7 @@
             <button class="tab-btn" onclick="switchTab('constock')">📊 Con Stock Acer (24)</button>
             <button class="tab-btn" onclick="switchTab('sinstock')">🚫 Sin Stock (24)</button>
             <button class="tab-btn" onclick="switchTab('total')">📋 Total (48)</button>
-            <button class="tab-btn" onclick="switchTab('duplicates')">IDs Duplicados (321)</button>
+            <button class="tab-btn" onclick="switchTab('duplicates')">IDs Duplicados (305)</button>
         </div>
 
         <!-- Tabla: IDs presentes en más de un mayorista -->
@@ -629,7 +629,7 @@
                 <div class="table-header">
                     <div>
                         <h2 class="section-title" style="border-bottom: none; margin-bottom: 0.25rem; font-size: 1.1rem;">IDs Duplicados entre Mayoristas</h2>
-                        <span class="table-badge badge-cyan">321 IDs con stock en dos o más mayoristas</span>
+                        <span class="table-badge badge-cyan">305 IDs con stock en dos o más mayoristas</span>
                     </div>
                     <input type="text" class="search-input" placeholder="Buscar ID PCF o SKU..." oninput="filterTable('table-duplicates', this.value)">
                 </div>
@@ -664,22 +664,6 @@
             <td><code>Q2612A</code></td>
             <td class="num-cell" data-sort="103.1">$ 103</td>
             <td class="num-cell" data-sort="10.0">10</td>
-            <td><code></code></td>
-            <td><code></code></td>
-            <td class="num-cell" data-sort="0"><span style="color: var(--text-muted);">—</span></td>
-            <td class="num-cell" data-sort="0"><span style="color: var(--text-muted);">—</span></td>
-        </tr><tr>
-            <td><a href="https://www.pcfactory.cl/producto/1416" target="_blank" style="color: var(--accent-blue); text-decoration: none;">1416</a></td>
-            <td class="num-cell" data-sort="76591.0">$ 76.591</td>
-            <td class="num-cell" data-sort="0">0</td>
-            <td><code>1004262</code></td>
-            <td><code>CB435A</code></td>
-            <td class="num-cell" data-sort="81.48">$ 81</td>
-            <td class="num-cell" data-sort="44.0">44</td>
-            <td><code></code></td>
-            <td><code>CB435A</code></td>
-            <td class="num-cell" data-sort="89.7">$ 89</td>
-            <td class="num-cell" data-sort="8.0">8</td>
             <td><code></code></td>
             <td><code></code></td>
             <td class="num-cell" data-sort="0"><span style="color: var(--text-muted);">—</span></td>
@@ -758,8 +742,8 @@
             <td class="num-cell" data-sort="46.0">46</td>
             <td><code></code></td>
             <td><code>CZ113AL</code></td>
-            <td class="num-cell" data-sort="11.9">$ 11</td>
-            <td class="num-cell" data-sort="5.0">5</td>
+            <td class="num-cell" data-sort="12.0">$ 12</td>
+            <td class="num-cell" data-sort="3.0">3</td>
             <td><code></code></td>
             <td><code></code></td>
             <td class="num-cell" data-sort="0"><span style="color: var(--text-muted);">—</span></td>
@@ -791,7 +775,7 @@
             <td><code></code></td>
             <td><code>CZ114AL</code></td>
             <td class="num-cell" data-sort="11.7">$ 11</td>
-            <td class="num-cell" data-sort="2.0">2</td>
+            <td class="num-cell" data-sort="1.0">1</td>
             <td><code></code></td>
             <td><code></code></td>
             <td class="num-cell" data-sort="0"><span style="color: var(--text-muted);">—</span></td>
@@ -807,7 +791,7 @@
             <td><code></code></td>
             <td><code>CZ116AL</code></td>
             <td class="num-cell" data-sort="11.5">$ 11</td>
-            <td class="num-cell" data-sort="3.0">3</td>
+            <td class="num-cell" data-sort="1.0">1</td>
             <td><code></code></td>
             <td><code></code></td>
             <td class="num-cell" data-sort="0"><span style="color: var(--text-muted);">—</span></td>
@@ -831,11 +815,11 @@
         </tr><tr>
             <td><a href="https://www.pcfactory.cl/producto/12548" target="_blank" style="color: var(--accent-blue); text-decoration: none;">12548</a></td>
             <td class="num-cell" data-sort="25254.0">$ 25.254</td>
-            <td class="num-cell" data-sort="0">0</td>
+            <td class="num-cell" data-sort="-1.0">-1</td>
             <td><code>2035426</code></td>
             <td><code>CZ105AL</code></td>
             <td class="num-cell" data-sort="24.13">$ 24</td>
-            <td class="num-cell" data-sort="222.0">222</td>
+            <td class="num-cell" data-sort="221.0">221</td>
             <td><code></code></td>
             <td><code>CZ105AL</code></td>
             <td class="num-cell" data-sort="24.3">$ 24</td>
@@ -862,15 +846,15 @@
             <td class="num-cell" data-sort="0"><span style="color: var(--text-muted);">—</span></td>
         </tr><tr>
             <td><a href="https://www.pcfactory.cl/producto/12949" target="_blank" style="color: var(--accent-blue); text-decoration: none;">12949</a></td>
-            <td class="num-cell" data-sort="6822.0">$ 6.822</td>
-            <td class="num-cell" data-sort="-1.0">-1</td>
+            <td class="num-cell" data-sort="6764.0">$ 6.764</td>
+            <td class="num-cell" data-sort="0">0</td>
             <td><code>2342713</code></td>
             <td><code>T664120-AL</code></td>
             <td class="num-cell" data-sort="6.58">$ 6</td>
-            <td class="num-cell" data-sort="1567.0">1,567</td>
+            <td class="num-cell" data-sort="1245.0">1,245</td>
             <td><code></code></td>
             <td><code>T664120-AL</code></td>
-            <td class="num-cell" data-sort="6.5">$ 6</td>
+            <td class="num-cell" data-sort="6.6">$ 6</td>
             <td class="num-cell" data-sort="50.0">50</td>
             <td><code></code></td>
             <td><code></code></td>
@@ -883,27 +867,11 @@
             <td><code>2342715</code></td>
             <td><code>T664320-AL</code></td>
             <td class="num-cell" data-sort="6.6">$ 6</td>
-            <td class="num-cell" data-sort="159.0">159</td>
+            <td class="num-cell" data-sort="92.0">92</td>
             <td><code></code></td>
             <td><code>T664320-AL</code></td>
-            <td class="num-cell" data-sort="6.5">$ 6</td>
+            <td class="num-cell" data-sort="6.6">$ 6</td>
             <td class="num-cell" data-sort="50.0">50</td>
-            <td><code></code></td>
-            <td><code></code></td>
-            <td class="num-cell" data-sort="0"><span style="color: var(--text-muted);">—</span></td>
-            <td class="num-cell" data-sort="0"><span style="color: var(--text-muted);">—</span></td>
-        </tr><tr>
-            <td><a href="https://www.pcfactory.cl/producto/13202" target="_blank" style="color: var(--accent-blue); text-decoration: none;">13202</a></td>
-            <td class="num-cell" data-sort="9313.0">$ 9.313</td>
-            <td class="num-cell" data-sort="0">0</td>
-            <td><code>2360612</code></td>
-            <td><code>T673220-AL</code></td>
-            <td class="num-cell" data-sort="9.82">$ 9</td>
-            <td class="num-cell" data-sort="156.0">156</td>
-            <td><code></code></td>
-            <td><code>T673220-AL</code></td>
-            <td class="num-cell" data-sort="10.2">$ 10</td>
-            <td class="num-cell" data-sort="8.0">8</td>
             <td><code></code></td>
             <td><code></code></td>
             <td class="num-cell" data-sort="0"><span style="color: var(--text-muted);">—</span></td>
@@ -918,24 +886,8 @@
             <td class="num-cell" data-sort="22.0">22</td>
             <td><code></code></td>
             <td><code>T673620-AL</code></td>
-            <td class="num-cell" data-sort="10.2">$ 10</td>
-            <td class="num-cell" data-sort="24.0">24</td>
-            <td><code></code></td>
-            <td><code></code></td>
-            <td class="num-cell" data-sort="0"><span style="color: var(--text-muted);">—</span></td>
-            <td class="num-cell" data-sort="0"><span style="color: var(--text-muted);">—</span></td>
-        </tr><tr>
-            <td><a href="https://www.pcfactory.cl/producto/13205" target="_blank" style="color: var(--accent-blue); text-decoration: none;">13205</a></td>
-            <td class="num-cell" data-sort="10559.0">$ 10.559</td>
-            <td class="num-cell" data-sort="0">0</td>
-            <td><code>2360615</code></td>
-            <td><code>T673520-AL</code></td>
-            <td class="num-cell" data-sort="10.26">$ 10</td>
-            <td class="num-cell" data-sort="1.0">1</td>
-            <td><code></code></td>
-            <td><code>T673520-AL</code></td>
-            <td class="num-cell" data-sort="10.2">$ 10</td>
-            <td class="num-cell" data-sort="4.0">4</td>
+            <td class="num-cell" data-sort="10.3">$ 10</td>
+            <td class="num-cell" data-sort="14.0">14</td>
             <td><code></code></td>
             <td><code></code></td>
             <td class="num-cell" data-sort="0"><span style="color: var(--text-muted);">—</span></td>
@@ -966,7 +918,7 @@
             <td class="num-cell" data-sort="5.0">5</td>
             <td><code></code></td>
             <td><code>LC509BK</code></td>
-            <td class="num-cell" data-sort="9.8">$ 9</td>
+            <td class="num-cell" data-sort="9.9">$ 9</td>
             <td class="num-cell" data-sort="24.0">24</td>
             <td><code></code></td>
             <td><code></code></td>
@@ -998,7 +950,7 @@
             <td class="num-cell" data-sort="1.0">1</td>
             <td><code></code></td>
             <td><code>LC505Y</code></td>
-            <td class="num-cell" data-sort="9.1">$ 9</td>
+            <td class="num-cell" data-sort="9.2">$ 9</td>
             <td class="num-cell" data-sort="40.0">40</td>
             <td><code></code></td>
             <td><code></code></td>
@@ -1011,10 +963,10 @@
             <td><code>2584076</code></td>
             <td><code>T774120-AL</code></td>
             <td class="num-cell" data-sort="16.06">$ 16</td>
-            <td class="num-cell" data-sort="81.0">81</td>
+            <td class="num-cell" data-sort="76.0">76</td>
             <td><code></code></td>
             <td><code>T774120-AL</code></td>
-            <td class="num-cell" data-sort="16.2">$ 16</td>
+            <td class="num-cell" data-sort="16.3">$ 16</td>
             <td class="num-cell" data-sort="50.0">50</td>
             <td><code></code></td>
             <td><code></code></td>
@@ -1023,14 +975,14 @@
         </tr><tr>
             <td><a href="https://www.pcfactory.cl/producto/18879" target="_blank" style="color: var(--accent-blue); text-decoration: none;">18879</a></td>
             <td class="num-cell" data-sort="62500.0">$ 62.500</td>
-            <td class="num-cell" data-sort="221.0">221</td>
+            <td class="num-cell" data-sort="210.0">210</td>
             <td><code>2863102</code></td>
             <td><code>HL-1212W</code></td>
             <td class="num-cell" data-sort="63.76">$ 63</td>
             <td class="num-cell" data-sort="10.0">10</td>
             <td><code></code></td>
             <td><code>HL-1212W</code></td>
-            <td class="num-cell" data-sort="63.8">$ 63</td>
+            <td class="num-cell" data-sort="64.3">$ 64</td>
             <td class="num-cell" data-sort="16.0">16</td>
             <td><code></code></td>
             <td><code></code></td>
@@ -1039,14 +991,14 @@
         </tr><tr>
             <td><a href="https://www.pcfactory.cl/producto/19094" target="_blank" style="color: var(--accent-blue); text-decoration: none;">19094</a></td>
             <td class="num-cell" data-sort="84000.0">$ 84.000</td>
-            <td class="num-cell" data-sort="25.0">25</td>
+            <td class="num-cell" data-sort="24.0">24</td>
             <td><code>2851801</code></td>
             <td><code>DR2340</code></td>
             <td class="num-cell" data-sort="75.72">$ 75</td>
             <td class="num-cell" data-sort="118.0">118</td>
             <td><code></code></td>
             <td><code>DR2340</code></td>
-            <td class="num-cell" data-sort="75.2">$ 75</td>
+            <td class="num-cell" data-sort="75.8">$ 75</td>
             <td class="num-cell" data-sort="50.0">50</td>
             <td><code></code></td>
             <td><code></code></td>
@@ -1062,7 +1014,7 @@
             <td class="num-cell" data-sort="9.0">9</td>
             <td><code></code></td>
             <td><code>TN2340</code></td>
-            <td class="num-cell" data-sort="36.1">$ 36</td>
+            <td class="num-cell" data-sort="36.4">$ 36</td>
             <td class="num-cell" data-sort="50.0">50</td>
             <td><code></code></td>
             <td><code></code></td>
@@ -1071,14 +1023,14 @@
         </tr><tr>
             <td><a href="https://www.pcfactory.cl/producto/19096" target="_blank" style="color: var(--accent-blue); text-decoration: none;">19096</a></td>
             <td class="num-cell" data-sort="52300.0">$ 52.300</td>
-            <td class="num-cell" data-sort="28.0">28</td>
+            <td class="num-cell" data-sort="23.0">23</td>
             <td><code>2851803</code></td>
             <td><code>TN2370</code></td>
             <td class="num-cell" data-sort="53.63">$ 53</td>
             <td class="num-cell" data-sort="762.0">762</td>
             <td><code></code></td>
             <td><code>TN2370</code></td>
-            <td class="num-cell" data-sort="54.7">$ 54</td>
+            <td class="num-cell" data-sort="55.2">$ 55</td>
             <td class="num-cell" data-sort="50.0">50</td>
             <td><code></code></td>
             <td><code></code></td>
@@ -1087,31 +1039,15 @@
         </tr><tr>
             <td><a href="https://www.pcfactory.cl/producto/19839" target="_blank" style="color: var(--accent-blue); text-decoration: none;">19839</a></td>
             <td class="num-cell" data-sort="45700.0">$ 45.700</td>
-            <td class="num-cell" data-sort="154.0">154</td>
+            <td class="num-cell" data-sort="142.0">142</td>
             <td><code>2902291</code></td>
             <td><code>HL-1202</code></td>
             <td class="num-cell" data-sort="46.7">$ 46</td>
             <td class="num-cell" data-sort="105.0">105</td>
             <td><code></code></td>
             <td><code>HL-1202</code></td>
-            <td class="num-cell" data-sort="46.8">$ 46</td>
-            <td class="num-cell" data-sort="43.0">43</td>
-            <td><code></code></td>
-            <td><code></code></td>
-            <td class="num-cell" data-sort="0"><span style="color: var(--text-muted);">—</span></td>
-            <td class="num-cell" data-sort="0"><span style="color: var(--text-muted);">—</span></td>
-        </tr><tr>
-            <td><a href="https://www.pcfactory.cl/producto/19884" target="_blank" style="color: var(--accent-blue); text-decoration: none;">19884</a></td>
-            <td class="num-cell" data-sort="16345.0">$ 16.345</td>
-            <td class="num-cell" data-sort="-1.0">-1</td>
-            <td><code>2839904</code></td>
-            <td><code>K62617WW</code></td>
-            <td class="num-cell" data-sort="15.89">$ 15</td>
-            <td class="num-cell" data-sort="17.0">17</td>
-            <td><code></code></td>
-            <td><code>K62617WW</code></td>
-            <td class="num-cell" data-sort="17.4">$ 17</td>
-            <td class="num-cell" data-sort="1.0">1</td>
+            <td class="num-cell" data-sort="47.1">$ 47</td>
+            <td class="num-cell" data-sort="37.0">37</td>
             <td><code></code></td>
             <td><code></code></td>
             <td class="num-cell" data-sort="0"><span style="color: var(--text-muted);">—</span></td>
@@ -1119,14 +1055,14 @@
         </tr><tr>
             <td><a href="https://www.pcfactory.cl/producto/20551" target="_blank" style="color: var(--accent-blue); text-decoration: none;">20551</a></td>
             <td class="num-cell" data-sort="7400.0">$ 7.400</td>
-            <td class="num-cell" data-sort="442.0">442</td>
+            <td class="num-cell" data-sort="437.0">437</td>
             <td><code>3002593</code></td>
             <td><code>BT5001M</code></td>
             <td class="num-cell" data-sort="6.64">$ 6</td>
             <td class="num-cell" data-sort="541.0">541</td>
             <td><code></code></td>
             <td><code>BT5001M</code></td>
-            <td class="num-cell" data-sort="6.6">$ 6</td>
+            <td class="num-cell" data-sort="6.7">$ 6</td>
             <td class="num-cell" data-sort="50.0">50</td>
             <td><code></code></td>
             <td><code></code></td>
@@ -1139,11 +1075,11 @@
             <td><code>2895785</code></td>
             <td><code>DCP-1617NW</code></td>
             <td class="num-cell" data-sort="109.7">$ 109</td>
-            <td class="num-cell" data-sort="60.0">60</td>
+            <td class="num-cell" data-sort="52.0">52</td>
             <td><code></code></td>
             <td><code>DCP-1617NW</code></td>
-            <td class="num-cell" data-sort="109.8">$ 109</td>
-            <td class="num-cell" data-sort="35.0">35</td>
+            <td class="num-cell" data-sort="110.7">$ 110</td>
+            <td class="num-cell" data-sort="31.0">31</td>
             <td><code></code></td>
             <td><code></code></td>
             <td class="num-cell" data-sort="0"><span style="color: var(--text-muted);">—</span></td>
@@ -1171,11 +1107,11 @@
             <td><code>3065079</code></td>
             <td><code>CZ638AL</code></td>
             <td class="num-cell" data-sort="11.17">$ 11</td>
-            <td class="num-cell" data-sort="73.0">73</td>
+            <td class="num-cell" data-sort="68.0">68</td>
             <td><code></code></td>
             <td><code>CZ638AL</code></td>
             <td class="num-cell" data-sort="11.4">$ 11</td>
-            <td class="num-cell" data-sort="13.0">13</td>
+            <td class="num-cell" data-sort="11.0">11</td>
             <td><code></code></td>
             <td><code></code></td>
             <td class="num-cell" data-sort="0"><span style="color: var(--text-muted);">—</span></td>
@@ -1190,7 +1126,7 @@
             <td class="num-cell" data-sort="462.0">462</td>
             <td><code></code></td>
             <td><code>K67890WW</code></td>
-            <td class="num-cell" data-sort="25.2">$ 25</td>
+            <td class="num-cell" data-sort="25.4">$ 25</td>
             <td class="num-cell" data-sort="2.0">2</td>
             <td><code></code></td>
             <td><code></code></td>
@@ -1206,7 +1142,7 @@
             <td class="num-cell" data-sort="17.0">17</td>
             <td><code></code></td>
             <td><code>DR3460</code></td>
-            <td class="num-cell" data-sort="120.2">$ 120</td>
+            <td class="num-cell" data-sort="121.2">$ 121</td>
             <td class="num-cell" data-sort="50.0">50</td>
             <td><code></code></td>
             <td><code></code></td>
@@ -1219,10 +1155,10 @@
             <td><code>3255482</code></td>
             <td><code>TN3479</code></td>
             <td class="num-cell" data-sort="105.5">$ 105</td>
-            <td class="num-cell" data-sort="192.0">192</td>
+            <td class="num-cell" data-sort="191.0">191</td>
             <td><code></code></td>
             <td><code>TN3479</code></td>
-            <td class="num-cell" data-sort="107.4">$ 107</td>
+            <td class="num-cell" data-sort="108.3">$ 108</td>
             <td class="num-cell" data-sort="50.0">50</td>
             <td><code></code></td>
             <td><code></code></td>
@@ -1238,7 +1174,7 @@
             <td class="num-cell" data-sort="8.0">8</td>
             <td><code></code></td>
             <td><code>DK1209</code></td>
-            <td class="num-cell" data-sort="11.5">$ 11</td>
+            <td class="num-cell" data-sort="11.6">$ 11</td>
             <td class="num-cell" data-sort="50.0">50</td>
             <td><code></code></td>
             <td><code></code></td>
@@ -1251,7 +1187,7 @@
             <td><code>3338021</code></td>
             <td><code>L0S59AL</code></td>
             <td class="num-cell" data-sort="36.55">$ 36</td>
-            <td class="num-cell" data-sort="66.0">66</td>
+            <td class="num-cell" data-sort="63.0">63</td>
             <td><code></code></td>
             <td><code>L0S59AL</code></td>
             <td class="num-cell" data-sort="37.3">$ 37</td>
@@ -1302,7 +1238,7 @@
             <td class="num-cell" data-sort="13.0">13</td>
             <td><code></code></td>
             <td><code>L0R96AL</code></td>
-            <td class="num-cell" data-sort="78.4">$ 78</td>
+            <td class="num-cell" data-sort="78.3">$ 78</td>
             <td class="num-cell" data-sort="14.0">14</td>
             <td><code></code></td>
             <td><code></code></td>
@@ -1343,31 +1279,15 @@
         </tr><tr>
             <td><a href="https://www.pcfactory.cl/producto/24826" target="_blank" style="color: var(--accent-blue); text-decoration: none;">24826</a></td>
             <td class="num-cell" data-sort="29600.0">$ 29.600</td>
-            <td class="num-cell" data-sort="82.0">82</td>
+            <td class="num-cell" data-sort="81.0">81</td>
             <td><code>3511521</code></td>
             <td><code>PTH110BK</code></td>
             <td class="num-cell" data-sort="30.78">$ 30</td>
             <td class="num-cell" data-sort="73.0">73</td>
             <td><code></code></td>
             <td><code>PTH110BK</code></td>
-            <td class="num-cell" data-sort="30.2">$ 30</td>
+            <td class="num-cell" data-sort="30.4">$ 30</td>
             <td class="num-cell" data-sort="50.0">50</td>
-            <td><code></code></td>
-            <td><code></code></td>
-            <td class="num-cell" data-sort="0"><span style="color: var(--text-muted);">—</span></td>
-            <td class="num-cell" data-sort="0"><span style="color: var(--text-muted);">—</span></td>
-        </tr><tr>
-            <td><a href="https://www.pcfactory.cl/producto/24909" target="_blank" style="color: var(--accent-blue); text-decoration: none;">24909</a></td>
-            <td class="num-cell" data-sort="7716.0">$ 7.716</td>
-            <td class="num-cell" data-sort="6.0">6</td>
-            <td><code>3425687</code></td>
-            <td><code>M0H56AL</code></td>
-            <td class="num-cell" data-sort="7.9">$ 7</td>
-            <td class="num-cell" data-sort="1191.0">1,191</td>
-            <td><code></code></td>
-            <td><code>M0H56AL</code></td>
-            <td class="num-cell" data-sort="8.1">$ 8</td>
-            <td class="num-cell" data-sort="1.0">1</td>
             <td><code></code></td>
             <td><code></code></td>
             <td class="num-cell" data-sort="0"><span style="color: var(--text-muted);">—</span></td>
@@ -1382,7 +1302,7 @@
             <td class="num-cell" data-sort="37.0">37</td>
             <td><code></code></td>
             <td><code>LC3017BK</code></td>
-            <td class="num-cell" data-sort="16.4">$ 16</td>
+            <td class="num-cell" data-sort="16.6">$ 16</td>
             <td class="num-cell" data-sort="28.0">28</td>
             <td><code></code></td>
             <td><code></code></td>
@@ -1398,7 +1318,7 @@
             <td class="num-cell" data-sort="53.0">53</td>
             <td><code></code></td>
             <td><code>LC3017C</code></td>
-            <td class="num-cell" data-sort="10.9">$ 10</td>
+            <td class="num-cell" data-sort="11.0">$ 11</td>
             <td class="num-cell" data-sort="50.0">50</td>
             <td><code></code></td>
             <td><code></code></td>
@@ -1414,7 +1334,7 @@
             <td class="num-cell" data-sort="48.0">48</td>
             <td><code></code></td>
             <td><code>LC3017M</code></td>
-            <td class="num-cell" data-sort="10.9">$ 10</td>
+            <td class="num-cell" data-sort="11.0">$ 11</td>
             <td class="num-cell" data-sort="36.0">36</td>
             <td><code></code></td>
             <td><code></code></td>
@@ -1430,7 +1350,7 @@
             <td class="num-cell" data-sort="12.0">12</td>
             <td><code></code></td>
             <td><code>LC3017Y</code></td>
-            <td class="num-cell" data-sort="10.9">$ 10</td>
+            <td class="num-cell" data-sort="11.0">$ 11</td>
             <td class="num-cell" data-sort="12.0">12</td>
             <td><code></code></td>
             <td><code></code></td>
@@ -1446,7 +1366,7 @@
             <td class="num-cell" data-sort="40.0">40</td>
             <td><code></code></td>
             <td><code>LC3019BK</code></td>
-            <td class="num-cell" data-sort="28.5">$ 28</td>
+            <td class="num-cell" data-sort="28.8">$ 28</td>
             <td class="num-cell" data-sort="50.0">50</td>
             <td><code></code></td>
             <td><code></code></td>
@@ -1462,7 +1382,7 @@
             <td class="num-cell" data-sort="46.0">46</td>
             <td><code></code></td>
             <td><code>LC3019C</code></td>
-            <td class="num-cell" data-sort="17.7">$ 17</td>
+            <td class="num-cell" data-sort="17.8">$ 17</td>
             <td class="num-cell" data-sort="50.0">50</td>
             <td><code></code></td>
             <td><code></code></td>
@@ -1478,7 +1398,7 @@
             <td class="num-cell" data-sort="73.0">73</td>
             <td><code></code></td>
             <td><code>LC3019M</code></td>
-            <td class="num-cell" data-sort="17.8">$ 17</td>
+            <td class="num-cell" data-sort="17.9">$ 17</td>
             <td class="num-cell" data-sort="50.0">50</td>
             <td><code></code></td>
             <td><code></code></td>
@@ -1494,7 +1414,7 @@
             <td class="num-cell" data-sort="71.0">71</td>
             <td><code></code></td>
             <td><code>LC3019Y</code></td>
-            <td class="num-cell" data-sort="17.8">$ 17</td>
+            <td class="num-cell" data-sort="17.9">$ 17</td>
             <td class="num-cell" data-sort="50.0">50</td>
             <td><code></code></td>
             <td><code></code></td>
@@ -1558,7 +1478,7 @@
             <td class="num-cell" data-sort="224.0">224</td>
             <td><code></code></td>
             <td><code>M231</code></td>
-            <td class="num-cell" data-sort="6.7">$ 6</td>
+            <td class="num-cell" data-sort="6.8">$ 6</td>
             <td class="num-cell" data-sort="50.0">50</td>
             <td><code></code></td>
             <td><code></code></td>
@@ -1574,7 +1494,7 @@
             <td class="num-cell" data-sort="14.0">14</td>
             <td><code></code></td>
             <td><code>PTH110</code></td>
-            <td class="num-cell" data-sort="28.6">$ 28</td>
+            <td class="num-cell" data-sort="30.4">$ 30</td>
             <td class="num-cell" data-sort="6.0">6</td>
             <td><code></code></td>
             <td><code></code></td>
@@ -1583,11 +1503,11 @@
         </tr><tr>
             <td><a href="https://www.pcfactory.cl/producto/29652" target="_blank" style="color: var(--accent-blue); text-decoration: none;">29652</a></td>
             <td class="num-cell" data-sort="7331.0">$ 7.331</td>
-            <td class="num-cell" data-sort="477.0">477</td>
+            <td class="num-cell" data-sort="471.0">471</td>
             <td><code>4202399</code></td>
             <td><code>T504120-AL</code></td>
             <td class="num-cell" data-sort="7.22">$ 7</td>
-            <td class="num-cell" data-sort="3482.0">3,482</td>
+            <td class="num-cell" data-sort="3268.0">3,268</td>
             <td><code></code></td>
             <td><code>T504120-AL</code></td>
             <td class="num-cell" data-sort="7.3">$ 7</td>
@@ -1599,14 +1519,14 @@
         </tr><tr>
             <td><a href="https://www.pcfactory.cl/producto/29653" target="_blank" style="color: var(--accent-blue); text-decoration: none;">29653</a></td>
             <td class="num-cell" data-sort="6410.0">$ 6.410</td>
-            <td class="num-cell" data-sort="49.0">49</td>
+            <td class="num-cell" data-sort="47.0">47</td>
             <td><code>4202400</code></td>
             <td><code>T504220-AL</code></td>
             <td class="num-cell" data-sort="6.5">$ 6</td>
-            <td class="num-cell" data-sort="2680.0">2,680</td>
+            <td class="num-cell" data-sort="2474.0">2,474</td>
             <td><code></code></td>
             <td><code>T504220-AL</code></td>
-            <td class="num-cell" data-sort="6.5">$ 6</td>
+            <td class="num-cell" data-sort="6.6">$ 6</td>
             <td class="num-cell" data-sort="50.0">50</td>
             <td><code></code></td>
             <td><code></code></td>
@@ -1615,14 +1535,14 @@
         </tr><tr>
             <td><a href="https://www.pcfactory.cl/producto/29654" target="_blank" style="color: var(--accent-blue); text-decoration: none;">29654</a></td>
             <td class="num-cell" data-sort="6410.0">$ 6.410</td>
-            <td class="num-cell" data-sort="29.0">29</td>
+            <td class="num-cell" data-sort="26.0">26</td>
             <td><code>4202401</code></td>
             <td><code>T504320-AL</code></td>
             <td class="num-cell" data-sort="6.5">$ 6</td>
-            <td class="num-cell" data-sort="2626.0">2,626</td>
+            <td class="num-cell" data-sort="2380.0">2,380</td>
             <td><code></code></td>
             <td><code>T504320-AL</code></td>
-            <td class="num-cell" data-sort="6.5">$ 6</td>
+            <td class="num-cell" data-sort="6.6">$ 6</td>
             <td class="num-cell" data-sort="50.0">50</td>
             <td><code></code></td>
             <td><code></code></td>
@@ -1631,14 +1551,14 @@
         </tr><tr>
             <td><a href="https://www.pcfactory.cl/producto/29655" target="_blank" style="color: var(--accent-blue); text-decoration: none;">29655</a></td>
             <td class="num-cell" data-sort="6410.0">$ 6.410</td>
-            <td class="num-cell" data-sort="61.0">61</td>
+            <td class="num-cell" data-sort="59.0">59</td>
             <td><code>4202402</code></td>
             <td><code>T504420-AL</code></td>
             <td class="num-cell" data-sort="6.51">$ 6</td>
-            <td class="num-cell" data-sort="2252.0">2,252</td>
+            <td class="num-cell" data-sort="2033.0">2,033</td>
             <td><code></code></td>
             <td><code>T504420-AL</code></td>
-            <td class="num-cell" data-sort="6.5">$ 6</td>
+            <td class="num-cell" data-sort="6.6">$ 6</td>
             <td class="num-cell" data-sort="50.0">50</td>
             <td><code></code></td>
             <td><code></code></td>
@@ -1670,7 +1590,7 @@
             <td class="num-cell" data-sort="1.0">1</td>
             <td><code></code></td>
             <td><code>TN213C</code></td>
-            <td class="num-cell" data-sort="53.5">$ 53</td>
+            <td class="num-cell" data-sort="53.9">$ 53</td>
             <td class="num-cell" data-sort="26.0">26</td>
             <td><code></code></td>
             <td><code></code></td>
@@ -1686,7 +1606,7 @@
             <td class="num-cell" data-sort="55.0">55</td>
             <td><code></code></td>
             <td><code>TN213Y</code></td>
-            <td class="num-cell" data-sort="53.5">$ 53</td>
+            <td class="num-cell" data-sort="53.9">$ 53</td>
             <td class="num-cell" data-sort="32.0">32</td>
             <td><code></code></td>
             <td><code></code></td>
@@ -1694,15 +1614,15 @@
             <td class="num-cell" data-sort="0"><span style="color: var(--text-muted);">—</span></td>
         </tr><tr>
             <td><a href="https://www.pcfactory.cl/producto/31614" target="_blank" style="color: var(--accent-blue); text-decoration: none;">31614</a></td>
-            <td class="num-cell" data-sort="65897.0">$ 65.897</td>
-            <td class="num-cell" data-sort="-2.0">-2</td>
+            <td class="num-cell" data-sort="65955.0">$ 65.955</td>
+            <td class="num-cell" data-sort="0">0</td>
             <td><code>4373233</code></td>
             <td><code>TN217BK</code></td>
             <td class="num-cell" data-sort="64.1">$ 64</td>
             <td class="num-cell" data-sort="37.0">37</td>
             <td><code></code></td>
             <td><code>TN217BK</code></td>
-            <td class="num-cell" data-sort="64.2">$ 64</td>
+            <td class="num-cell" data-sort="64.7">$ 64</td>
             <td class="num-cell" data-sort="50.0">50</td>
             <td><code></code></td>
             <td><code></code></td>
@@ -1710,15 +1630,15 @@
             <td class="num-cell" data-sort="0"><span style="color: var(--text-muted);">—</span></td>
         </tr><tr>
             <td><a href="https://www.pcfactory.cl/producto/31615" target="_blank" style="color: var(--accent-blue); text-decoration: none;">31615</a></td>
-            <td class="num-cell" data-sort="68358.0">$ 68.358</td>
-            <td class="num-cell" data-sort="-1.0">-1</td>
+            <td class="num-cell" data-sort="71704.0">$ 71.704</td>
+            <td class="num-cell" data-sort="1.0">1</td>
             <td><code>4373234</code></td>
             <td><code>TN217C</code></td>
             <td class="num-cell" data-sort="69.69">$ 69</td>
             <td class="num-cell" data-sort="18.0">18</td>
             <td><code></code></td>
             <td><code>TN217C</code></td>
-            <td class="num-cell" data-sort="69.7">$ 69</td>
+            <td class="num-cell" data-sort="70.3">$ 70</td>
             <td class="num-cell" data-sort="50.0">50</td>
             <td><code></code></td>
             <td><code></code></td>
@@ -1726,16 +1646,16 @@
             <td class="num-cell" data-sort="0"><span style="color: var(--text-muted);">—</span></td>
         </tr><tr>
             <td><a href="https://www.pcfactory.cl/producto/31617" target="_blank" style="color: var(--accent-blue); text-decoration: none;">31617</a></td>
-            <td class="num-cell" data-sort="68389.0">$ 68.389</td>
-            <td class="num-cell" data-sort="-1.0">-1</td>
+            <td class="num-cell" data-sort="71520.0">$ 71.520</td>
+            <td class="num-cell" data-sort="1.0">1</td>
             <td><code>4373236</code></td>
             <td><code>TN217Y</code></td>
             <td class="num-cell" data-sort="69.52">$ 69</td>
             <td class="num-cell" data-sort="20.0">20</td>
             <td><code></code></td>
             <td><code>TN217Y</code></td>
-            <td class="num-cell" data-sort="69.9">$ 69</td>
-            <td class="num-cell" data-sort="46.0">46</td>
+            <td class="num-cell" data-sort="70.5">$ 70</td>
+            <td class="num-cell" data-sort="45.0">45</td>
             <td><code></code></td>
             <td><code></code></td>
             <td class="num-cell" data-sort="0"><span style="color: var(--text-muted);">—</span></td>
@@ -1743,14 +1663,14 @@
         </tr><tr>
             <td><a href="https://www.pcfactory.cl/producto/31645" target="_blank" style="color: var(--accent-blue); text-decoration: none;">31645</a></td>
             <td class="num-cell" data-sort="6597.0">$ 6.597</td>
-            <td class="num-cell" data-sort="1.158">1.16</td>
+            <td class="num-cell" data-sort="1.144">1.14</td>
             <td><code>4354416</code></td>
             <td><code>T544120-AL</code></td>
             <td class="num-cell" data-sort="6.55">$ 6</td>
-            <td class="num-cell" data-sort="10018.0">10,018</td>
+            <td class="num-cell" data-sort="9115.0">9,115</td>
             <td><code></code></td>
             <td><code>T544120-AL</code></td>
-            <td class="num-cell" data-sort="6.5">$ 6</td>
+            <td class="num-cell" data-sort="6.6">$ 6</td>
             <td class="num-cell" data-sort="50.0">50</td>
             <td><code></code></td>
             <td><code></code></td>
@@ -1759,14 +1679,14 @@
         </tr><tr>
             <td><a href="https://www.pcfactory.cl/producto/31646" target="_blank" style="color: var(--accent-blue); text-decoration: none;">31646</a></td>
             <td class="num-cell" data-sort="6597.0">$ 6.597</td>
-            <td class="num-cell" data-sort="222.0">222</td>
+            <td class="num-cell" data-sort="221.0">221</td>
             <td><code>4354417</code></td>
             <td><code>T544220-AL</code></td>
             <td class="num-cell" data-sort="6.49">$ 6</td>
-            <td class="num-cell" data-sort="3204.0">3,204</td>
+            <td class="num-cell" data-sort="3147.0">3,147</td>
             <td><code></code></td>
             <td><code>T544220-AL</code></td>
-            <td class="num-cell" data-sort="6.5">$ 6</td>
+            <td class="num-cell" data-sort="6.6">$ 6</td>
             <td class="num-cell" data-sort="50.0">50</td>
             <td><code></code></td>
             <td><code></code></td>
@@ -1775,14 +1695,14 @@
         </tr><tr>
             <td><a href="https://www.pcfactory.cl/producto/31647" target="_blank" style="color: var(--accent-blue); text-decoration: none;">31647</a></td>
             <td class="num-cell" data-sort="6597.0">$ 6.597</td>
-            <td class="num-cell" data-sort="175.0">175</td>
+            <td class="num-cell" data-sort="169.0">169</td>
             <td><code>4354418</code></td>
             <td><code>T544320-AL</code></td>
             <td class="num-cell" data-sort="6.49">$ 6</td>
-            <td class="num-cell" data-sort="1955.0">1,955</td>
+            <td class="num-cell" data-sort="1827.0">1,827</td>
             <td><code></code></td>
             <td><code>T544320-AL</code></td>
-            <td class="num-cell" data-sort="6.5">$ 6</td>
+            <td class="num-cell" data-sort="6.6">$ 6</td>
             <td class="num-cell" data-sort="50.0">50</td>
             <td><code></code></td>
             <td><code></code></td>
@@ -1791,14 +1711,14 @@
         </tr><tr>
             <td><a href="https://www.pcfactory.cl/producto/31648" target="_blank" style="color: var(--accent-blue); text-decoration: none;">31648</a></td>
             <td class="num-cell" data-sort="6597.0">$ 6.597</td>
-            <td class="num-cell" data-sort="188.0">188</td>
+            <td class="num-cell" data-sort="185.0">185</td>
             <td><code>4354419</code></td>
             <td><code>T544420-AL</code></td>
             <td class="num-cell" data-sort="6.48">$ 6</td>
-            <td class="num-cell" data-sort="2786.0">2,786</td>
+            <td class="num-cell" data-sort="2607.0">2,607</td>
             <td><code></code></td>
             <td><code>T544420-AL</code></td>
-            <td class="num-cell" data-sort="6.5">$ 6</td>
+            <td class="num-cell" data-sort="6.6">$ 6</td>
             <td class="num-cell" data-sort="50.0">50</td>
             <td><code></code></td>
             <td><code></code></td>
@@ -1806,16 +1726,16 @@
             <td class="num-cell" data-sort="0"><span style="color: var(--text-muted);">—</span></td>
         </tr><tr>
             <td><a href="https://www.pcfactory.cl/producto/32648" target="_blank" style="color: var(--accent-blue); text-decoration: none;">32648</a></td>
-            <td class="num-cell" data-sort="43179.0">$ 43.179</td>
-            <td class="num-cell" data-sort="-2.0">-2</td>
+            <td class="num-cell" data-sort="43190.0">$ 43.190</td>
+            <td class="num-cell" data-sort="0">0</td>
             <td><code>3348479</code></td>
             <td><code>T748XXL120-AL</code></td>
             <td class="num-cell" data-sort="41.97">$ 41</td>
             <td class="num-cell" data-sort="87.0">87</td>
             <td><code></code></td>
             <td><code>T748XXL120-AL</code></td>
-            <td class="num-cell" data-sort="41.3">$ 41</td>
-            <td class="num-cell" data-sort="23.0">23</td>
+            <td class="num-cell" data-sort="41.6">$ 41</td>
+            <td class="num-cell" data-sort="19.0">19</td>
             <td><code></code></td>
             <td><code></code></td>
             <td class="num-cell" data-sort="0"><span style="color: var(--text-muted);">—</span></td>
@@ -1830,8 +1750,8 @@
             <td class="num-cell" data-sort="224.0">224</td>
             <td><code></code></td>
             <td><code>T748XXL420-AL</code></td>
-            <td class="num-cell" data-sort="52.3">$ 52</td>
-            <td class="num-cell" data-sort="50.0">50</td>
+            <td class="num-cell" data-sort="52.7">$ 52</td>
+            <td class="num-cell" data-sort="49.0">49</td>
             <td><code></code></td>
             <td><code></code></td>
             <td class="num-cell" data-sort="0"><span style="color: var(--text-muted);">—</span></td>
@@ -1846,7 +1766,7 @@
             <td class="num-cell" data-sort="83.0">83</td>
             <td><code></code></td>
             <td><code>TN3499</code></td>
-            <td class="num-cell" data-sort="136.0">$ 136</td>
+            <td class="num-cell" data-sort="137.1">$ 137</td>
             <td class="num-cell" data-sort="50.0">50</td>
             <td><code></code></td>
             <td><code></code></td>
@@ -1939,7 +1859,7 @@
             <td><code>3338025</code></td>
             <td><code>L0S68AL</code></td>
             <td class="num-cell" data-sort="43.63">$ 43</td>
-            <td class="num-cell" data-sort="19.0">19</td>
+            <td class="num-cell" data-sort="17.0">17</td>
             <td><code></code></td>
             <td><code>L0S68AL</code></td>
             <td class="num-cell" data-sort="48.5">$ 48</td>
@@ -1955,7 +1875,7 @@
             <td><code>3338023</code></td>
             <td><code>L0S65AL</code></td>
             <td class="num-cell" data-sort="43.48">$ 43</td>
-            <td class="num-cell" data-sort="93.0">93</td>
+            <td class="num-cell" data-sort="91.0">91</td>
             <td><code></code></td>
             <td><code>L0S65AL</code></td>
             <td class="num-cell" data-sort="48.7">$ 48</td>
@@ -1974,7 +1894,7 @@
             <td class="num-cell" data-sort="134.0">134</td>
             <td><code></code></td>
             <td><code>K65035AM</code></td>
-            <td class="num-cell" data-sort="16.3">$ 16</td>
+            <td class="num-cell" data-sort="16.4">$ 16</td>
             <td class="num-cell" data-sort="50.0">50</td>
             <td><code></code></td>
             <td><code></code></td>
@@ -1990,7 +1910,7 @@
             <td class="num-cell" data-sort="57.0">57</td>
             <td><code></code></td>
             <td><code>TN411C</code></td>
-            <td class="num-cell" data-sort="57.7">$ 57</td>
+            <td class="num-cell" data-sort="58.2">$ 58</td>
             <td class="num-cell" data-sort="50.0">50</td>
             <td><code></code></td>
             <td><code></code></td>
@@ -2006,7 +1926,7 @@
             <td class="num-cell" data-sort="25.0">25</td>
             <td><code></code></td>
             <td><code>TN411Y</code></td>
-            <td class="num-cell" data-sort="57.7">$ 57</td>
+            <td class="num-cell" data-sort="58.2">$ 58</td>
             <td class="num-cell" data-sort="50.0">50</td>
             <td><code></code></td>
             <td><code></code></td>
@@ -2022,7 +1942,7 @@
             <td class="num-cell" data-sort="63.0">63</td>
             <td><code></code></td>
             <td><code>TN419BK</code></td>
-            <td class="num-cell" data-sort="85.7">$ 85</td>
+            <td class="num-cell" data-sort="86.4">$ 86</td>
             <td class="num-cell" data-sort="48.0">48</td>
             <td><code></code></td>
             <td><code></code></td>
@@ -2038,7 +1958,7 @@
             <td class="num-cell" data-sort="40.0">40</td>
             <td><code></code></td>
             <td><code>TN419C</code></td>
-            <td class="num-cell" data-sort="146.5">$ 146</td>
+            <td class="num-cell" data-sort="147.6">$ 147</td>
             <td class="num-cell" data-sort="50.0">50</td>
             <td><code></code></td>
             <td><code></code></td>
@@ -2054,7 +1974,7 @@
             <td class="num-cell" data-sort="54.0">54</td>
             <td><code></code></td>
             <td><code>TN419M</code></td>
-            <td class="num-cell" data-sort="146.5">$ 146</td>
+            <td class="num-cell" data-sort="147.6">$ 147</td>
             <td class="num-cell" data-sort="50.0">50</td>
             <td><code></code></td>
             <td><code></code></td>
@@ -2134,7 +2054,7 @@
             <td class="num-cell" data-sort="158.0">158</td>
             <td><code></code></td>
             <td><code>T941120-AL</code></td>
-            <td class="num-cell" data-sort="25.0">$ 25</td>
+            <td class="num-cell" data-sort="25.2">$ 25</td>
             <td class="num-cell" data-sort="6.0">6</td>
             <td><code></code></td>
             <td><code></code></td>
@@ -2151,7 +2071,7 @@
             <td><code></code></td>
             <td><code>3JA53AL</code></td>
             <td class="num-cell" data-sort="34.5">$ 34</td>
-            <td class="num-cell" data-sort="50.0">50</td>
+            <td class="num-cell" data-sort="46.0">46</td>
             <td><code></code></td>
             <td><code></code></td>
             <td class="num-cell" data-sort="0"><span style="color: var(--text-muted);">—</span></td>
@@ -2167,7 +2087,7 @@
             <td><code></code></td>
             <td><code>3JA50AL</code></td>
             <td class="num-cell" data-sort="24.0">$ 24</td>
-            <td class="num-cell" data-sort="38.0">38</td>
+            <td class="num-cell" data-sort="28.0">28</td>
             <td><code></code></td>
             <td><code></code></td>
             <td class="num-cell" data-sort="0"><span style="color: var(--text-muted);">—</span></td>
@@ -2239,14 +2159,14 @@
         </tr><tr>
             <td><a href="https://www.pcfactory.cl/producto/34110" target="_blank" style="color: var(--accent-blue); text-decoration: none;">34110</a></td>
             <td class="num-cell" data-sort="22129.0">$ 22.129</td>
-            <td class="num-cell" data-sort="34.0">34</td>
+            <td class="num-cell" data-sort="35.0">35</td>
             <td><code>4883477</code></td>
             <td><code>K39124WW</code></td>
             <td class="num-cell" data-sort="21.21">$ 21</td>
             <td class="num-cell" data-sort="2.0">2</td>
             <td><code></code></td>
             <td><code>K39124WW</code></td>
-            <td class="num-cell" data-sort="21.8">$ 21</td>
+            <td class="num-cell" data-sort="22.0">$ 22</td>
             <td class="num-cell" data-sort="8.0">8</td>
             <td><code></code></td>
             <td><code></code></td>
@@ -2254,16 +2174,16 @@
             <td class="num-cell" data-sort="0"><span style="color: var(--text-muted);">—</span></td>
         </tr><tr>
             <td><a href="https://www.pcfactory.cl/producto/34153" target="_blank" style="color: var(--accent-blue); text-decoration: none;">34153</a></td>
-            <td class="num-cell" data-sort="12947.0">$ 12.947</td>
-            <td class="num-cell" data-sort="-1.0">-1</td>
+            <td class="num-cell" data-sort="13177.0">$ 13.177</td>
+            <td class="num-cell" data-sort="0">0</td>
             <td><code>4558868</code></td>
             <td><code>T534120-AL</code></td>
             <td class="num-cell" data-sort="12.8">$ 12</td>
             <td class="num-cell" data-sort="717.0">717</td>
             <td><code></code></td>
             <td><code>T534120-AL</code></td>
-            <td class="num-cell" data-sort="12.8">$ 12</td>
-            <td class="num-cell" data-sort="23.0">23</td>
+            <td class="num-cell" data-sort="12.9">$ 12</td>
+            <td class="num-cell" data-sort="21.0">21</td>
             <td><code></code></td>
             <td><code></code></td>
             <td class="num-cell" data-sort="0"><span style="color: var(--text-muted);">—</span></td>
@@ -2278,8 +2198,8 @@
             <td class="num-cell" data-sort="14.0">14</td>
             <td><code></code></td>
             <td><code>DR213CL</code></td>
-            <td class="num-cell" data-sort="112.9">$ 112</td>
-            <td class="num-cell" data-sort="2.0">2</td>
+            <td class="num-cell" data-sort="113.8">$ 113</td>
+            <td class="num-cell" data-sort="1.0">1</td>
             <td><code></code></td>
             <td><code></code></td>
             <td class="num-cell" data-sort="0"><span style="color: var(--text-muted);">—</span></td>
@@ -2303,15 +2223,15 @@
         </tr><tr>
             <td><a href="https://www.pcfactory.cl/producto/35389" target="_blank" style="color: var(--accent-blue); text-decoration: none;">35389</a></td>
             <td class="num-cell" data-sort="8869.0">$ 8.869</td>
-            <td class="num-cell" data-sort="75.0">75</td>
+            <td class="num-cell" data-sort="73.0">73</td>
             <td><code>2892624</code></td>
             <td><code>K72452WW</code></td>
             <td class="num-cell" data-sort="9.07">$ 9</td>
             <td class="num-cell" data-sort="9.0">9</td>
             <td><code></code></td>
             <td><code>K72452WW</code></td>
-            <td class="num-cell" data-sort="9.6">$ 9</td>
-            <td class="num-cell" data-sort="46.0">46</td>
+            <td class="num-cell" data-sort="9.7">$ 9</td>
+            <td class="num-cell" data-sort="44.0">44</td>
             <td><code></code></td>
             <td><code></code></td>
             <td class="num-cell" data-sort="0"><span style="color: var(--text-muted);">—</span></td>
@@ -2326,7 +2246,7 @@
             <td class="num-cell" data-sort="41.0">41</td>
             <td><code></code></td>
             <td><code>DR411CL</code></td>
-            <td class="num-cell" data-sort="124.5">$ 124</td>
+            <td class="num-cell" data-sort="125.5">$ 125</td>
             <td class="num-cell" data-sort="50.0">50</td>
             <td><code></code></td>
             <td><code></code></td>
@@ -2343,7 +2263,7 @@
             <td><code></code></td>
             <td><code>BV800I-MS</code></td>
             <td class="num-cell" data-sort="82.5">$ 82</td>
-            <td class="num-cell" data-sort="46.0">46</td>
+            <td class="num-cell" data-sort="43.0">43</td>
             <td><code></code></td>
             <td><code></code></td>
             <td class="num-cell" data-sort="0"><span style="color: var(--text-muted);">—</span></td>
@@ -2358,7 +2278,7 @@
             <td class="num-cell" data-sort="9.0">9</td>
             <td><code></code></td>
             <td><code>PTH110TB</code></td>
-            <td class="num-cell" data-sort="30.2">$ 30</td>
+            <td class="num-cell" data-sort="30.4">$ 30</td>
             <td class="num-cell" data-sort="25.0">25</td>
             <td><code></code></td>
             <td><code></code></td>
@@ -2374,7 +2294,7 @@
             <td class="num-cell" data-sort="36.0">36</td>
             <td><code></code></td>
             <td><code>BV1000I-MS</code></td>
-            <td class="num-cell" data-sort="94.4">$ 94</td>
+            <td class="num-cell" data-sort="94.5">$ 94</td>
             <td class="num-cell" data-sort="50.0">50</td>
             <td><code></code></td>
             <td><code></code></td>
@@ -2390,7 +2310,7 @@
             <td class="num-cell" data-sort="8.0">8</td>
             <td><code></code></td>
             <td><code>PTH110BW</code></td>
-            <td class="num-cell" data-sort="30.8">$ 30</td>
+            <td class="num-cell" data-sort="30.4">$ 30</td>
             <td class="num-cell" data-sort="12.0">12</td>
             <td><code></code></td>
             <td><code></code></td>
@@ -2406,40 +2326,8 @@
             <td class="num-cell" data-sort="32.0">32</td>
             <td><code></code></td>
             <td><code>T206220-AL</code></td>
-            <td class="num-cell" data-sort="11.0">$ 11</td>
-            <td class="num-cell" data-sort="47.0">47</td>
-            <td><code></code></td>
-            <td><code></code></td>
-            <td class="num-cell" data-sort="0"><span style="color: var(--text-muted);">—</span></td>
-            <td class="num-cell" data-sort="0"><span style="color: var(--text-muted);">—</span></td>
-        </tr><tr>
-            <td><a href="https://www.pcfactory.cl/producto/36634" target="_blank" style="color: var(--accent-blue); text-decoration: none;">36634</a></td>
-            <td class="num-cell" data-sort="16084.0">$ 16.084</td>
-            <td class="num-cell" data-sort="9.0">9</td>
-            <td><code>4181134</code></td>
-            <td><code>K60089</code></td>
-            <td class="num-cell" data-sort="16.96">$ 16</td>
-            <td class="num-cell" data-sort="1.0">1</td>
-            <td><code></code></td>
-            <td><code>K60089</code></td>
-            <td class="num-cell" data-sort="19.2">$ 19</td>
-            <td class="num-cell" data-sort="4.0">4</td>
-            <td><code></code></td>
-            <td><code></code></td>
-            <td class="num-cell" data-sort="0"><span style="color: var(--text-muted);">—</span></td>
-            <td class="num-cell" data-sort="0"><span style="color: var(--text-muted);">—</span></td>
-        </tr><tr>
-            <td><a href="https://www.pcfactory.cl/producto/37713" target="_blank" style="color: var(--accent-blue); text-decoration: none;">37713</a></td>
-            <td class="num-cell" data-sort="7709.0">$ 7.709</td>
-            <td class="num-cell" data-sort="211.0">211</td>
-            <td><code>3292375</code></td>
-            <td><code>K72464WW</code></td>
-            <td class="num-cell" data-sort="6.93">$ 6</td>
-            <td class="num-cell" data-sort="18.0">18</td>
-            <td><code></code></td>
-            <td><code>K72464WW</code></td>
-            <td class="num-cell" data-sort="8.4">$ 8</td>
-            <td class="num-cell" data-sort="9.0">9</td>
+            <td class="num-cell" data-sort="11.1">$ 11</td>
+            <td class="num-cell" data-sort="46.0">46</td>
             <td><code></code></td>
             <td><code></code></td>
             <td class="num-cell" data-sort="0"><span style="color: var(--text-muted);">—</span></td>
@@ -2447,14 +2335,14 @@
         </tr><tr>
             <td><a href="https://www.pcfactory.cl/producto/38248" target="_blank" style="color: var(--accent-blue); text-decoration: none;">38248</a></td>
             <td class="num-cell" data-sort="9373.0">$ 9.373</td>
-            <td class="num-cell" data-sort="159.0">159</td>
+            <td class="num-cell" data-sort="155.0">155</td>
             <td><code>4944991</code></td>
             <td><code>K75298WW</code></td>
             <td class="num-cell" data-sort="9.63">$ 9</td>
             <td class="num-cell" data-sort="118.0">118</td>
             <td><code></code></td>
             <td><code>K75298WW</code></td>
-            <td class="num-cell" data-sort="10.2">$ 10</td>
+            <td class="num-cell" data-sort="10.3">$ 10</td>
             <td class="num-cell" data-sort="50.0">50</td>
             <td><code></code></td>
             <td><code></code></td>
@@ -2470,7 +2358,7 @@
             <td class="num-cell" data-sort="3.0">3</td>
             <td><code></code></td>
             <td><code>K68402WW</code></td>
-            <td class="num-cell" data-sort="13.8">$ 13</td>
+            <td class="num-cell" data-sort="13.9">$ 13</td>
             <td class="num-cell" data-sort="12.0">12</td>
             <td><code></code></td>
             <td><code></code></td>
@@ -2483,7 +2371,7 @@
             <td><code>3021448</code></td>
             <td><code>CF287X</code></td>
             <td class="num-cell" data-sort="349.1">$ 349</td>
-            <td class="num-cell" data-sort="35.0">35</td>
+            <td class="num-cell" data-sort="33.0">33</td>
             <td><code></code></td>
             <td><code>CF287X</code></td>
             <td class="num-cell" data-sort="361.0">$ 361</td>
@@ -2534,7 +2422,7 @@
             <td class="num-cell" data-sort="12.0">12</td>
             <td><code></code></td>
             <td><code>K58300WW</code></td>
-            <td class="num-cell" data-sort="23.0">$ 23</td>
+            <td class="num-cell" data-sort="23.2">$ 23</td>
             <td class="num-cell" data-sort="2.0">2</td>
             <td><code></code></td>
             <td><code></code></td>
@@ -2550,7 +2438,7 @@
             <td class="num-cell" data-sort="7.0">7</td>
             <td><code></code></td>
             <td><code>B11B253201</code></td>
-            <td class="num-cell" data-sort="158.9">$ 158</td>
+            <td class="num-cell" data-sort="160.1">$ 160</td>
             <td class="num-cell" data-sort="1.0">1</td>
             <td><code></code></td>
             <td><code></code></td>
@@ -2566,8 +2454,8 @@
             <td class="num-cell" data-sort="100.0">100</td>
             <td><code></code></td>
             <td><code>T555120-AL</code></td>
-            <td class="num-cell" data-sort="17.2">$ 17</td>
-            <td class="num-cell" data-sort="9.0">9</td>
+            <td class="num-cell" data-sort="17.4">$ 17</td>
+            <td class="num-cell" data-sort="6.0">6</td>
             <td><code></code></td>
             <td><code></code></td>
             <td class="num-cell" data-sort="0"><span style="color: var(--text-muted);">—</span></td>
@@ -2579,11 +2467,11 @@
             <td><code>5240659</code></td>
             <td><code>T555220-AL</code></td>
             <td class="num-cell" data-sort="17.27">$ 17</td>
-            <td class="num-cell" data-sort="162.0">162</td>
+            <td class="num-cell" data-sort="147.0">147</td>
             <td><code></code></td>
             <td><code>T555220-AL</code></td>
-            <td class="num-cell" data-sort="17.2">$ 17</td>
-            <td class="num-cell" data-sort="6.0">6</td>
+            <td class="num-cell" data-sort="17.4">$ 17</td>
+            <td class="num-cell" data-sort="2.0">2</td>
             <td><code></code></td>
             <td><code></code></td>
             <td class="num-cell" data-sort="0"><span style="color: var(--text-muted);">—</span></td>
@@ -2598,8 +2486,8 @@
             <td class="num-cell" data-sort="90.0">90</td>
             <td><code></code></td>
             <td><code>T555420-AL</code></td>
-            <td class="num-cell" data-sort="17.2">$ 17</td>
-            <td class="num-cell" data-sort="42.0">42</td>
+            <td class="num-cell" data-sort="17.4">$ 17</td>
+            <td class="num-cell" data-sort="40.0">40</td>
             <td><code></code></td>
             <td><code></code></td>
             <td class="num-cell" data-sort="0"><span style="color: var(--text-muted);">—</span></td>
@@ -2607,15 +2495,15 @@
         </tr><tr>
             <td><a href="https://www.pcfactory.cl/producto/43165" target="_blank" style="color: var(--accent-blue); text-decoration: none;">43165</a></td>
             <td class="num-cell" data-sort="10352.0">$ 10.352</td>
-            <td class="num-cell" data-sort="341.0">341</td>
+            <td class="num-cell" data-sort="330.0">330</td>
             <td><code>5530137</code></td>
             <td><code>K33272WW</code></td>
             <td class="num-cell" data-sort="12.62">$ 12</td>
             <td class="num-cell" data-sort="16.0">16</td>
             <td><code></code></td>
             <td><code>K33272WW</code></td>
-            <td class="num-cell" data-sort="13.2">$ 13</td>
-            <td class="num-cell" data-sort="22.0">22</td>
+            <td class="num-cell" data-sort="13.3">$ 13</td>
+            <td class="num-cell" data-sort="19.0">19</td>
             <td><code></code></td>
             <td><code></code></td>
             <td class="num-cell" data-sort="0"><span style="color: var(--text-muted);">—</span></td>
@@ -2638,8 +2526,8 @@
             <td class="num-cell" data-sort="0"><span style="color: var(--text-muted);">—</span></td>
         </tr><tr>
             <td><a href="https://www.pcfactory.cl/producto/44533" target="_blank" style="color: var(--accent-blue); text-decoration: none;">44533</a></td>
-            <td class="num-cell" data-sort="185251.0">$ 185.251</td>
-            <td class="num-cell" data-sort="-1.0">-1</td>
+            <td class="num-cell" data-sort="165128.0">$ 165.128</td>
+            <td class="num-cell" data-sort="0">0</td>
             <td><code>5337305</code></td>
             <td><code>BX8071512400</code></td>
             <td class="num-cell" data-sort="160.7">$ 160</td>
@@ -2659,11 +2547,11 @@
             <td><code>4600507</code></td>
             <td><code>ZD22042-T01G00EZ</code></td>
             <td class="num-cell" data-sort="227.1">$ 227</td>
-            <td class="num-cell" data-sort="141.0">141</td>
+            <td class="num-cell" data-sort="41.0">41</td>
             <td><code>100002540</code></td>
             <td><code>ZD22042-T01G00EZ</code></td>
             <td class="num-cell" data-sort="225.6">$ 225</td>
-            <td class="num-cell" data-sort="20.0">20</td>
+            <td class="num-cell" data-sort="15.0">15</td>
             <td><code></code></td>
             <td><code></code></td>
             <td class="num-cell" data-sort="0"><span style="color: var(--text-muted);">—</span></td>
@@ -2678,7 +2566,7 @@
             <td class="num-cell" data-sort="8.0">8</td>
             <td><code></code></td>
             <td><code>T664520-4P</code></td>
-            <td class="num-cell" data-sort="24.5">$ 24</td>
+            <td class="num-cell" data-sort="24.7">$ 24</td>
             <td class="num-cell" data-sort="50.0">50</td>
             <td><code></code></td>
             <td><code></code></td>
@@ -2694,7 +2582,7 @@
             <td class="num-cell" data-sort="240.0">240</td>
             <td><code></code></td>
             <td><code>LC402BKS</code></td>
-            <td class="num-cell" data-sort="16.5">$ 16</td>
+            <td class="num-cell" data-sort="16.7">$ 16</td>
             <td class="num-cell" data-sort="50.0">50</td>
             <td><code></code></td>
             <td><code></code></td>
@@ -2710,7 +2598,7 @@
             <td class="num-cell" data-sort="184.0">184</td>
             <td><code></code></td>
             <td><code>LC402XLBKS</code></td>
-            <td class="num-cell" data-sort="34.6">$ 34</td>
+            <td class="num-cell" data-sort="34.8">$ 34</td>
             <td class="num-cell" data-sort="50.0">50</td>
             <td><code></code></td>
             <td><code></code></td>
@@ -2775,7 +2663,7 @@
             <td><code></code></td>
             <td><code>W2021A</code></td>
             <td class="num-cell" data-sort="119.6">$ 119</td>
-            <td class="num-cell" data-sort="29.0">29</td>
+            <td class="num-cell" data-sort="28.0">28</td>
             <td><code></code></td>
             <td><code></code></td>
             <td class="num-cell" data-sort="0"><span style="color: var(--text-muted);">—</span></td>
@@ -2790,7 +2678,7 @@
             <td class="num-cell" data-sort="20.0">20</td>
             <td><code></code></td>
             <td><code>K34020WW</code></td>
-            <td class="num-cell" data-sort="84.0">$ 84</td>
+            <td class="num-cell" data-sort="84.6">$ 84</td>
             <td class="num-cell" data-sort="4.0">4</td>
             <td><code></code></td>
             <td><code></code></td>
@@ -2830,15 +2718,15 @@
             <td class="num-cell" data-sort="0"><span style="color: var(--text-muted);">—</span></td>
         </tr><tr>
             <td><a href="https://www.pcfactory.cl/producto/47527" target="_blank" style="color: var(--accent-blue); text-decoration: none;">47527</a></td>
-            <td class="num-cell" data-sort="30037.0">$ 30.037</td>
-            <td class="num-cell" data-sort="-1.0">-1</td>
+            <td class="num-cell" data-sort="30024.0">$ 30.024</td>
+            <td class="num-cell" data-sort="0">0</td>
             <td><code>4966326</code></td>
             <td><code>K75327WW</code></td>
             <td class="num-cell" data-sort="29.18">$ 29</td>
             <td class="num-cell" data-sort="2.0">2</td>
             <td><code></code></td>
             <td><code>K75327WW</code></td>
-            <td class="num-cell" data-sort="28.8">$ 28</td>
+            <td class="num-cell" data-sort="29.1">$ 29</td>
             <td class="num-cell" data-sort="1.0">1</td>
             <td><code></code></td>
             <td><code></code></td>
@@ -2846,12 +2734,12 @@
             <td class="num-cell" data-sort="0"><span style="color: var(--text-muted);">—</span></td>
         </tr><tr>
             <td><a href="https://www.pcfactory.cl/producto/47954" target="_blank" style="color: var(--accent-blue); text-decoration: none;">47954</a></td>
-            <td class="num-cell" data-sort="28301.0">$ 28.301</td>
-            <td class="num-cell" data-sort="-3.0">-3</td>
+            <td class="num-cell" data-sort="33092.0">$ 33.092</td>
+            <td class="num-cell" data-sort="-1.0">-1</td>
             <td><code>5628339</code></td>
             <td><code>6H9B5AA</code></td>
             <td class="num-cell" data-sort="29.41">$ 29</td>
-            <td class="num-cell" data-sort="125.0">125</td>
+            <td class="num-cell" data-sort="114.0">114</td>
             <td><code>100017637</code></td>
             <td><code>6H9B5AA</code></td>
             <td class="num-cell" data-sort="32.7">$ 32</td>
@@ -2863,7 +2751,7 @@
         </tr><tr>
             <td><a href="https://www.pcfactory.cl/producto/47955" target="_blank" style="color: var(--accent-blue); text-decoration: none;">47955</a></td>
             <td class="num-cell" data-sort="22019.0">$ 22.019</td>
-            <td class="num-cell" data-sort="1.0">1</td>
+            <td class="num-cell" data-sort="0">0</td>
             <td><code>5763588</code></td>
             <td><code>683L9AA</code></td>
             <td class="num-cell" data-sort="28.19">$ 28</td>
@@ -2879,7 +2767,7 @@
         </tr><tr>
             <td><a href="https://www.pcfactory.cl/producto/49916" target="_blank" style="color: var(--accent-blue); text-decoration: none;">49916</a></td>
             <td class="num-cell" data-sort="28400.0">$ 28.400</td>
-            <td class="num-cell" data-sort="1.0">1</td>
+            <td class="num-cell" data-sort="0">0</td>
             <td><code>6567739</code></td>
             <td><code>519T1AA</code></td>
             <td class="num-cell" data-sort="33.22">$ 33</td>
@@ -2910,8 +2798,8 @@
             <td class="num-cell" data-sort="0"><span style="color: var(--text-muted);">—</span></td>
         </tr><tr>
             <td><a href="https://www.pcfactory.cl/producto/50509" target="_blank" style="color: var(--accent-blue); text-decoration: none;">50509</a></td>
-            <td class="num-cell" data-sort="543002.0">$ 543.002</td>
-            <td class="num-cell" data-sort="-2.0">-2</td>
+            <td class="num-cell" data-sort="587309.0">$ 587.309</td>
+            <td class="num-cell" data-sort="-1.0">-1</td>
             <td><code>5906601</code></td>
             <td><code>BX8071514900K</code></td>
             <td class="num-cell" data-sort="573.0">$ 573</td>
@@ -2927,15 +2815,15 @@
         </tr><tr>
             <td><a href="https://www.pcfactory.cl/producto/50675" target="_blank" style="color: var(--accent-blue); text-decoration: none;">50675</a></td>
             <td class="num-cell" data-sort="12196.0">$ 12.196</td>
-            <td class="num-cell" data-sort="110.0">110</td>
+            <td class="num-cell" data-sort="109.0">109</td>
             <td><code>3292312</code></td>
             <td><code>K72436ES</code></td>
             <td class="num-cell" data-sort="12.48">$ 12</td>
             <td class="num-cell" data-sort="200.0">200</td>
             <td><code></code></td>
             <td><code>K72436ES</code></td>
-            <td class="num-cell" data-sort="13.2">$ 13</td>
-            <td class="num-cell" data-sort="50.0">50</td>
+            <td class="num-cell" data-sort="13.3">$ 13</td>
+            <td class="num-cell" data-sort="23.0">23</td>
             <td><code></code></td>
             <td><code></code></td>
             <td class="num-cell" data-sort="0"><span style="color: var(--text-muted);">—</span></td>
@@ -2943,30 +2831,30 @@
         </tr><tr>
             <td><a href="https://www.pcfactory.cl/producto/50805" target="_blank" style="color: var(--accent-blue); text-decoration: none;">50805</a></td>
             <td class="num-cell" data-sort="6045.0">$ 6.045</td>
-            <td class="num-cell" data-sort="414.0">414</td>
+            <td class="num-cell" data-sort="381.0">381</td>
             <td><code>5934627</code></td>
             <td><code>K54925CL</code></td>
             <td class="num-cell" data-sort="6.05">$ 6</td>
             <td class="num-cell" data-sort="9.0">9</td>
             <td><code></code></td>
             <td><code>K54925CL</code></td>
-            <td class="num-cell" data-sort="6.5">$ 6</td>
-            <td class="num-cell" data-sort="16.0">16</td>
+            <td class="num-cell" data-sort="6.6">$ 6</td>
+            <td class="num-cell" data-sort="15.0">15</td>
             <td><code></code></td>
             <td><code></code></td>
             <td class="num-cell" data-sort="0"><span style="color: var(--text-muted);">—</span></td>
             <td class="num-cell" data-sort="0"><span style="color: var(--text-muted);">—</span></td>
         </tr><tr>
             <td><a href="https://www.pcfactory.cl/producto/51033" target="_blank" style="color: var(--accent-blue); text-decoration: none;">51033</a></td>
-            <td class="num-cell" data-sort="22150.0">$ 22.150</td>
-            <td class="num-cell" data-sort="-1.0">-1</td>
+            <td class="num-cell" data-sort="27622.0">$ 27.622</td>
+            <td class="num-cell" data-sort="0">0</td>
             <td><code>3542870</code></td>
             <td><code>K65048WW</code></td>
             <td class="num-cell" data-sort="26.84">$ 26</td>
             <td class="num-cell" data-sort="3.0">3</td>
             <td><code></code></td>
             <td><code>K65048WW</code></td>
-            <td class="num-cell" data-sort="31.3">$ 31</td>
+            <td class="num-cell" data-sort="31.5">$ 31</td>
             <td class="num-cell" data-sort="17.0">17</td>
             <td><code></code></td>
             <td><code></code></td>
@@ -2982,7 +2870,7 @@
             <td class="num-cell" data-sort="96.0">96</td>
             <td><code></code></td>
             <td><code>TN3609</code></td>
-            <td class="num-cell" data-sort="60.7">$ 60</td>
+            <td class="num-cell" data-sort="61.2">$ 61</td>
             <td class="num-cell" data-sort="50.0">50</td>
             <td><code></code></td>
             <td><code></code></td>
@@ -2998,7 +2886,7 @@
             <td class="num-cell" data-sort="98.0">98</td>
             <td><code></code></td>
             <td><code>TN3619</code></td>
-            <td class="num-cell" data-sort="158.3">$ 158</td>
+            <td class="num-cell" data-sort="159.5">$ 159</td>
             <td class="num-cell" data-sort="50.0">50</td>
             <td><code></code></td>
             <td><code></code></td>
@@ -3014,7 +2902,7 @@
             <td class="num-cell" data-sort="67.0">67</td>
             <td><code></code></td>
             <td><code>TN3619XL</code></td>
-            <td class="num-cell" data-sort="164.0">$ 164</td>
+            <td class="num-cell" data-sort="165.2">$ 165</td>
             <td class="num-cell" data-sort="50.0">50</td>
             <td><code></code></td>
             <td><code></code></td>
@@ -3023,14 +2911,14 @@
         </tr><tr>
             <td><a href="https://www.pcfactory.cl/producto/51134" target="_blank" style="color: var(--accent-blue); text-decoration: none;">51134</a></td>
             <td class="num-cell" data-sort="22129.0">$ 22.129</td>
-            <td class="num-cell" data-sort="127.0">127</td>
+            <td class="num-cell" data-sort="126.0">126</td>
             <td><code>5790666</code></td>
             <td><code>K50424WW</code></td>
             <td class="num-cell" data-sort="23.33">$ 23</td>
-            <td class="num-cell" data-sort="7.0">7</td>
+            <td class="num-cell" data-sort="2.0">2</td>
             <td><code></code></td>
             <td><code>K50424WW</code></td>
-            <td class="num-cell" data-sort="24.0">$ 24</td>
+            <td class="num-cell" data-sort="24.2">$ 24</td>
             <td class="num-cell" data-sort="2.0">2</td>
             <td><code></code></td>
             <td><code></code></td>
@@ -3039,14 +2927,14 @@
         </tr><tr>
             <td><a href="https://www.pcfactory.cl/producto/51135" target="_blank" style="color: var(--accent-blue); text-decoration: none;">51135</a></td>
             <td class="num-cell" data-sort="13810.0">$ 13.810</td>
-            <td class="num-cell" data-sort="31.0">31</td>
+            <td class="num-cell" data-sort="24.0">24</td>
             <td><code>6110314</code></td>
             <td><code>K50406WW</code></td>
             <td class="num-cell" data-sort="14.3">$ 14</td>
             <td class="num-cell" data-sort="199.0">199</td>
             <td><code></code></td>
             <td><code>K50406WW</code></td>
-            <td class="num-cell" data-sort="15.0">$ 15</td>
+            <td class="num-cell" data-sort="15.1">$ 15</td>
             <td class="num-cell" data-sort="50.0">50</td>
             <td><code></code></td>
             <td><code></code></td>
@@ -3078,8 +2966,8 @@
             <td class="num-cell" data-sort="183.0">183</td>
             <td><code></code></td>
             <td><code>BX8071514100</code></td>
-            <td class="num-cell" data-sort="142.4">$ 142</td>
-            <td class="num-cell" data-sort="41.0">41</td>
+            <td class="num-cell" data-sort="142.2">$ 142</td>
+            <td class="num-cell" data-sort="42.0">42</td>
             <td><code></code></td>
             <td><code></code></td>
             <td class="num-cell" data-sort="0"><span style="color: var(--text-muted);">—</span></td>
@@ -3126,7 +3014,7 @@
             <td class="num-cell" data-sort="84.0">84</td>
             <td><code></code></td>
             <td><code>K65021WW</code></td>
-            <td class="num-cell" data-sort="21.0">$ 21</td>
+            <td class="num-cell" data-sort="21.1">$ 21</td>
             <td class="num-cell" data-sort="50.0">50</td>
             <td><code></code></td>
             <td><code></code></td>
@@ -3142,7 +3030,7 @@
             <td class="num-cell" data-sort="188.0">188</td>
             <td><code></code></td>
             <td><code>K65025WW</code></td>
-            <td class="num-cell" data-sort="19.1">$ 19</td>
+            <td class="num-cell" data-sort="19.2">$ 19</td>
             <td class="num-cell" data-sort="9.0">9</td>
             <td><code></code></td>
             <td><code></code></td>
@@ -3151,7 +3039,7 @@
         </tr><tr>
             <td><a href="https://www.pcfactory.cl/producto/52421" target="_blank" style="color: var(--accent-blue); text-decoration: none;">52421</a></td>
             <td class="num-cell" data-sort="136854.0">$ 136.854</td>
-            <td class="num-cell" data-sort="8.0">8</td>
+            <td class="num-cell" data-sort="9.0">9</td>
             <td><code>6215589</code></td>
             <td><code>100-100001591BOX</code></td>
             <td class="num-cell" data-sort="147.0">$ 147</td>
@@ -3159,7 +3047,7 @@
             <td><code></code></td>
             <td><code>100-100001591BOX</code></td>
             <td class="num-cell" data-sort="148.1">$ 148</td>
-            <td class="num-cell" data-sort="36.0">36</td>
+            <td class="num-cell" data-sort="37.0">37</td>
             <td><code></code></td>
             <td><code></code></td>
             <td class="num-cell" data-sort="0"><span style="color: var(--text-muted);">—</span></td>
@@ -3190,7 +3078,7 @@
             <td class="num-cell" data-sort="15.0">15</td>
             <td><code></code></td>
             <td><code>LS27DG600SLXZS</code></td>
-            <td class="num-cell" data-sort="422.8">$ 422</td>
+            <td class="num-cell" data-sort="427.8">$ 427</td>
             <td class="num-cell" data-sort="9.0">9</td>
             <td><code></code></td>
             <td><code></code></td>
@@ -3219,7 +3107,7 @@
             <td><code>5819841</code></td>
             <td><code>4XE1F30276</code></td>
             <td class="num-cell" data-sort="14.5">$ 14</td>
-            <td class="num-cell" data-sort="621.0">621</td>
+            <td class="num-cell" data-sort="421.0">421</td>
             <td><code></code></td>
             <td><code>4XE1F30276</code></td>
             <td class="num-cell" data-sort="15.1">$ 15</td>
@@ -3231,14 +3119,14 @@
         </tr><tr>
             <td><a href="https://www.pcfactory.cl/producto/53195" target="_blank" style="color: var(--accent-blue); text-decoration: none;">53195</a></td>
             <td class="num-cell" data-sort="7400.0">$ 7.400</td>
-            <td class="num-cell" data-sort="227.0">227</td>
+            <td class="num-cell" data-sort="215.0">215</td>
             <td><code>6379933</code></td>
             <td><code>BTD100C</code></td>
             <td class="num-cell" data-sort="6.61">$ 6</td>
-            <td class="num-cell" data-sort="273.0">273</td>
+            <td class="num-cell" data-sort="272.0">272</td>
             <td><code></code></td>
             <td><code>BTD100C</code></td>
-            <td class="num-cell" data-sort="6.6">$ 6</td>
+            <td class="num-cell" data-sort="6.7">$ 6</td>
             <td class="num-cell" data-sort="50.0">50</td>
             <td><code></code></td>
             <td><code></code></td>
@@ -3247,14 +3135,14 @@
         </tr><tr>
             <td><a href="https://www.pcfactory.cl/producto/53196" target="_blank" style="color: var(--accent-blue); text-decoration: none;">53196</a></td>
             <td class="num-cell" data-sort="7400.0">$ 7.400</td>
-            <td class="num-cell" data-sort="212.0">212</td>
+            <td class="num-cell" data-sort="201.0">201</td>
             <td><code>6379932</code></td>
             <td><code>BTD100M</code></td>
             <td class="num-cell" data-sort="6.61">$ 6</td>
-            <td class="num-cell" data-sort="294.0">294</td>
+            <td class="num-cell" data-sort="293.0">293</td>
             <td><code></code></td>
             <td><code>BTD100M</code></td>
-            <td class="num-cell" data-sort="6.6">$ 6</td>
+            <td class="num-cell" data-sort="6.7">$ 6</td>
             <td class="num-cell" data-sort="50.0">50</td>
             <td><code></code></td>
             <td><code></code></td>
@@ -3263,14 +3151,14 @@
         </tr><tr>
             <td><a href="https://www.pcfactory.cl/producto/53197" target="_blank" style="color: var(--accent-blue); text-decoration: none;">53197</a></td>
             <td class="num-cell" data-sort="7400.0">$ 7.400</td>
-            <td class="num-cell" data-sort="318.0">318</td>
+            <td class="num-cell" data-sort="306.0">306</td>
             <td><code>6379930</code></td>
             <td><code>BTD100Y</code></td>
             <td class="num-cell" data-sort="6.61">$ 6</td>
-            <td class="num-cell" data-sort="246.0">246</td>
+            <td class="num-cell" data-sort="245.0">245</td>
             <td><code></code></td>
             <td><code>BTD100Y</code></td>
-            <td class="num-cell" data-sort="6.6">$ 6</td>
+            <td class="num-cell" data-sort="6.7">$ 6</td>
             <td class="num-cell" data-sort="50.0">50</td>
             <td><code></code></td>
             <td><code></code></td>
@@ -3279,7 +3167,7 @@
         </tr><tr>
             <td><a href="https://www.pcfactory.cl/producto/53198" target="_blank" style="color: var(--accent-blue); text-decoration: none;">53198</a></td>
             <td class="num-cell" data-sort="8100.0">$ 8.100</td>
-            <td class="num-cell" data-sort="214.0">214</td>
+            <td class="num-cell" data-sort="209.0">209</td>
             <td><code>6379935</code></td>
             <td><code>BTD100BK</code></td>
             <td class="num-cell" data-sort="7.0">$ 7</td>
@@ -3295,14 +3183,14 @@
         </tr><tr>
             <td><a href="https://www.pcfactory.cl/producto/53199" target="_blank" style="color: var(--accent-blue); text-decoration: none;">53199</a></td>
             <td class="num-cell" data-sort="18100.0">$ 18.100</td>
-            <td class="num-cell" data-sort="21.0">21</td>
+            <td class="num-cell" data-sort="20.0">20</td>
             <td><code>6379938</code></td>
             <td><code>BTD100CL3PK</code></td>
             <td class="num-cell" data-sort="16.35">$ 16</td>
             <td class="num-cell" data-sort="86.0">86</td>
             <td><code></code></td>
             <td><code>BTD100CL3PK</code></td>
-            <td class="num-cell" data-sort="16.4">$ 16</td>
+            <td class="num-cell" data-sort="16.6">$ 16</td>
             <td class="num-cell" data-sort="50.0">50</td>
             <td><code></code></td>
             <td><code></code></td>
@@ -3318,8 +3206,8 @@
             <td class="num-cell" data-sort="24.0">24</td>
             <td><code></code></td>
             <td><code>BTD100BK2PK</code></td>
-            <td class="num-cell" data-sort="12.6">$ 12</td>
-            <td class="num-cell" data-sort="15.0">15</td>
+            <td class="num-cell" data-sort="12.7">$ 12</td>
+            <td class="num-cell" data-sort="13.0">13</td>
             <td><code></code></td>
             <td><code></code></td>
             <td class="num-cell" data-sort="0"><span style="color: var(--text-muted);">—</span></td>
@@ -3331,10 +3219,10 @@
             <td><code>4649270</code></td>
             <td><code>K50423WW</code></td>
             <td class="num-cell" data-sort="14.56">$ 14</td>
-            <td class="num-cell" data-sort="34.0">34</td>
+            <td class="num-cell" data-sort="33.0">33</td>
             <td><code></code></td>
             <td><code>K50423WW</code></td>
-            <td class="num-cell" data-sort="15.0">$ 15</td>
+            <td class="num-cell" data-sort="15.1">$ 15</td>
             <td class="num-cell" data-sort="50.0">50</td>
             <td><code></code></td>
             <td><code></code></td>
@@ -3343,31 +3231,15 @@
         </tr><tr>
             <td><a href="https://www.pcfactory.cl/producto/53517" target="_blank" style="color: var(--accent-blue); text-decoration: none;">53517</a></td>
             <td class="num-cell" data-sort="91717.0">$ 91.717</td>
-            <td class="num-cell" data-sort="124.0">124</td>
+            <td class="num-cell" data-sort="109.0">109</td>
             <td><code>6384077</code></td>
             <td><code>LS27D366GALXZS</code></td>
             <td class="num-cell" data-sort="90.01">$ 90</td>
             <td class="num-cell" data-sort="435.0">435</td>
             <td><code></code></td>
             <td><code>LS27D366GALXZS</code></td>
-            <td class="num-cell" data-sort="92.2">$ 92</td>
+            <td class="num-cell" data-sort="93.0">$ 93</td>
             <td class="num-cell" data-sort="50.0">50</td>
-            <td><code></code></td>
-            <td><code></code></td>
-            <td class="num-cell" data-sort="0"><span style="color: var(--text-muted);">—</span></td>
-            <td class="num-cell" data-sort="0"><span style="color: var(--text-muted);">—</span></td>
-        </tr><tr>
-            <td><a href="https://www.pcfactory.cl/producto/53569" target="_blank" style="color: var(--accent-blue); text-decoration: none;">53569</a></td>
-            <td class="num-cell" data-sort="14365.0">$ 14.365</td>
-            <td class="num-cell" data-sort="296.0">296</td>
-            <td><code>6278432</code></td>
-            <td><code>K52805WW</code></td>
-            <td class="num-cell" data-sort="14.69">$ 14</td>
-            <td class="num-cell" data-sort="151.0">151</td>
-            <td><code></code></td>
-            <td><code>K52805WW</code></td>
-            <td class="num-cell" data-sort="15.6">$ 15</td>
-            <td class="num-cell" data-sort="3.0">3</td>
             <td><code></code></td>
             <td><code></code></td>
             <td class="num-cell" data-sort="0"><span style="color: var(--text-muted);">—</span></td>
@@ -3383,7 +3255,7 @@
             <td><code></code></td>
             <td><code>100-100001084WOF</code></td>
             <td class="num-cell" data-sort="457.1">$ 457</td>
-            <td class="num-cell" data-sort="16.0">16</td>
+            <td class="num-cell" data-sort="14.0">14</td>
             <td><code></code></td>
             <td><code></code></td>
             <td class="num-cell" data-sort="0"><span style="color: var(--text-muted);">—</span></td>
@@ -3414,7 +3286,7 @@
             <td class="num-cell" data-sort="23.0">23</td>
             <td><code></code></td>
             <td><code>LS34DG850SLXZS</code></td>
-            <td class="num-cell" data-sort="834.3">$ 834</td>
+            <td class="num-cell" data-sort="840.9">$ 840</td>
             <td class="num-cell" data-sort="4.0">4</td>
             <td><code></code></td>
             <td><code></code></td>
@@ -3423,14 +3295,14 @@
         </tr><tr>
             <td><a href="https://www.pcfactory.cl/producto/53866" target="_blank" style="color: var(--accent-blue); text-decoration: none;">53866</a></td>
             <td class="num-cell" data-sort="82500.0">$ 82.500</td>
-            <td class="num-cell" data-sort="200.0">200</td>
+            <td class="num-cell" data-sort="190.0">190</td>
             <td><code>6384080</code></td>
             <td><code>LS24D366GALXZS</code></td>
             <td class="num-cell" data-sort="77.91">$ 77</td>
             <td class="num-cell" data-sort="402.0">402</td>
             <td><code></code></td>
             <td><code>LS24D366GALXZS</code></td>
-            <td class="num-cell" data-sort="76.7">$ 76</td>
+            <td class="num-cell" data-sort="89.0">$ 89</td>
             <td class="num-cell" data-sort="50.0">50</td>
             <td><code></code></td>
             <td><code></code></td>
@@ -3439,7 +3311,7 @@
         </tr><tr>
             <td><a href="https://www.pcfactory.cl/producto/53920" target="_blank" style="color: var(--accent-blue); text-decoration: none;">53920</a></td>
             <td class="num-cell" data-sort="5491.0">$ 5.491</td>
-            <td class="num-cell" data-sort="363.0">363</td>
+            <td class="num-cell" data-sort="357.0">357</td>
             <td><code>1790602</code></td>
             <td><code>K72355</code></td>
             <td class="num-cell" data-sort="5.76">$ 5</td>
@@ -3447,7 +3319,7 @@
             <td><code></code></td>
             <td><code>K72355</code></td>
             <td class="num-cell" data-sort="6.0">$ 6</td>
-            <td class="num-cell" data-sort="14.0">14</td>
+            <td class="num-cell" data-sort="11.0">11</td>
             <td><code></code></td>
             <td><code></code></td>
             <td class="num-cell" data-sort="0"><span style="color: var(--text-muted);">—</span></td>
@@ -3471,14 +3343,14 @@
         </tr><tr>
             <td><a href="https://www.pcfactory.cl/producto/54390" target="_blank" style="color: var(--accent-blue); text-decoration: none;">54390</a></td>
             <td class="num-cell" data-sort="330000.0">$ 330.000</td>
-            <td class="num-cell" data-sort="18.0">18</td>
+            <td class="num-cell" data-sort="17.0">17</td>
             <td><code>6783820</code></td>
             <td><code>LS37D800UALXZS</code></td>
             <td class="num-cell" data-sort="302.8">$ 302</td>
             <td class="num-cell" data-sort="3.0">3</td>
             <td><code></code></td>
             <td><code>LS37D800UALXZS</code></td>
-            <td class="num-cell" data-sort="311.0">$ 311</td>
+            <td class="num-cell" data-sort="313.8">$ 313</td>
             <td class="num-cell" data-sort="19.0">19</td>
             <td><code></code></td>
             <td><code></code></td>
@@ -3494,88 +3366,24 @@
             <td class="num-cell" data-sort="2.0">2</td>
             <td><code></code></td>
             <td><code>2HWN3</code></td>
-            <td class="num-cell" data-sort="1381.0">$ 1.381</td>
+            <td class="num-cell" data-sort="1383.0">$ 1.383</td>
             <td class="num-cell" data-sort="50.0">50</td>
-            <td><code></code></td>
-            <td><code></code></td>
-            <td class="num-cell" data-sort="0"><span style="color: var(--text-muted);">—</span></td>
-            <td class="num-cell" data-sort="0"><span style="color: var(--text-muted);">—</span></td>
-        </tr><tr>
-            <td><a href="https://www.pcfactory.cl/producto/54585" target="_blank" style="color: var(--accent-blue); text-decoration: none;">54585</a></td>
-            <td class="num-cell" data-sort="456098.0">$ 456.098</td>
-            <td class="num-cell" data-sort="-1.0">-1</td>
-            <td><code>6515172</code></td>
-            <td><code>C11CK27301</code></td>
-            <td class="num-cell" data-sort="465.2">$ 465</td>
-            <td class="num-cell" data-sort="21.0">21</td>
-            <td><code></code></td>
-            <td><code>C11CK27301</code></td>
-            <td class="num-cell" data-sort="465.6">$ 465</td>
-            <td class="num-cell" data-sort="2.0">2</td>
             <td><code></code></td>
             <td><code></code></td>
             <td class="num-cell" data-sort="0"><span style="color: var(--text-muted);">—</span></td>
             <td class="num-cell" data-sort="0"><span style="color: var(--text-muted);">—</span></td>
         </tr><tr>
             <td><a href="https://www.pcfactory.cl/producto/54586" target="_blank" style="color: var(--accent-blue); text-decoration: none;">54586</a></td>
-            <td class="num-cell" data-sort="39595.0">$ 39.595</td>
-            <td class="num-cell" data-sort="-1.0">-1</td>
+            <td class="num-cell" data-sort="43113.0">$ 43.113</td>
+            <td class="num-cell" data-sort="0">0</td>
             <td><code>5868806</code></td>
             <td><code>T11B120-AL</code></td>
             <td class="num-cell" data-sort="41.9">$ 41</td>
             <td class="num-cell" data-sort="71.0">71</td>
             <td><code></code></td>
             <td><code>T11B120-AL</code></td>
-            <td class="num-cell" data-sort="41.8">$ 41</td>
+            <td class="num-cell" data-sort="42.2">$ 42</td>
             <td class="num-cell" data-sort="50.0">50</td>
-            <td><code></code></td>
-            <td><code></code></td>
-            <td class="num-cell" data-sort="0"><span style="color: var(--text-muted);">—</span></td>
-            <td class="num-cell" data-sort="0"><span style="color: var(--text-muted);">—</span></td>
-        </tr><tr>
-            <td><a href="https://www.pcfactory.cl/producto/54588" target="_blank" style="color: var(--accent-blue); text-decoration: none;">54588</a></td>
-            <td class="num-cell" data-sort="44567.0">$ 44.567</td>
-            <td class="num-cell" data-sort="-1.0">-1</td>
-            <td><code>5868763</code></td>
-            <td><code>T11A220-AL</code></td>
-            <td class="num-cell" data-sort="43.3">$ 43</td>
-            <td class="num-cell" data-sort="136.0">136</td>
-            <td><code></code></td>
-            <td><code>T11A220-AL</code></td>
-            <td class="num-cell" data-sort="43.2">$ 43</td>
-            <td class="num-cell" data-sort="28.0">28</td>
-            <td><code></code></td>
-            <td><code></code></td>
-            <td class="num-cell" data-sort="0"><span style="color: var(--text-muted);">—</span></td>
-            <td class="num-cell" data-sort="0"><span style="color: var(--text-muted);">—</span></td>
-        </tr><tr>
-            <td><a href="https://www.pcfactory.cl/producto/54589" target="_blank" style="color: var(--accent-blue); text-decoration: none;">54589</a></td>
-            <td class="num-cell" data-sort="44567.0">$ 44.567</td>
-            <td class="num-cell" data-sort="-1.0">-1</td>
-            <td><code>5868764</code></td>
-            <td><code>T11A320-AL</code></td>
-            <td class="num-cell" data-sort="43.3">$ 43</td>
-            <td class="num-cell" data-sort="202.0">202</td>
-            <td><code></code></td>
-            <td><code>T11A320-AL</code></td>
-            <td class="num-cell" data-sort="43.2">$ 43</td>
-            <td class="num-cell" data-sort="40.0">40</td>
-            <td><code></code></td>
-            <td><code></code></td>
-            <td class="num-cell" data-sort="0"><span style="color: var(--text-muted);">—</span></td>
-            <td class="num-cell" data-sort="0"><span style="color: var(--text-muted);">—</span></td>
-        </tr><tr>
-            <td><a href="https://www.pcfactory.cl/producto/54590" target="_blank" style="color: var(--accent-blue); text-decoration: none;">54590</a></td>
-            <td class="num-cell" data-sort="44567.0">$ 44.567</td>
-            <td class="num-cell" data-sort="-1.0">-1</td>
-            <td><code>5868805</code></td>
-            <td><code>T11A420-AL</code></td>
-            <td class="num-cell" data-sort="43.3">$ 43</td>
-            <td class="num-cell" data-sort="200.0">200</td>
-            <td><code></code></td>
-            <td><code>T11A420-AL</code></td>
-            <td class="num-cell" data-sort="43.2">$ 43</td>
-            <td class="num-cell" data-sort="47.0">47</td>
             <td><code></code></td>
             <td><code></code></td>
             <td class="num-cell" data-sort="0"><span style="color: var(--text-muted);">—</span></td>
@@ -3590,7 +3398,7 @@
             <td class="num-cell" data-sort="48.0">48</td>
             <td><code></code></td>
             <td><code>K68008WW</code></td>
-            <td class="num-cell" data-sort="24.1">$ 24</td>
+            <td class="num-cell" data-sort="24.2">$ 24</td>
             <td class="num-cell" data-sort="50.0">50</td>
             <td><code></code></td>
             <td><code></code></td>
@@ -3638,7 +3446,7 @@
             <td class="num-cell" data-sort="26.0">26</td>
             <td><code></code></td>
             <td><code>CF500A</code></td>
-            <td class="num-cell" data-sort="80.6">$ 80</td>
+            <td class="num-cell" data-sort="80.8">$ 80</td>
             <td class="num-cell" data-sort="1.0">1</td>
             <td><code></code></td>
             <td><code></code></td>
@@ -3686,7 +3494,7 @@
             <td class="num-cell" data-sort="85.0">85</td>
             <td><code></code></td>
             <td><code>40AY0090IT</code></td>
-            <td class="num-cell" data-sort="175.9">$ 175</td>
+            <td class="num-cell" data-sort="181.2">$ 181</td>
             <td class="num-cell" data-sort="7.0">7</td>
             <td><code></code></td>
             <td><code></code></td>
@@ -3782,7 +3590,7 @@
             <td class="num-cell" data-sort="53.0">53</td>
             <td><code></code></td>
             <td><code>LS27FM501ELXZS</code></td>
-            <td class="num-cell" data-sort="149.8">$ 149</td>
+            <td class="num-cell" data-sort="151.0">$ 151</td>
             <td class="num-cell" data-sort="20.0">20</td>
             <td><code></code></td>
             <td><code></code></td>
@@ -3791,14 +3599,14 @@
         </tr><tr>
             <td><a href="https://www.pcfactory.cl/producto/55306" target="_blank" style="color: var(--accent-blue); text-decoration: none;">55306</a></td>
             <td class="num-cell" data-sort="190409.0">$ 190.409</td>
-            <td class="num-cell" data-sort="80.0">80</td>
+            <td class="num-cell" data-sort="79.0">79</td>
             <td><code>6783816</code></td>
             <td><code>LS32FG500ELXZS</code></td>
             <td class="num-cell" data-sort="161.0">$ 161</td>
             <td class="num-cell" data-sort="163.0">163</td>
             <td><code></code></td>
             <td><code>LS32FG500ELXZS</code></td>
-            <td class="num-cell" data-sort="164.5">$ 164</td>
+            <td class="num-cell" data-sort="166.1">$ 166</td>
             <td class="num-cell" data-sort="50.0">50</td>
             <td><code></code></td>
             <td><code></code></td>
@@ -3811,7 +3619,7 @@
             <td><code>4797999</code></td>
             <td><code>ZT41142-T010000Z</code></td>
             <td class="num-cell" data-sort="995.0">$ 995</td>
-            <td class="num-cell" data-sort="3.0">3</td>
+            <td class="num-cell" data-sort="1.0">1</td>
             <td><code>100002627</code></td>
             <td><code>ZT41142-T010000Z</code></td>
             <td class="num-cell" data-sort="976.9">$ 976</td>
@@ -3830,7 +3638,7 @@
             <td class="num-cell" data-sort="172.0">172</td>
             <td><code></code></td>
             <td><code>21QD001FCL</code></td>
-            <td class="num-cell" data-sort="1465.0">$ 1.465</td>
+            <td class="num-cell" data-sort="1692.0">$ 1.692</td>
             <td class="num-cell" data-sort="17.0">17</td>
             <td><code></code></td>
             <td><code></code></td>
@@ -3843,7 +3651,7 @@
             <td><code>6677813</code></td>
             <td><code>21NY001DCL</code></td>
             <td class="num-cell" data-sort="2715.0">$ 2.715</td>
-            <td class="num-cell" data-sort="21.0">21</td>
+            <td class="num-cell" data-sort="18.0">18</td>
             <td><code></code></td>
             <td><code>21NY001DCL</code></td>
             <td class="num-cell" data-sort="2697.0">$ 2.697</td>
@@ -3870,8 +3678,8 @@
             <td class="num-cell" data-sort="0"><span style="color: var(--text-muted);">—</span></td>
         </tr><tr>
             <td><a href="https://www.pcfactory.cl/producto/55552" target="_blank" style="color: var(--accent-blue); text-decoration: none;">55552</a></td>
-            <td class="num-cell" data-sort="1082773.0">$ 1.082.773</td>
-            <td class="num-cell" data-sort="-2.0">-2</td>
+            <td class="num-cell" data-sort="1634519.0">$ 1.634.519</td>
+            <td class="num-cell" data-sort="0">0</td>
             <td><code>6677814</code></td>
             <td><code>21QD001GCL</code></td>
             <td class="num-cell" data-sort="1746.0">$ 1.746</td>
@@ -3951,11 +3759,11 @@
         </tr><tr>
             <td><a href="https://www.pcfactory.cl/producto/55805" target="_blank" style="color: var(--accent-blue); text-decoration: none;">55805</a></td>
             <td class="num-cell" data-sort="10512.0">$ 10.512</td>
-            <td class="num-cell" data-sort="0">0</td>
+            <td class="num-cell" data-sort="-1.0">-1</td>
             <td><code>6516246</code></td>
             <td><code>4X31R64424</code></td>
             <td class="num-cell" data-sort="14.91">$ 14</td>
-            <td class="num-cell" data-sort="494.0">494</td>
+            <td class="num-cell" data-sort="493.0">493</td>
             <td><code></code></td>
             <td><code>4X31R64424</code></td>
             <td class="num-cell" data-sort="16.9">$ 16</td>
@@ -3970,8 +3778,8 @@
             <td class="num-cell" data-sort="0">0</td>
             <td><code>6739192</code></td>
             <td><code>21SS000LCL</code></td>
-            <td class="num-cell" data-sort="1160.0">$ 1.160</td>
-            <td class="num-cell" data-sort="48.0">48</td>
+            <td class="num-cell" data-sort="1244.0">$ 1.244</td>
+            <td class="num-cell" data-sort="46.0">46</td>
             <td><code></code></td>
             <td><code>21SS000LCL</code></td>
             <td class="num-cell" data-sort="1216.0">$ 1.216</td>
@@ -3999,7 +3807,7 @@
         </tr><tr>
             <td><a href="https://www.pcfactory.cl/producto/55810" target="_blank" style="color: var(--accent-blue); text-decoration: none;">55810</a></td>
             <td class="num-cell" data-sort="24762.0">$ 24.762</td>
-            <td class="num-cell" data-sort="1.0">1</td>
+            <td class="num-cell" data-sort="2.0">2</td>
             <td><code>6628178</code></td>
             <td><code>4X31R64500</code></td>
             <td class="num-cell" data-sort="23.42">$ 23</td>
@@ -4019,7 +3827,7 @@
             <td><code>5685356</code></td>
             <td><code>4X40T84059</code></td>
             <td class="num-cell" data-sort="10.89">$ 10</td>
-            <td class="num-cell" data-sort="747.0">747</td>
+            <td class="num-cell" data-sort="547.0">547</td>
             <td><code></code></td>
             <td><code>4X40T84059</code></td>
             <td class="num-cell" data-sort="12.7">$ 12</td>
@@ -4055,19 +3863,19 @@
             <td><code>100002589</code></td>
             <td><code>DS4608-SR7U2100SGW</code></td>
             <td class="num-cell" data-sort="141.0">$ 141</td>
-            <td class="num-cell" data-sort="25.0">25</td>
+            <td class="num-cell" data-sort="20.0">20</td>
             <td><code></code></td>
             <td><code></code></td>
             <td class="num-cell" data-sort="0"><span style="color: var(--text-muted);">—</span></td>
             <td class="num-cell" data-sort="0"><span style="color: var(--text-muted);">—</span></td>
         </tr><tr>
             <td><a href="https://www.pcfactory.cl/producto/55832" target="_blank" style="color: var(--accent-blue); text-decoration: none;">55832</a></td>
-            <td class="num-cell" data-sort="78000.0">$ 78.000</td>
-            <td class="num-cell" data-sort="-2.0">-2</td>
+            <td class="num-cell" data-sort="77447.0">$ 77.447</td>
+            <td class="num-cell" data-sort="0">0</td>
             <td><code>6720114</code></td>
             <td><code>64B5KAR1CL</code></td>
             <td class="num-cell" data-sort="74.53">$ 74</td>
-            <td class="num-cell" data-sort="193.0">193</td>
+            <td class="num-cell" data-sort="42.0">42</td>
             <td><code></code></td>
             <td><code>64B5KAR1CL</code></td>
             <td class="num-cell" data-sort="79.6">$ 79</td>
@@ -4078,7 +3886,7 @@
             <td class="num-cell" data-sort="0"><span style="color: var(--text-muted);">—</span></td>
         </tr><tr>
             <td><a href="https://www.pcfactory.cl/producto/55859" target="_blank" style="color: var(--accent-blue); text-decoration: none;">55859</a></td>
-            <td class="num-cell" data-sort="672557.0">$ 672.557</td>
+            <td class="num-cell" data-sort="997638.0">$ 997.638</td>
             <td class="num-cell" data-sort="0">0</td>
             <td><code>6710673</code></td>
             <td><code>2GHTM</code></td>
@@ -4087,7 +3895,7 @@
             <td><code></code></td>
             <td><code>2GHTM</code></td>
             <td class="num-cell" data-sort="1033.0">$ 1.033</td>
-            <td class="num-cell" data-sort="36.0">36</td>
+            <td class="num-cell" data-sort="35.0">35</td>
             <td><code></code></td>
             <td><code></code></td>
             <td class="num-cell" data-sort="0"><span style="color: var(--text-muted);">—</span></td>
@@ -4103,7 +3911,7 @@
             <td><code>100001450</code></td>
             <td><code>PWR-WUA5V12W0US</code></td>
             <td class="num-cell" data-sort="12.2">$ 12</td>
-            <td class="num-cell" data-sort="17.0">17</td>
+            <td class="num-cell" data-sort="15.0">15</td>
             <td><code></code></td>
             <td><code></code></td>
             <td class="num-cell" data-sort="0"><span style="color: var(--text-muted);">—</span></td>
@@ -4118,7 +3926,7 @@
             <td class="num-cell" data-sort="1.0">1</td>
             <td><code></code></td>
             <td><code>V11HB73421</code></td>
-            <td class="num-cell" data-sort="723.9">$ 723</td>
+            <td class="num-cell" data-sort="729.7">$ 729</td>
             <td class="num-cell" data-sort="4.0">4</td>
             <td><code></code></td>
             <td><code></code></td>
@@ -4126,32 +3934,32 @@
             <td class="num-cell" data-sort="0"><span style="color: var(--text-muted);">—</span></td>
         </tr><tr>
             <td><a href="https://www.pcfactory.cl/producto/55934" target="_blank" style="color: var(--accent-blue); text-decoration: none;">55934</a></td>
-            <td class="num-cell" data-sort="968372.0">$ 968.372</td>
+            <td class="num-cell" data-sort="888712.0">$ 888.712</td>
             <td class="num-cell" data-sort="0">0</td>
             <td><code>6710672</code></td>
             <td><code>2V2PW</code></td>
             <td class="num-cell" data-sort="905.0">$ 905</td>
-            <td class="num-cell" data-sort="90.0">90</td>
+            <td class="num-cell" data-sort="89.0">89</td>
             <td><code></code></td>
             <td><code>2V2PW</code></td>
-            <td class="num-cell" data-sort="934.3">$ 934</td>
-            <td class="num-cell" data-sort="23.0">23</td>
+            <td class="num-cell" data-sort="934.0">$ 934</td>
+            <td class="num-cell" data-sort="22.0">22</td>
             <td><code></code></td>
             <td><code></code></td>
             <td class="num-cell" data-sort="0"><span style="color: var(--text-muted);">—</span></td>
             <td class="num-cell" data-sort="0"><span style="color: var(--text-muted);">—</span></td>
         </tr><tr>
             <td><a href="https://www.pcfactory.cl/producto/55935" target="_blank" style="color: var(--accent-blue); text-decoration: none;">55935</a></td>
-            <td class="num-cell" data-sort="1098070.0">$ 1.098.070</td>
-            <td class="num-cell" data-sort="-3.0">-3</td>
+            <td class="num-cell" data-sort="1070527.0">$ 1.070.527</td>
+            <td class="num-cell" data-sort="0">0</td>
             <td><code>6720118</code></td>
             <td><code>83GU0057CL</code></td>
             <td class="num-cell" data-sort="1044.0">$ 1.044</td>
             <td class="num-cell" data-sort="188.0">188</td>
             <td><code></code></td>
             <td><code>83GU0057CL</code></td>
-            <td class="num-cell" data-sort="950.1">$ 950</td>
-            <td class="num-cell" data-sort="50.0">50</td>
+            <td class="num-cell" data-sort="964.1">$ 964</td>
+            <td class="num-cell" data-sort="24.0">24</td>
             <td><code></code></td>
             <td><code></code></td>
             <td class="num-cell" data-sort="0"><span style="color: var(--text-muted);">—</span></td>
@@ -4183,7 +3991,7 @@
             <td><code>100002270</code></td>
             <td><code>ZC32-000CQ00LA00</code></td>
             <td class="num-cell" data-sort="1243.0">$ 1.243</td>
-            <td class="num-cell" data-sort="10.0">10</td>
+            <td class="num-cell" data-sort="9.0">9</td>
             <td><code></code></td>
             <td><code></code></td>
             <td class="num-cell" data-sort="0"><span style="color: var(--text-muted);">—</span></td>
@@ -4195,7 +4003,7 @@
             <td><code>5464805</code></td>
             <td><code>ZD4A042-301E00EZ</code></td>
             <td class="num-cell" data-sort="354.0">$ 354</td>
-            <td class="num-cell" data-sort="4.0">4</td>
+            <td class="num-cell" data-sort="2.0">2</td>
             <td><code>100015642</code></td>
             <td><code>ZD4A042-301E00EZ</code></td>
             <td class="num-cell" data-sort="361.8">$ 361</td>
@@ -4211,7 +4019,7 @@
             <td><code>6128954</code></td>
             <td><code>ZD4A022-D01E00EZ</code></td>
             <td class="num-cell" data-sort="292.8">$ 292</td>
-            <td class="num-cell" data-sort="7.0">7</td>
+            <td class="num-cell" data-sort="2.0">2</td>
             <td><code>100016893</code></td>
             <td><code>ZD4A022-D01E00EZ</code></td>
             <td class="num-cell" data-sort="298.0">$ 298</td>
@@ -4303,14 +4111,14 @@
         </tr><tr>
             <td><a href="https://www.pcfactory.cl/producto/56195" target="_blank" style="color: var(--accent-blue); text-decoration: none;">56195</a></td>
             <td class="num-cell" data-sort="129000.0">$ 129.000</td>
-            <td class="num-cell" data-sort="31.0">31</td>
+            <td class="num-cell" data-sort="23.0">23</td>
             <td><code>6783814</code></td>
             <td><code>LS27FG500ELXZS</code></td>
             <td class="num-cell" data-sort="166.5">$ 166</td>
             <td class="num-cell" data-sort="3.0">3</td>
             <td><code></code></td>
             <td><code>LS27FG500ELXZS</code></td>
-            <td class="num-cell" data-sort="160.5">$ 160</td>
+            <td class="num-cell" data-sort="161.8">$ 161</td>
             <td class="num-cell" data-sort="50.0">50</td>
             <td><code></code></td>
             <td><code></code></td>
@@ -4319,14 +4127,14 @@
         </tr><tr>
             <td><a href="https://www.pcfactory.cl/producto/56196" target="_blank" style="color: var(--accent-blue); text-decoration: none;">56196</a></td>
             <td class="num-cell" data-sort="223000.0">$ 223.000</td>
-            <td class="num-cell" data-sort="91.0">91</td>
+            <td class="num-cell" data-sort="90.0">90</td>
             <td><code>6783819</code></td>
             <td><code>LS27FG602ELXZS</code></td>
             <td class="num-cell" data-sort="237.8">$ 237</td>
             <td class="num-cell" data-sort="34.0">34</td>
             <td><code></code></td>
             <td><code>LS27FG602ELXZS</code></td>
-            <td class="num-cell" data-sort="213.0">$ 213</td>
+            <td class="num-cell" data-sort="215.4">$ 215</td>
             <td class="num-cell" data-sort="50.0">50</td>
             <td><code></code></td>
             <td><code></code></td>
@@ -4358,8 +4166,8 @@
             <td class="num-cell" data-sort="45.0">45</td>
             <td><code></code></td>
             <td><code>MDH74CI/A</code></td>
-            <td class="num-cell" data-sort="1278.0">$ 1.278</td>
-            <td class="num-cell" data-sort="8.0">8</td>
+            <td class="num-cell" data-sort="1288.0">$ 1.288</td>
+            <td class="num-cell" data-sort="2.0">2</td>
             <td><code></code></td>
             <td><code></code></td>
             <td class="num-cell" data-sort="0"><span style="color: var(--text-muted);">—</span></td>
@@ -4374,7 +4182,7 @@
             <td class="num-cell" data-sort="5.0">5</td>
             <td><code></code></td>
             <td><code>C12C937181</code></td>
-            <td class="num-cell" data-sort="34.3">$ 34</td>
+            <td class="num-cell" data-sort="34.6">$ 34</td>
             <td class="num-cell" data-sort="6.0">6</td>
             <td><code></code></td>
             <td><code></code></td>
@@ -4392,22 +4200,6 @@
             <td><code>Y5C5C</code></td>
             <td class="num-cell" data-sort="1251.0">$ 1.251</td>
             <td class="num-cell" data-sort="50.0">50</td>
-            <td><code></code></td>
-            <td><code></code></td>
-            <td class="num-cell" data-sort="0"><span style="color: var(--text-muted);">—</span></td>
-            <td class="num-cell" data-sort="0"><span style="color: var(--text-muted);">—</span></td>
-        </tr><tr>
-            <td><a href="https://www.pcfactory.cl/producto/56498" target="_blank" style="color: var(--accent-blue); text-decoration: none;">56498</a></td>
-            <td class="num-cell" data-sort="32789.0">$ 32.789</td>
-            <td class="num-cell" data-sort="0">0</td>
-            <td><code>6269896</code></td>
-            <td><code>90XB08T0-BBP000</code></td>
-            <td class="num-cell" data-sort="33.42">$ 33</td>
-            <td class="num-cell" data-sort="25.0">25</td>
-            <td><code></code></td>
-            <td><code>90XB08T0-BBP000</code></td>
-            <td class="num-cell" data-sort="33.9">$ 33</td>
-            <td class="num-cell" data-sort="7.0">7</td>
             <td><code></code></td>
             <td><code></code></td>
             <td class="num-cell" data-sort="0"><span style="color: var(--text-muted);">—</span></td>
@@ -4486,7 +4278,7 @@
             <td class="num-cell" data-sort="2.0">2</td>
             <td><code></code></td>
             <td><code>B11B273201</code></td>
-            <td class="num-cell" data-sort="336.6">$ 336</td>
+            <td class="num-cell" data-sort="339.3">$ 339</td>
             <td class="num-cell" data-sort="1.0">1</td>
             <td><code></code></td>
             <td><code></code></td>
@@ -4502,24 +4294,8 @@
             <td class="num-cell" data-sort="79.0">79</td>
             <td><code>100020468</code></td>
             <td><code>C31CL47022</code></td>
-            <td class="num-cell" data-sort="136.3">$ 136</td>
-            <td class="num-cell" data-sort="11.0">11</td>
-            <td><code></code></td>
-            <td><code></code></td>
-            <td class="num-cell" data-sort="0"><span style="color: var(--text-muted);">—</span></td>
-            <td class="num-cell" data-sort="0"><span style="color: var(--text-muted);">—</span></td>
-        </tr><tr>
-            <td><a href="https://www.pcfactory.cl/producto/56562" target="_blank" style="color: var(--accent-blue); text-decoration: none;">56562</a></td>
-            <td class="num-cell" data-sort="1615453.0">$ 1.615.453</td>
-            <td class="num-cell" data-sort="0">0</td>
-            <td><code>6607787</code></td>
-            <td><code>V11HA70020</code></td>
-            <td class="num-cell" data-sort="1431.0">$ 1.431</td>
-            <td class="num-cell" data-sort="8.0">8</td>
-            <td><code></code></td>
-            <td><code>V11HA70020</code></td>
-            <td class="num-cell" data-sort="1333.0">$ 1.333</td>
-            <td class="num-cell" data-sort="4.0">4</td>
+            <td class="num-cell" data-sort="137.4">$ 137</td>
+            <td class="num-cell" data-sort="9.0">9</td>
             <td><code></code></td>
             <td><code></code></td>
             <td class="num-cell" data-sort="0"><span style="color: var(--text-muted);">—</span></td>
@@ -4527,30 +4303,14 @@
         </tr><tr>
             <td><a href="https://www.pcfactory.cl/producto/56566" target="_blank" style="color: var(--accent-blue); text-decoration: none;">56566</a></td>
             <td class="num-cell" data-sort="170000.0">$ 170.000</td>
-            <td class="num-cell" data-sort="26.0">26</td>
+            <td class="num-cell" data-sort="25.0">25</td>
             <td><code>6822542</code></td>
             <td><code>LS27HG400ELXZS</code></td>
             <td class="num-cell" data-sort="140.2">$ 140</td>
             <td class="num-cell" data-sort="78.0">78</td>
             <td><code></code></td>
             <td><code>LS27HG400ELXZS</code></td>
-            <td class="num-cell" data-sort="146.0">$ 146</td>
-            <td class="num-cell" data-sort="50.0">50</td>
-            <td><code></code></td>
-            <td><code></code></td>
-            <td class="num-cell" data-sort="0"><span style="color: var(--text-muted);">—</span></td>
-            <td class="num-cell" data-sort="0"><span style="color: var(--text-muted);">—</span></td>
-        </tr><tr>
-            <td><a href="https://www.pcfactory.cl/producto/56579" target="_blank" style="color: var(--accent-blue); text-decoration: none;">56579</a></td>
-            <td class="num-cell" data-sort="63581.0">$ 63.581</td>
-            <td class="num-cell" data-sort="0">0</td>
-            <td><code>3519185</code></td>
-            <td><code>DS2208-SR7U2100SGW</code></td>
-            <td class="num-cell" data-sort="71.88">$ 71</td>
-            <td class="num-cell" data-sort="148.0">148</td>
-            <td><code>100001628</code></td>
-            <td><code>DS2208-SR7U2100SGW</code></td>
-            <td class="num-cell" data-sort="70.2">$ 70</td>
+            <td class="num-cell" data-sort="147.4">$ 147</td>
             <td class="num-cell" data-sort="50.0">50</td>
             <td><code></code></td>
             <td><code></code></td>
@@ -4566,8 +4326,8 @@
             <td class="num-cell" data-sort="6.0">6</td>
             <td><code></code></td>
             <td><code>K60382WW</code></td>
-            <td class="num-cell" data-sort="39.0">$ 39</td>
-            <td class="num-cell" data-sort="5.0">5</td>
+            <td class="num-cell" data-sort="39.3">$ 39</td>
+            <td class="num-cell" data-sort="3.0">3</td>
             <td><code></code></td>
             <td><code></code></td>
             <td class="num-cell" data-sort="0"><span style="color: var(--text-muted);">—</span></td>
@@ -4589,22 +4349,6 @@
             <td class="num-cell" data-sort="0"><span style="color: var(--text-muted);">—</span></td>
             <td class="num-cell" data-sort="0"><span style="color: var(--text-muted);">—</span></td>
         </tr><tr>
-            <td><a href="https://www.pcfactory.cl/producto/56591" target="_blank" style="color: var(--accent-blue); text-decoration: none;">56591</a></td>
-            <td class="num-cell" data-sort="41722.0">$ 41.722</td>
-            <td class="num-cell" data-sort="0">0</td>
-            <td><code>6812849</code></td>
-            <td><code>K72486ES</code></td>
-            <td class="num-cell" data-sort="37.21">$ 37</td>
-            <td class="num-cell" data-sort="11.0">11</td>
-            <td><code></code></td>
-            <td><code>K72486ES</code></td>
-            <td class="num-cell" data-sort="38.2">$ 38</td>
-            <td class="num-cell" data-sort="4.0">4</td>
-            <td><code></code></td>
-            <td><code></code></td>
-            <td class="num-cell" data-sort="0"><span style="color: var(--text-muted);">—</span></td>
-            <td class="num-cell" data-sort="0"><span style="color: var(--text-muted);">—</span></td>
-        </tr><tr>
             <td><a href="https://www.pcfactory.cl/producto/56596" target="_blank" style="color: var(--accent-blue); text-decoration: none;">56596</a></td>
             <td class="num-cell" data-sort="14277.0">$ 14.277</td>
             <td class="num-cell" data-sort="0">0</td>
@@ -4614,8 +4358,8 @@
             <td class="num-cell" data-sort="1.0">1</td>
             <td><code></code></td>
             <td><code>K50420WW</code></td>
-            <td class="num-cell" data-sort="16.8">$ 16</td>
-            <td class="num-cell" data-sort="48.0">48</td>
+            <td class="num-cell" data-sort="16.9">$ 16</td>
+            <td class="num-cell" data-sort="47.0">47</td>
             <td><code></code></td>
             <td><code></code></td>
             <td class="num-cell" data-sort="0"><span style="color: var(--text-muted);">—</span></td>
@@ -4627,11 +4371,11 @@
             <td><code>6750978</code></td>
             <td><code>K75575</code></td>
             <td class="num-cell" data-sort="9.88">$ 9</td>
-            <td class="num-cell" data-sort="185.0">185</td>
+            <td class="num-cell" data-sort="184.0">184</td>
             <td><code></code></td>
             <td><code>K75575</code></td>
-            <td class="num-cell" data-sort="10.2">$ 10</td>
-            <td class="num-cell" data-sort="50.0">50</td>
+            <td class="num-cell" data-sort="10.3">$ 10</td>
+            <td class="num-cell" data-sort="10.0">10</td>
             <td><code></code></td>
             <td><code></code></td>
             <td class="num-cell" data-sort="0"><span style="color: var(--text-muted);">—</span></td>
@@ -4662,7 +4406,7 @@
             <td class="num-cell" data-sort="93.0">93</td>
             <td><code></code></td>
             <td><code>K72485ES</code></td>
-            <td class="num-cell" data-sort="27.0">$ 27</td>
+            <td class="num-cell" data-sort="26.9">$ 26</td>
             <td class="num-cell" data-sort="11.0">11</td>
             <td><code></code></td>
             <td><code></code></td>
@@ -4694,7 +4438,7 @@
             <td class="num-cell" data-sort="21.0">21</td>
             <td><code></code></td>
             <td><code>LS25HG400ELXZS</code></td>
-            <td class="num-cell" data-sort="141.6">$ 141</td>
+            <td class="num-cell" data-sort="142.8">$ 142</td>
             <td class="num-cell" data-sort="50.0">50</td>
             <td><code></code></td>
             <td><code></code></td>
@@ -4707,11 +4451,11 @@
             <td><code>6113895</code></td>
             <td><code>TN219C</code></td>
             <td class="num-cell" data-sort="52.62">$ 52</td>
-            <td class="num-cell" data-sort="38.0">38</td>
+            <td class="num-cell" data-sort="28.0">28</td>
             <td><code></code></td>
             <td><code>TN219C</code></td>
-            <td class="num-cell" data-sort="52.7">$ 52</td>
-            <td class="num-cell" data-sort="24.0">24</td>
+            <td class="num-cell" data-sort="53.1">$ 53</td>
+            <td class="num-cell" data-sort="23.0">23</td>
             <td><code></code></td>
             <td><code></code></td>
             <td class="num-cell" data-sort="0"><span style="color: var(--text-muted);">—</span></td>
@@ -4723,11 +4467,11 @@
             <td><code>6113901</code></td>
             <td><code>TN219Y</code></td>
             <td class="num-cell" data-sort="52.62">$ 52</td>
-            <td class="num-cell" data-sort="85.0">85</td>
+            <td class="num-cell" data-sort="75.0">75</td>
             <td><code></code></td>
             <td><code>TN219Y</code></td>
-            <td class="num-cell" data-sort="52.7">$ 52</td>
-            <td class="num-cell" data-sort="24.0">24</td>
+            <td class="num-cell" data-sort="53.1">$ 53</td>
+            <td class="num-cell" data-sort="23.0">23</td>
             <td><code></code></td>
             <td><code></code></td>
             <td class="num-cell" data-sort="0"><span style="color: var(--text-muted);">—</span></td>
@@ -4771,7 +4515,7 @@
             <td><code>5336933</code></td>
             <td><code>BX8071512100</code></td>
             <td class="num-cell" data-sort="119.7">$ 119</td>
-            <td class="num-cell" data-sort="405.0">405</td>
+            <td class="num-cell" data-sort="403.0">403</td>
             <td><code></code></td>
             <td><code>BX8071512100</code></td>
             <td class="num-cell" data-sort="126.7">$ 126</td>
@@ -4791,7 +4535,7 @@
             <td><code>100017964</code></td>
             <td><code>TRG-TC2L-SNP1-01</code></td>
             <td class="num-cell" data-sort="62.2">$ 62</td>
-            <td class="num-cell" data-sort="17.0">17</td>
+            <td class="num-cell" data-sort="15.0">15</td>
             <td><code></code></td>
             <td><code></code></td>
             <td class="num-cell" data-sort="0"><span style="color: var(--text-muted);">—</span></td>
@@ -4807,7 +4551,7 @@
             <td><code></code></td>
             <td><code>21SJ00VHCL</code></td>
             <td class="num-cell" data-sort="1126.0">$ 1.126</td>
-            <td class="num-cell" data-sort="37.0">37</td>
+            <td class="num-cell" data-sort="36.0">36</td>
             <td><code></code></td>
             <td><code></code></td>
             <td class="num-cell" data-sort="0"><span style="color: var(--text-muted);">—</span></td>
@@ -4822,7 +4566,7 @@
             <td class="num-cell" data-sort="9.0">9</td>
             <td><code></code></td>
             <td><code>LS32FM902SLXZS</code></td>
-            <td class="num-cell" data-sort="796.5">$ 796</td>
+            <td class="num-cell" data-sort="804.8">$ 804</td>
             <td class="num-cell" data-sort="5.0">5</td>
             <td><code></code></td>
             <td><code></code></td>
@@ -4838,7 +4582,7 @@
             <td class="num-cell" data-sort="41.0">41</td>
             <td><code></code></td>
             <td><code>LSD600W</code></td>
-            <td class="num-cell" data-sort="610.5">$ 610</td>
+            <td class="num-cell" data-sort="610.1">$ 610</td>
             <td class="num-cell" data-sort="50.0">50</td>
             <td><code></code></td>
             <td><code></code></td>
@@ -4870,7 +4614,7 @@
             <td class="num-cell" data-sort="37.0">37</td>
             <td><code></code></td>
             <td><code>TN419Y</code></td>
-            <td class="num-cell" data-sort="146.5">$ 146</td>
+            <td class="num-cell" data-sort="147.6">$ 147</td>
             <td class="num-cell" data-sort="50.0">50</td>
             <td><code></code></td>
             <td><code></code></td>
@@ -4934,7 +4678,7 @@
             <td class="num-cell" data-sort="2.0">2</td>
             <td><code></code></td>
             <td><code>LS49DG950SLXZS</code></td>
-            <td class="num-cell" data-sort="1000.0">$ 1.000</td>
+            <td class="num-cell" data-sort="1008.0">$ 1.008</td>
             <td class="num-cell" data-sort="3.0">3</td>
             <td><code></code></td>
             <td><code></code></td>
@@ -4943,14 +4687,14 @@
         </tr><tr>
             <td><a href="https://www.pcfactory.cl/producto/57364" target="_blank" style="color: var(--accent-blue); text-decoration: none;">57364</a></td>
             <td class="num-cell" data-sort="115091.0">$ 115.091</td>
-            <td class="num-cell" data-sort="-4.0">-4</td>
+            <td class="num-cell" data-sort="-2.0">-2</td>
             <td><code>6751452</code></td>
             <td><code>C31CL45001</code></td>
             <td class="num-cell" data-sort="118.5">$ 118</td>
             <td class="num-cell" data-sort="169.0">169</td>
             <td><code>100020406</code></td>
             <td><code>C31CL45001</code></td>
-            <td class="num-cell" data-sort="113.0">$ 113</td>
+            <td class="num-cell" data-sort="113.9">$ 113</td>
             <td class="num-cell" data-sort="48.0">48</td>
             <td><code></code></td>
             <td><code></code></td>
@@ -4966,7 +4710,7 @@
             <td class="num-cell" data-sort="18.0">18</td>
             <td><code></code></td>
             <td><code>T671600</code></td>
-            <td class="num-cell" data-sort="15.8">$ 15</td>
+            <td class="num-cell" data-sort="15.9">$ 15</td>
             <td class="num-cell" data-sort="50.0">50</td>
             <td><code></code></td>
             <td><code></code></td>
@@ -4982,7 +4726,7 @@
             <td class="num-cell" data-sort="1.0">1</td>
             <td><code></code></td>
             <td><code>C11CH43303</code></td>
-            <td class="num-cell" data-sort="309.3">$ 309</td>
+            <td class="num-cell" data-sort="311.7">$ 311</td>
             <td class="num-cell" data-sort="1.0">1</td>
             <td><code></code></td>
             <td><code></code></td>
@@ -4998,8 +4742,8 @@
             <td class="num-cell" data-sort="4.0">4</td>
             <td><code></code></td>
             <td><code>PT-P900W</code></td>
-            <td class="num-cell" data-sort="243.8">$ 243</td>
-            <td class="num-cell" data-sort="1.0">1</td>
+            <td class="num-cell" data-sort="245.7">$ 245</td>
+            <td class="num-cell" data-sort="2.0">2</td>
             <td><code></code></td>
             <td><code></code></td>
             <td class="num-cell" data-sort="0"><span style="color: var(--text-muted);">—</span></td>
@@ -5062,7 +4806,7 @@
             <td class="num-cell" data-sort="4.0">4</td>
             <td><code></code></td>
             <td><code>V11HA80021</code></td>
-            <td class="num-cell" data-sort="1597.0">$ 1.597</td>
+            <td class="num-cell" data-sort="1493.0">$ 1.493</td>
             <td class="num-cell" data-sort="5.0">5</td>
             <td><code></code></td>
             <td><code></code></td>
@@ -5094,7 +4838,7 @@
             <td class="num-cell" data-sort="5.0">5</td>
             <td><code></code></td>
             <td><code>V12H007A23</code></td>
-            <td class="num-cell" data-sort="198.6">$ 198</td>
+            <td class="num-cell" data-sort="200.1">$ 200</td>
             <td class="num-cell" data-sort="1.0">1</td>
             <td><code></code></td>
             <td><code></code></td>
@@ -5167,7 +4911,7 @@
         </tr><tr>
             <td><a href="https://www.pcfactory.cl/producto/57862" target="_blank" style="color: var(--accent-blue); text-decoration: none;">57862</a></td>
             <td class="num-cell" data-sort="18900.0">$ 18.900</td>
-            <td class="num-cell" data-sort="512.0">512</td>
+            <td class="num-cell" data-sort="490.0">490</td>
             <td><code>6456330</code></td>
             <td><code>A1KY6AA</code></td>
             <td class="num-cell" data-sort="24.46">$ 24</td>
@@ -5190,24 +4934,8 @@
             <td class="num-cell" data-sort="254.0">254</td>
             <td><code></code></td>
             <td><code>90NX0AP1-M000T0</code></td>
-            <td class="num-cell" data-sort="1071.0">$ 1.071</td>
+            <td class="num-cell" data-sort="1079.0">$ 1.079</td>
             <td class="num-cell" data-sort="50.0">50</td>
-            <td><code></code></td>
-            <td><code></code></td>
-            <td class="num-cell" data-sort="0"><span style="color: var(--text-muted);">—</span></td>
-            <td class="num-cell" data-sort="0"><span style="color: var(--text-muted);">—</span></td>
-        </tr><tr>
-            <td><a href="https://www.pcfactory.cl/producto/57922" target="_blank" style="color: var(--accent-blue); text-decoration: none;">57922</a></td>
-            <td class="num-cell" data-sort="231308.0">$ 231.308</td>
-            <td class="num-cell" data-sort="-2.0">-2</td>
-            <td><code>6720109</code></td>
-            <td><code>64AAGAR2CL</code></td>
-            <td class="num-cell" data-sort="223.6">$ 223</td>
-            <td class="num-cell" data-sort="50.0">50</td>
-            <td><code></code></td>
-            <td><code>64AAGAR2CL</code></td>
-            <td class="num-cell" data-sort="237.2">$ 237</td>
-            <td class="num-cell" data-sort="22.0">22</td>
             <td><code></code></td>
             <td><code></code></td>
             <td class="num-cell" data-sort="0"><span style="color: var(--text-muted);">—</span></td>
@@ -5246,8 +4974,8 @@
             <td class="num-cell" data-sort="0"><span style="color: var(--text-muted);">—</span></td>
         </tr><tr>
             <td><a href="https://www.pcfactory.cl/producto/58021" target="_blank" style="color: var(--accent-blue); text-decoration: none;">58021</a></td>
-            <td class="num-cell" data-sort="825512.0">$ 825.512</td>
-            <td class="num-cell" data-sort="-2.0">-2</td>
+            <td class="num-cell" data-sort="810654.0">$ 810.654</td>
+            <td class="num-cell" data-sort="0">0</td>
             <td><code>6808459</code></td>
             <td><code>LSD500HD</code></td>
             <td class="num-cell" data-sort="790.9">$ 790</td>
@@ -5335,7 +5063,7 @@
             <td><code></code></td>
             <td><code>PBB60018CL</code></td>
             <td class="num-cell" data-sort="870.3">$ 870</td>
-            <td class="num-cell" data-sort="37.0">37</td>
+            <td class="num-cell" data-sort="36.0">36</td>
             <td><code></code></td>
             <td><code></code></td>
             <td class="num-cell" data-sort="0"><span style="color: var(--text-muted);">—</span></td>
@@ -5358,8 +5086,8 @@
             <td class="num-cell" data-sort="0"><span style="color: var(--text-muted);">—</span></td>
         </tr><tr>
             <td><a href="https://www.pcfactory.cl/producto/58240" target="_blank" style="color: var(--accent-blue); text-decoration: none;">58240</a></td>
-            <td class="num-cell" data-sort="115597.0">$ 115.597</td>
-            <td class="num-cell" data-sort="-1.0">-1</td>
+            <td class="num-cell" data-sort="113440.0">$ 113.440</td>
+            <td class="num-cell" data-sort="0">0</td>
             <td><code>5133736</code></td>
             <td><code>BX1200MI-MS</code></td>
             <td class="num-cell" data-sort="110.7">$ 110</td>
@@ -5382,7 +5110,7 @@
             <td class="num-cell" data-sort="11.0">11</td>
             <td><code></code></td>
             <td><code>LS27HG610SLXZS</code></td>
-            <td class="num-cell" data-sort="446.3">$ 446</td>
+            <td class="num-cell" data-sort="451.1">$ 451</td>
             <td class="num-cell" data-sort="8.0">8</td>
             <td><code></code></td>
             <td><code></code></td>
@@ -5423,14 +5151,14 @@
         </tr><tr>
             <td><a href="https://www.pcfactory.cl/producto/58383" target="_blank" style="color: var(--accent-blue); text-decoration: none;">58383</a></td>
             <td class="num-cell" data-sort="107000.0">$ 107.000</td>
-            <td class="num-cell" data-sort="24.0">24</td>
+            <td class="num-cell" data-sort="22.0">22</td>
             <td><code>6904717</code></td>
             <td><code>LS27HG300ELXZS</code></td>
             <td class="num-cell" data-sort="100.3">$ 100</td>
             <td class="num-cell" data-sort="110.0">110</td>
             <td><code></code></td>
             <td><code>LS27HG300ELXZS</code></td>
-            <td class="num-cell" data-sort="114.5">$ 114</td>
+            <td class="num-cell" data-sort="115.4">$ 115</td>
             <td class="num-cell" data-sort="50.0">50</td>
             <td><code></code></td>
             <td><code></code></td>
@@ -5454,11 +5182,11 @@
             <td class="num-cell" data-sort="0"><span style="color: var(--text-muted);">—</span></td>
         </tr><tr>
             <td><a href="https://www.pcfactory.cl/producto/58416" target="_blank" style="color: var(--accent-blue); text-decoration: none;">58416</a></td>
-            <td class="num-cell" data-sort="84711.0">$ 84.711</td>
-            <td class="num-cell" data-sort="-7.0">-7</td>
+            <td class="num-cell" data-sort="83802.0">$ 83.802</td>
+            <td class="num-cell" data-sort="-3.0">-3</td>
             <td><code>6616914</code></td>
             <td><code>90MB1DS0-M1EAY0</code></td>
-            <td class="num-cell" data-sort="81.53">$ 81</td>
+            <td class="num-cell" data-sort="81.52">$ 81</td>
             <td class="num-cell" data-sort="109.0">109</td>
             <td><code></code></td>
             <td><code>90MB1DS0-M1EAY0</code></td>
@@ -5470,8 +5198,8 @@
             <td class="num-cell" data-sort="0"><span style="color: var(--text-muted);">—</span></td>
         </tr><tr>
             <td><a href="https://www.pcfactory.cl/producto/58432" target="_blank" style="color: var(--accent-blue); text-decoration: none;">58432</a></td>
-            <td class="num-cell" data-sort="1758311.0">$ 1.758.311</td>
-            <td class="num-cell" data-sort="-2.0">-2</td>
+            <td class="num-cell" data-sort="1720768.0">$ 1.720.768</td>
+            <td class="num-cell" data-sort="-1.0">-1</td>
             <td><code>6820075</code></td>
             <td><code>IFP8635</code></td>
             <td class="num-cell" data-sort="1679.0">$ 1.679</td>
@@ -5479,23 +5207,23 @@
             <td><code></code></td>
             <td><code>IFP8635</code></td>
             <td class="num-cell" data-sort="1639.0">$ 1.639</td>
-            <td class="num-cell" data-sort="27.0">27</td>
+            <td class="num-cell" data-sort="28.0">28</td>
             <td><code></code></td>
             <td><code></code></td>
             <td class="num-cell" data-sort="0"><span style="color: var(--text-muted);">—</span></td>
             <td class="num-cell" data-sort="0"><span style="color: var(--text-muted);">—</span></td>
         </tr><tr>
             <td><a href="https://www.pcfactory.cl/producto/58443" target="_blank" style="color: var(--accent-blue); text-decoration: none;">58443</a></td>
-            <td class="num-cell" data-sort="322342.0">$ 322.342</td>
-            <td class="num-cell" data-sort="-1.0">-1</td>
+            <td class="num-cell" data-sort="313651.0">$ 313.651</td>
+            <td class="num-cell" data-sort="0">0</td>
             <td><code>6888702</code></td>
             <td><code>90MB1IF0-M0EAY0</code></td>
             <td class="num-cell" data-sort="306.0">$ 306</td>
-            <td class="num-cell" data-sort="2.0">2</td>
+            <td class="num-cell" data-sort="1.0">1</td>
             <td><code></code></td>
             <td><code>90MB1IF0-M0EAY0</code></td>
-            <td class="num-cell" data-sort="316.3">$ 316</td>
-            <td class="num-cell" data-sort="24.0">24</td>
+            <td class="num-cell" data-sort="326.6">$ 326</td>
+            <td class="num-cell" data-sort="31.0">31</td>
             <td><code></code></td>
             <td><code></code></td>
             <td class="num-cell" data-sort="0"><span style="color: var(--text-muted);">—</span></td>
@@ -5510,7 +5238,7 @@
             <td class="num-cell" data-sort="15.0">15</td>
             <td><code></code></td>
             <td><code>LS27FG602SLXZS</code></td>
-            <td class="num-cell" data-sort="590.7">$ 590</td>
+            <td class="num-cell" data-sort="596.6">$ 596</td>
             <td class="num-cell" data-sort="10.0">10</td>
             <td><code></code></td>
             <td><code></code></td>
@@ -5526,7 +5254,7 @@
             <td class="num-cell" data-sort="10.0">10</td>
             <td><code></code></td>
             <td><code>LS32HG732SLXZS</code></td>
-            <td class="num-cell" data-sort="698.5">$ 698</td>
+            <td class="num-cell" data-sort="704.0">$ 704</td>
             <td class="num-cell" data-sort="18.0">18</td>
             <td><code></code></td>
             <td><code></code></td>
@@ -5542,7 +5270,7 @@
             <td class="num-cell" data-sort="6.0">6</td>
             <td><code></code></td>
             <td><code>LS40FG750ELXZS</code></td>
-            <td class="num-cell" data-sort="652.5">$ 652</td>
+            <td class="num-cell" data-sort="657.7">$ 657</td>
             <td class="num-cell" data-sort="1.0">1</td>
             <td><code></code></td>
             <td><code></code></td>
@@ -5590,7 +5318,7 @@
             <td class="num-cell" data-sort="15.0">15</td>
             <td><code></code></td>
             <td><code>QL-810W</code></td>
-            <td class="num-cell" data-sort="130.5">$ 130</td>
+            <td class="num-cell" data-sort="131.5">$ 131</td>
             <td class="num-cell" data-sort="3.0">3</td>
             <td><code></code></td>
             <td><code></code></td>
@@ -5661,6 +5389,22 @@
             <td class="num-cell" data-sort="0"><span style="color: var(--text-muted);">—</span></td>
             <td class="num-cell" data-sort="0"><span style="color: var(--text-muted);">—</span></td>
         </tr><tr>
+            <td><a href="https://www.pcfactory.cl/producto/58712" target="_blank" style="color: var(--accent-blue); text-decoration: none;">58712</a></td>
+            <td class="num-cell" data-sort="2383612.0">$ 2.383.612</td>
+            <td class="num-cell" data-sort="0">0</td>
+            <td><code>6878452</code></td>
+            <td><code>21QW000ALM</code></td>
+            <td class="num-cell" data-sort="2396.0">$ 2.396</td>
+            <td class="num-cell" data-sort="25.0">25</td>
+            <td><code></code></td>
+            <td><code>21QW000ALM</code></td>
+            <td class="num-cell" data-sort="2402.0">$ 2.402</td>
+            <td class="num-cell" data-sort="23.0">23</td>
+            <td><code></code></td>
+            <td><code></code></td>
+            <td class="num-cell" data-sort="0"><span style="color: var(--text-muted);">—</span></td>
+            <td class="num-cell" data-sort="0"><span style="color: var(--text-muted);">—</span></td>
+        </tr><tr>
             <td><a href="https://www.pcfactory.cl/producto/58714" target="_blank" style="color: var(--accent-blue); text-decoration: none;">58714</a></td>
             <td class="num-cell" data-sort="2684908.0">$ 2.684.908</td>
             <td class="num-cell" data-sort="0">0</td>
@@ -5670,7 +5414,7 @@
             <td class="num-cell" data-sort="7.0">7</td>
             <td><code></code></td>
             <td><code>21QU000CLM</code></td>
-            <td class="num-cell" data-sort="2506.0">$ 2.506</td>
+            <td class="num-cell" data-sort="2505.0">$ 2.505</td>
             <td class="num-cell" data-sort="42.0">42</td>
             <td><code></code></td>
             <td><code></code></td>
@@ -5686,8 +5430,8 @@
             <td class="num-cell" data-sort="124.0">124</td>
             <td><code></code></td>
             <td><code>LS24HG300ELXZS</code></td>
-            <td class="num-cell" data-sort="94.7">$ 94</td>
-            <td class="num-cell" data-sort="44.0">44</td>
+            <td class="num-cell" data-sort="95.5">$ 95</td>
+            <td class="num-cell" data-sort="42.0">42</td>
             <td><code></code></td>
             <td><code></code></td>
             <td class="num-cell" data-sort="0"><span style="color: var(--text-muted);">—</span></td>
@@ -5718,7 +5462,7 @@
             <td class="num-cell" data-sort="2.0">2</td>
             <td><code></code></td>
             <td><code>V11HB58021</code></td>
-            <td class="num-cell" data-sort="724.1">$ 724</td>
+            <td class="num-cell" data-sort="729.8">$ 729</td>
             <td class="num-cell" data-sort="6.0">6</td>
             <td><code></code></td>
             <td><code></code></td>
@@ -5734,7 +5478,7 @@
             <td class="num-cell" data-sort="5.0">5</td>
             <td><code></code></td>
             <td><code>V11HB59021</code></td>
-            <td class="num-cell" data-sort="930.6">$ 930</td>
+            <td class="num-cell" data-sort="937.9">$ 937</td>
             <td class="num-cell" data-sort="2.0">2</td>
             <td><code></code></td>
             <td><code></code></td>
@@ -5750,8 +5494,8 @@
             <td class="num-cell" data-sort="1.0">1</td>
             <td><code></code></td>
             <td><code>V11HC43921</code></td>
-            <td class="num-cell" data-sort="511.3">$ 511</td>
-            <td class="num-cell" data-sort="2.0">2</td>
+            <td class="num-cell" data-sort="515.4">$ 515</td>
+            <td class="num-cell" data-sort="1.0">1</td>
             <td><code></code></td>
             <td><code></code></td>
             <td class="num-cell" data-sort="0"><span style="color: var(--text-muted);">—</span></td>
@@ -5766,7 +5510,7 @@
             <td class="num-cell" data-sort="1.0">1</td>
             <td><code></code></td>
             <td><code>V11HB72321</code></td>
-            <td class="num-cell" data-sort="574.0">$ 574</td>
+            <td class="num-cell" data-sort="578.6">$ 578</td>
             <td class="num-cell" data-sort="2.0">2</td>
             <td><code></code></td>
             <td><code></code></td>
@@ -5782,7 +5526,7 @@
             <td class="num-cell" data-sort="112.0">112</td>
             <td><code></code></td>
             <td><code>MUQW3AM/A</code></td>
-            <td class="num-cell" data-sort="14.8">$ 14</td>
+            <td class="num-cell" data-sort="14.9">$ 14</td>
             <td class="num-cell" data-sort="7.0">7</td>
             <td><code></code></td>
             <td><code></code></td>
@@ -6158,7 +5902,7 @@
             <td><a href="https://www.pcfactory.cl/producto/57816" target="_blank" style="color: var(--accent-blue); text-decoration: none;">57816</a></td>
             <td class="desc-cell" title="ACER Urban Sleeve">ACER Urban Sleeve</td>
             <td>nan</td>
-            <td class="num-cell">69</td>
+            <td class="num-cell">70</td>
             <td class="num-cell">+50</td>
             <td class="num-cell">$ 14.990</td>
             <td class="num-cell">$ 14.990</td>
@@ -6183,24 +5927,10 @@
             <td class="num-cell"><a href="https://www.solotodo.cl/products/434295" target="_blank" style="color: var(--accent-cyan); text-decoration: none; font-size: 0.8rem;">Ver ↗</a></td>
         </tr><tr>
             <td>4</td>
-            <td><a href="https://www.pcfactory.cl/producto/58190" target="_blank" style="color: var(--accent-blue); text-decoration: none;">58190</a></td>
-            <td class="desc-cell" title="ANV15-51-51LF-2\NOTEBOOK ACER">ANV15-51-51LF-2\NOTEBOOK ACER</td>
-            <td>Acer</td>
-            <td class="num-cell">125</td>
-            <td class="num-cell">+100</td>
-            <td class="num-cell">$ 1.000.000</td>
-            <td class="num-cell">$ 1.000.000</td>
-            <td class="num-cell"><span style="color: var(--text-muted);">—</span></td>
-            <td class="num-cell">$ 1.259.990</td>
-            <td class="num-cell">$ 1.396.240</td>
-            <td class="num-cell">$ 1.399.990</td>
-            <td class="num-cell"><a href="https://www.solotodo.cl/products/403925" target="_blank" style="color: var(--accent-cyan); text-decoration: none; font-size: 0.8rem;">Ver ↗</a></td>
-        </tr><tr>
-            <td>5</td>
             <td><a href="https://www.pcfactory.cl/producto/58219" target="_blank" style="color: var(--accent-blue); text-decoration: none;">58219</a></td>
             <td class="desc-cell" title="AL15-410P-R9ND-1">AL15-410P-R9ND-1</td>
             <td>Acer</td>
-            <td class="num-cell">213</td>
+            <td class="num-cell">200</td>
             <td class="num-cell">+100</td>
             <td class="num-cell">$ 500.000</td>
             <td class="num-cell">$ 500.000</td>
@@ -6210,82 +5940,40 @@
             <td class="num-cell">$ 579.990</td>
             <td class="num-cell"><a href="https://www.solotodo.cl/products/404377" target="_blank" style="color: var(--accent-cyan); text-decoration: none; font-size: 0.8rem;">Ver ↗</a></td>
         </tr><tr>
+            <td>5</td>
+            <td><a href="https://www.pcfactory.cl/producto/58190" target="_blank" style="color: var(--accent-blue); text-decoration: none;">58190</a></td>
+            <td class="desc-cell" title="ANV15-51-51LF-2\NOTEBOOK ACER">ANV15-51-51LF-2\NOTEBOOK ACER</td>
+            <td>Acer</td>
+            <td class="num-cell">125</td>
+            <td class="num-cell">+100</td>
+            <td class="num-cell">$ 1.000.000</td>
+            <td class="num-cell">$ 1.000.000</td>
+            <td class="num-cell"><span style="color: var(--text-muted);">—</span></td>
+            <td class="num-cell">$ 1.259.990</td>
+            <td class="num-cell">$ 1.360.490</td>
+            <td class="num-cell">$ 1.399.990</td>
+            <td class="num-cell"><a href="https://www.solotodo.cl/products/403925" target="_blank" style="color: var(--accent-cyan); text-decoration: none; font-size: 0.8rem;">Ver ↗</a></td>
+        </tr><tr>
             <td>6</td>
             <td><a href="https://www.pcfactory.cl/producto/58189" target="_blank" style="color: var(--accent-blue); text-decoration: none;">58189</a></td>
             <td class="desc-cell" title="ANV15-A31-R88H-1\NOTEBOOK ACER">ANV15-A31-R88H-1\NOTEBOOK ACER</td>
             <td>Acer</td>
-            <td class="num-cell">29</td>
+            <td class="num-cell">28</td>
             <td class="num-cell">29</td>
             <td class="num-cell">$ 1.000.000</td>
             <td class="num-cell">$ 1.000.000</td>
             <td class="num-cell"><span style="color: var(--text-muted);">—</span></td>
             <td class="num-cell">$ 1.549.990</td>
-            <td class="num-cell">$ 1.635.990</td>
-            <td class="num-cell">$ 1.599.990</td>
+            <td class="num-cell">$ 1.634.790</td>
+            <td class="num-cell"><span style="color: var(--text-muted);">—</span></td>
             <td class="num-cell"><a href="https://www.solotodo.cl/products/404372" target="_blank" style="color: var(--accent-cyan); text-decoration: none; font-size: 0.8rem;">Ver ↗</a></td>
         </tr><tr>
             <td>7</td>
-            <td><a href="https://www.pcfactory.cl/producto/58168" target="_blank" style="color: var(--accent-blue); text-decoration: none;">58168</a></td>
-            <td class="desc-cell" title="AG15-72P-951Q-1">AG15-72P-951Q-1</td>
-            <td>Acer</td>
-            <td class="num-cell">36</td>
-            <td class="num-cell">+30</td>
-            <td class="num-cell">$ 800.000</td>
-            <td class="num-cell">$ 800.000</td>
-            <td class="num-cell"><span style="color: var(--text-muted);">—</span></td>
-            <td class="num-cell">$ 929.990</td>
-            <td class="num-cell">$ 1.082.490</td>
-            <td class="num-cell">$ 1.049.990</td>
-            <td class="num-cell"><a href="https://www.solotodo.cl/products/410254" target="_blank" style="color: var(--accent-cyan); text-decoration: none; font-size: 0.8rem;">Ver ↗</a></td>
-        </tr><tr>
-            <td>8</td>
-            <td><a href="https://www.pcfactory.cl/producto/58165" target="_blank" style="color: var(--accent-blue); text-decoration: none;">58165</a></td>
-            <td class="desc-cell" title="AL15-410P-R9ND-3">AL15-410P-R9ND-3</td>
-            <td>Acer</td>
-            <td class="num-cell">166</td>
-            <td class="num-cell">+100</td>
-            <td class="num-cell">$ 500.000</td>
-            <td class="num-cell">$ 500.000</td>
-            <td class="num-cell"><span style="color: var(--text-muted);">—</span></td>
-            <td class="num-cell">$ 649.990</td>
-            <td class="num-cell">$ 669.240</td>
-            <td class="num-cell">$ 679.990</td>
-            <td class="num-cell"><a href="https://www.solotodo.cl/products/404374" target="_blank" style="color: var(--accent-cyan); text-decoration: none; font-size: 0.8rem;">Ver ↗</a></td>
-        </tr><tr>
-            <td>9</td>
-            <td><a href="https://www.pcfactory.cl/producto/58896" target="_blank" style="color: var(--accent-blue); text-decoration: none;">58896</a></td>
-            <td class="desc-cell" title="PT14-52T-96T3-US-1">PT14-52T-96T3-US-1</td>
-            <td>Acer</td>
-            <td class="num-cell">3</td>
-            <td class="num-cell">3</td>
-            <td class="num-cell">$ 2.000.000</td>
-            <td class="num-cell">$ 2.000.000</td>
-            <td class="num-cell"><span style="color: var(--text-muted);">—</span></td>
-            <td class="num-cell">$ 2.699.990</td>
-            <td class="num-cell">$ 2.924.990</td>
-            <td class="num-cell">$ 2.749.990</td>
-            <td class="num-cell"><a href="https://www.solotodo.cl/products/421906" target="_blank" style="color: var(--accent-cyan); text-decoration: none; font-size: 0.8rem;">Ver ↗</a></td>
-        </tr><tr>
-            <td>10</td>
-            <td><a href="https://www.pcfactory.cl/producto/58167" target="_blank" style="color: var(--accent-blue); text-decoration: none;">58167</a></td>
-            <td class="desc-cell" title="APRO15-41P-R562-3">APRO15-41P-R562-3</td>
-            <td>Acer</td>
-            <td class="num-cell">82</td>
-            <td class="num-cell">+50</td>
-            <td class="num-cell">$ 600.000</td>
-            <td class="num-cell">$ 600.000</td>
-            <td class="num-cell"><span style="color: var(--text-muted);">—</span></td>
-            <td class="num-cell">$ 749.990</td>
-            <td class="num-cell">$ 790.990</td>
-            <td class="num-cell">$ 819.990</td>
-            <td class="num-cell"><a href="https://www.solotodo.cl/products/409863" target="_blank" style="color: var(--accent-cyan); text-decoration: none; font-size: 0.8rem;">Ver ↗</a></td>
-        </tr><tr>
-            <td>11</td>
             <td><a href="https://www.pcfactory.cl/producto/58225" target="_blank" style="color: var(--accent-blue); text-decoration: none;">58225</a></td>
             <td class="desc-cell" title="APRO15-41P-R562-1">APRO15-41P-R562-1</td>
             <td>Acer</td>
-            <td class="num-cell">50</td>
-            <td class="num-cell">+50</td>
+            <td class="num-cell">49</td>
+            <td class="num-cell">+30</td>
             <td class="num-cell">$ 600.000</td>
             <td class="num-cell">$ 600.000</td>
             <td class="num-cell"><span style="color: var(--text-muted);">—</span></td>
@@ -6294,21 +5982,63 @@
             <td class="num-cell"><span style="color: var(--text-muted);">—</span></td>
             <td class="num-cell"><a href="https://www.solotodo.cl/products/420837" target="_blank" style="color: var(--accent-cyan); text-decoration: none; font-size: 0.8rem;">Ver ↗</a></td>
         </tr><tr>
-            <td>12</td>
-            <td><a href="https://www.pcfactory.cl/producto/58170" target="_blank" style="color: var(--accent-blue); text-decoration: none;">58170</a></td>
-            <td class="desc-cell" title="VG270 M3BMIIPX">VG270 M3BMIIPX</td>
+            <td>8</td>
+            <td><a href="https://www.pcfactory.cl/producto/58165" target="_blank" style="color: var(--accent-blue); text-decoration: none;">58165</a></td>
+            <td class="desc-cell" title="AL15-410P-R9ND-3">AL15-410P-R9ND-3</td>
             <td>Acer</td>
-            <td class="num-cell">29</td>
-            <td class="num-cell">27</td>
-            <td class="num-cell">$ 100.000</td>
-            <td class="num-cell">$ 100.000</td>
+            <td class="num-cell">145</td>
+            <td class="num-cell">+100</td>
+            <td class="num-cell">$ 500.000</td>
+            <td class="num-cell">$ 500.000</td>
             <td class="num-cell"><span style="color: var(--text-muted);">—</span></td>
-            <td class="num-cell">$ 135.790</td>
-            <td class="num-cell">$ 161.849</td>
+            <td class="num-cell">$ 649.990</td>
+            <td class="num-cell">$ 667.740</td>
             <td class="num-cell"><span style="color: var(--text-muted);">—</span></td>
-            <td class="num-cell"><a href="https://www.solotodo.cl/products/257632" target="_blank" style="color: var(--accent-cyan); text-decoration: none; font-size: 0.8rem;">Ver ↗</a></td>
+            <td class="num-cell"><a href="https://www.solotodo.cl/products/404374" target="_blank" style="color: var(--accent-cyan); text-decoration: none; font-size: 0.8rem;">Ver ↗</a></td>
         </tr><tr>
-            <td>13</td>
+            <td>9</td>
+            <td><a href="https://www.pcfactory.cl/producto/58167" target="_blank" style="color: var(--accent-blue); text-decoration: none;">58167</a></td>
+            <td class="desc-cell" title="APRO15-41P-R562-3">APRO15-41P-R562-3</td>
+            <td>Acer</td>
+            <td class="num-cell">81</td>
+            <td class="num-cell">+50</td>
+            <td class="num-cell">$ 600.000</td>
+            <td class="num-cell">$ 600.000</td>
+            <td class="num-cell"><span style="color: var(--text-muted);">—</span></td>
+            <td class="num-cell">$ 743.990</td>
+            <td class="num-cell">$ 783.156</td>
+            <td class="num-cell">$ 819.990</td>
+            <td class="num-cell"><a href="https://www.solotodo.cl/products/409863" target="_blank" style="color: var(--accent-cyan); text-decoration: none; font-size: 0.8rem;">Ver ↗</a></td>
+        </tr><tr>
+            <td>10</td>
+            <td><a href="https://www.pcfactory.cl/producto/58896" target="_blank" style="color: var(--accent-blue); text-decoration: none;">58896</a></td>
+            <td class="desc-cell" title="PT14-52T-96T3-US-1">PT14-52T-96T3-US-1</td>
+            <td>Acer</td>
+            <td class="num-cell">2</td>
+            <td class="num-cell">2</td>
+            <td class="num-cell">$ 2.000.000</td>
+            <td class="num-cell">$ 2.000.000</td>
+            <td class="num-cell"><span style="color: var(--text-muted);">—</span></td>
+            <td class="num-cell">$ 2.699.990</td>
+            <td class="num-cell">$ 2.735.990</td>
+            <td class="num-cell">$ 2.749.990</td>
+            <td class="num-cell"><a href="https://www.solotodo.cl/products/421906" target="_blank" style="color: var(--accent-cyan); text-decoration: none; font-size: 0.8rem;">Ver ↗</a></td>
+        </tr><tr>
+            <td>11</td>
+            <td><a href="https://www.pcfactory.cl/producto/58168" target="_blank" style="color: var(--accent-blue); text-decoration: none;">58168</a></td>
+            <td class="desc-cell" title="AG15-72P-951Q-1">AG15-72P-951Q-1</td>
+            <td>Acer</td>
+            <td class="num-cell">32</td>
+            <td class="num-cell">+30</td>
+            <td class="num-cell">$ 800.000</td>
+            <td class="num-cell">$ 800.000</td>
+            <td class="num-cell"><span style="color: var(--text-muted);">—</span></td>
+            <td class="num-cell">$ 896.090</td>
+            <td class="num-cell">$ 981.515</td>
+            <td class="num-cell">$ 1.049.990</td>
+            <td class="num-cell"><a href="https://www.solotodo.cl/products/410254" target="_blank" style="color: var(--accent-cyan); text-decoration: none; font-size: 0.8rem;">Ver ↗</a></td>
+        </tr><tr>
+            <td>12</td>
             <td><a href="https://www.pcfactory.cl/producto/58816" target="_blank" style="color: var(--accent-blue); text-decoration: none;">58816</a></td>
             <td class="desc-cell" title="PHN14-71-906J-1">PHN14-71-906J-1</td>
             <td>Acer</td>
@@ -6318,11 +6048,11 @@
             <td class="num-cell">$ 2.000.000</td>
             <td class="num-cell"><span style="color: var(--text-muted);">—</span></td>
             <td class="num-cell">$ 2.549.990</td>
-            <td class="num-cell">$ 2.583.323</td>
+            <td class="num-cell">$ 2.614.990</td>
             <td class="num-cell">$ 2.599.990</td>
             <td class="num-cell"><a href="https://www.solotodo.cl/products/420220" target="_blank" style="color: var(--accent-cyan); text-decoration: none; font-size: 0.8rem;">Ver ↗</a></td>
         </tr><tr>
-            <td>14</td>
+            <td>13</td>
             <td><a href="https://www.pcfactory.cl/producto/58818" target="_blank" style="color: var(--accent-blue); text-decoration: none;">58818</a></td>
             <td class="desc-cell" title="PHN16-I31-71EM-1">PHN16-I31-71EM-1</td>
             <td>Acer</td>
@@ -6336,35 +6066,7 @@
             <td class="num-cell">$ 2.399.990</td>
             <td class="num-cell"><a href="https://www.solotodo.cl/products/419898" target="_blank" style="color: var(--accent-cyan); text-decoration: none; font-size: 0.8rem;">Ver ↗</a></td>
         </tr><tr>
-            <td>15</td>
-            <td><a href="https://www.pcfactory.cl/producto/58898" target="_blank" style="color: var(--accent-blue); text-decoration: none;">58898</a></td>
-            <td class="desc-cell" title="ANV15-51-51LF-3\NOTEBOOK ACER">ANV15-51-51LF-3\NOTEBOOK ACER</td>
-            <td>Acer</td>
-            <td class="num-cell">72</td>
-            <td class="num-cell">+50</td>
-            <td class="num-cell">$ 1.000.000</td>
-            <td class="num-cell">$ 1.000.000</td>
-            <td class="num-cell"><span style="color: var(--text-muted);">—</span></td>
-            <td class="num-cell">$ 1.449.990</td>
-            <td class="num-cell">$ 1.521.590</td>
-            <td class="num-cell"><span style="color: var(--text-muted);">—</span></td>
-            <td class="num-cell"><a href="https://www.solotodo.cl/products/425766" target="_blank" style="color: var(--accent-cyan); text-decoration: none; font-size: 0.8rem;">Ver ↗</a></td>
-        </tr><tr>
-            <td>16</td>
-            <td><a href="https://www.pcfactory.cl/producto/58749" target="_blank" style="color: var(--accent-blue); text-decoration: none;">58749</a></td>
-            <td class="desc-cell" title="AL15-21P-R5L8-CL-1">AL15-21P-R5L8-CL-1</td>
-            <td>Acer</td>
-            <td class="num-cell">187</td>
-            <td class="num-cell">+100</td>
-            <td class="num-cell">$ 400.000</td>
-            <td class="num-cell">$ 400.000</td>
-            <td class="num-cell"><span style="color: var(--text-muted);">—</span></td>
-            <td class="num-cell">$ 504.990</td>
-            <td class="num-cell">$ 525.132</td>
-            <td class="num-cell">$ 519.990</td>
-            <td class="num-cell"><a href="https://www.solotodo.cl/products/421907" target="_blank" style="color: var(--accent-cyan); text-decoration: none; font-size: 0.8rem;">Ver ↗</a></td>
-        </tr><tr>
-            <td>17</td>
+            <td>14</td>
             <td><a href="https://www.pcfactory.cl/producto/58220" target="_blank" style="color: var(--accent-blue); text-decoration: none;">58220</a></td>
             <td class="desc-cell" title="XZ320Q X2BMIIPHX">XZ320Q X2BMIIPHX</td>
             <td>Acer</td>
@@ -6378,25 +6080,67 @@
             <td class="num-cell">$ 384.990</td>
             <td class="num-cell"><a href="https://www.solotodo.cl/products/354901" target="_blank" style="color: var(--accent-cyan); text-decoration: none; font-size: 0.8rem;">Ver ↗</a></td>
         </tr><tr>
-            <td>18</td>
-            <td><a href="https://www.pcfactory.cl/producto/58070" target="_blank" style="color: var(--accent-blue); text-decoration: none;">58070</a></td>
-            <td class="desc-cell" title="KG241Y SBIIP">KG241Y SBIIP</td>
+            <td>15</td>
+            <td><a href="https://www.pcfactory.cl/producto/58898" target="_blank" style="color: var(--accent-blue); text-decoration: none;">58898</a></td>
+            <td class="desc-cell" title="ANV15-51-51LF-3\NOTEBOOK ACER">ANV15-51-51LF-3\NOTEBOOK ACER</td>
             <td>Acer</td>
-            <td class="num-cell">89</td>
+            <td class="num-cell">72</td>
             <td class="num-cell">+50</td>
-            <td class="num-cell">$ 92.765</td>
-            <td class="num-cell">$ 92.765</td>
+            <td class="num-cell">$ 1.000.000</td>
+            <td class="num-cell">$ 1.000.000</td>
             <td class="num-cell"><span style="color: var(--text-muted);">—</span></td>
-            <td class="num-cell">$ 119.990</td>
-            <td class="num-cell">$ 123.118</td>
-            <td class="num-cell">$ 119.990</td>
-            <td class="num-cell"><a href="https://www.solotodo.cl/products/257893" target="_blank" style="color: var(--accent-cyan); text-decoration: none; font-size: 0.8rem;">Ver ↗</a></td>
+            <td class="num-cell">$ 1.448.990</td>
+            <td class="num-cell">$ 1.471.390</td>
+            <td class="num-cell"><span style="color: var(--text-muted);">—</span></td>
+            <td class="num-cell"><a href="https://www.solotodo.cl/products/425766" target="_blank" style="color: var(--accent-cyan); text-decoration: none; font-size: 0.8rem;">Ver ↗</a></td>
+        </tr><tr>
+            <td>16</td>
+            <td><a href="https://www.pcfactory.cl/producto/58170" target="_blank" style="color: var(--accent-blue); text-decoration: none;">58170</a></td>
+            <td class="desc-cell" title="VG270 M3BMIIPX">VG270 M3BMIIPX</td>
+            <td>Acer</td>
+            <td class="num-cell">27</td>
+            <td class="num-cell">27</td>
+            <td class="num-cell">$ 100.000</td>
+            <td class="num-cell">$ 100.000</td>
+            <td class="num-cell"><span style="color: var(--text-muted);">—</span></td>
+            <td class="num-cell">$ 149.990</td>
+            <td class="num-cell">$ 164.886</td>
+            <td class="num-cell"><span style="color: var(--text-muted);">—</span></td>
+            <td class="num-cell"><a href="https://www.solotodo.cl/products/257632" target="_blank" style="color: var(--accent-cyan); text-decoration: none; font-size: 0.8rem;">Ver ↗</a></td>
+        </tr><tr>
+            <td>17</td>
+            <td><a href="https://www.pcfactory.cl/producto/58749" target="_blank" style="color: var(--accent-blue); text-decoration: none;">58749</a></td>
+            <td class="desc-cell" title="AL15-21P-R5L8-CL-1">AL15-21P-R5L8-CL-1</td>
+            <td>Acer</td>
+            <td class="num-cell">186</td>
+            <td class="num-cell">+100</td>
+            <td class="num-cell">$ 400.000</td>
+            <td class="num-cell">$ 400.000</td>
+            <td class="num-cell"><span style="color: var(--text-muted);">—</span></td>
+            <td class="num-cell">$ 504.990</td>
+            <td class="num-cell">$ 524.275</td>
+            <td class="num-cell">$ 519.990</td>
+            <td class="num-cell"><a href="https://www.solotodo.cl/products/421907" target="_blank" style="color: var(--accent-cyan); text-decoration: none; font-size: 0.8rem;">Ver ↗</a></td>
+        </tr><tr>
+            <td>18</td>
+            <td><a href="https://www.pcfactory.cl/producto/58221" target="_blank" style="color: var(--accent-blue); text-decoration: none;">58221</a></td>
+            <td class="desc-cell" title="EDA320Q PBIIPX">EDA320Q PBIIPX</td>
+            <td>Acer</td>
+            <td class="num-cell">28</td>
+            <td class="num-cell">28</td>
+            <td class="num-cell">$ 200.000</td>
+            <td class="num-cell">$ 200.000</td>
+            <td class="num-cell"><span style="color: var(--text-muted);">—</span></td>
+            <td class="num-cell">$ 207.990</td>
+            <td class="num-cell">$ 220.740</td>
+            <td class="num-cell">$ 229.990</td>
+            <td class="num-cell"><a href="https://www.solotodo.cl/products/257896" target="_blank" style="color: var(--accent-cyan); text-decoration: none; font-size: 0.8rem;">Ver ↗</a></td>
         </tr><tr>
             <td>19</td>
             <td><a href="https://www.pcfactory.cl/producto/58069" target="_blank" style="color: var(--accent-blue); text-decoration: none;">58069</a></td>
             <td class="desc-cell" title="KB272 EBI">KB272 EBI</td>
             <td>Acer</td>
-            <td class="num-cell">10</td>
+            <td class="num-cell">9</td>
             <td class="num-cell">9</td>
             <td class="num-cell">$ 88.900</td>
             <td class="num-cell">$ 88.900</td>
@@ -6407,24 +6151,10 @@
             <td class="num-cell"><a href="https://www.solotodo.cl/products/257894" target="_blank" style="color: var(--accent-cyan); text-decoration: none; font-size: 0.8rem;">Ver ↗</a></td>
         </tr><tr>
             <td>20</td>
-            <td><a href="https://www.pcfactory.cl/producto/58221" target="_blank" style="color: var(--accent-blue); text-decoration: none;">58221</a></td>
-            <td class="desc-cell" title="EDA320Q PBIIPX">EDA320Q PBIIPX</td>
-            <td>Acer</td>
-            <td class="num-cell">28</td>
-            <td class="num-cell">28</td>
-            <td class="num-cell">$ 200.000</td>
-            <td class="num-cell">$ 200.000</td>
-            <td class="num-cell"><span style="color: var(--text-muted);">—</span></td>
-            <td class="num-cell">$ 214.990</td>
-            <td class="num-cell">$ 238.740</td>
-            <td class="num-cell">$ 229.990</td>
-            <td class="num-cell"><a href="https://www.solotodo.cl/products/257896" target="_blank" style="color: var(--accent-cyan); text-decoration: none; font-size: 0.8rem;">Ver ↗</a></td>
-        </tr><tr>
-            <td>21</td>
             <td><a href="https://www.pcfactory.cl/producto/58222" target="_blank" style="color: var(--accent-blue); text-decoration: none;">58222</a></td>
             <td class="desc-cell" title="KG271 X1biip">KG271 X1biip</td>
             <td>Acer</td>
-            <td class="num-cell">39</td>
+            <td class="num-cell">40</td>
             <td class="num-cell">+30</td>
             <td class="num-cell">$ 100.000</td>
             <td class="num-cell">$ 100.000</td>
@@ -6433,6 +6163,20 @@
             <td class="num-cell">$ 149.990</td>
             <td class="num-cell">$ 149.990</td>
             <td class="num-cell"><a href="https://www.solotodo.cl/products/410288" target="_blank" style="color: var(--accent-cyan); text-decoration: none; font-size: 0.8rem;">Ver ↗</a></td>
+        </tr><tr>
+            <td>21</td>
+            <td><a href="https://www.pcfactory.cl/producto/58070" target="_blank" style="color: var(--accent-blue); text-decoration: none;">58070</a></td>
+            <td class="desc-cell" title="KG241Y SBIIP">KG241Y SBIIP</td>
+            <td>Acer</td>
+            <td class="num-cell">89</td>
+            <td class="num-cell">+50</td>
+            <td class="num-cell">$ 92.765</td>
+            <td class="num-cell">$ 92.765</td>
+            <td class="num-cell"><span style="color: var(--text-muted);">—</span></td>
+            <td class="num-cell">$ 113.990</td>
+            <td class="num-cell">$ 122.118</td>
+            <td class="num-cell">$ 119.990</td>
+            <td class="num-cell"><a href="https://www.solotodo.cl/products/257893" target="_blank" style="color: var(--accent-cyan); text-decoration: none; font-size: 0.8rem;">Ver ↗</a></td>
         </tr>
                         </tbody>
                     </table>
@@ -6557,7 +6301,7 @@
             <td class="desc-cell" title="ACER Urban Sleeve">ACER Urban Sleeve</td>
             <td>nan</td>
             <td><code>GP.BAG11.02J</code></td>
-            <td class="num-cell">69</td>
+            <td class="num-cell">70</td>
             <td class="num-cell">$ 14.990</td>
             <td class="num-cell">$ 14.990</td>
             <td>Accesorios</td>
@@ -6577,7 +6321,7 @@
             <td class="desc-cell" title="ANV15-A31-R88H-1\NOTEBOOK ACER">ANV15-A31-R88H-1\NOTEBOOK ACER</td>
             <td>Acer</td>
             <td><code>NH.U3NAL.00A.1</code></td>
-            <td class="num-cell">29</td>
+            <td class="num-cell">28</td>
             <td class="num-cell">$ 1.000.000</td>
             <td class="num-cell">$ 1.000.000</td>
             <td>Equipos</td>
@@ -6597,7 +6341,7 @@
             <td class="desc-cell" title="AL15-410P-R9ND-1">AL15-410P-R9ND-1</td>
             <td>Acer</td>
             <td><code>NX.X0RAL.007.1</code></td>
-            <td class="num-cell">213</td>
+            <td class="num-cell">200</td>
             <td class="num-cell">$ 500.000</td>
             <td class="num-cell">$ 500.000</td>
             <td>Equipos</td>
@@ -6607,7 +6351,7 @@
             <td class="desc-cell" title="AL15-410P-R9ND-3">AL15-410P-R9ND-3</td>
             <td>Acer</td>
             <td><code>NX.X0RAL.007.3</code></td>
-            <td class="num-cell">166</td>
+            <td class="num-cell">145</td>
             <td class="num-cell">$ 500.000</td>
             <td class="num-cell">$ 500.000</td>
             <td>Equipos</td>
@@ -6627,7 +6371,7 @@
             <td class="desc-cell" title="APRO15-41P-R562-1">APRO15-41P-R562-1</td>
             <td>Acer</td>
             <td><code>NX.DK9AL.002.1</code></td>
-            <td class="num-cell">50</td>
+            <td class="num-cell">49</td>
             <td class="num-cell">$ 600.000</td>
             <td class="num-cell">$ 600.000</td>
             <td>Equipos</td>
@@ -6637,7 +6381,7 @@
             <td class="desc-cell" title="APRO15-41P-R562-3">APRO15-41P-R562-3</td>
             <td>Acer</td>
             <td><code>NX.DK9AL.002.3</code></td>
-            <td class="num-cell">82</td>
+            <td class="num-cell">81</td>
             <td class="num-cell">$ 600.000</td>
             <td class="num-cell">$ 600.000</td>
             <td>Equipos</td>
@@ -6647,7 +6391,7 @@
             <td class="desc-cell" title="AG15-72P-951Q-1">AG15-72P-951Q-1</td>
             <td>Acer</td>
             <td><code>NX.JPEAL.004.1</code></td>
-            <td class="num-cell">36</td>
+            <td class="num-cell">32</td>
             <td class="num-cell">$ 800.000</td>
             <td class="num-cell">$ 800.000</td>
             <td>Equipos</td>
@@ -6657,7 +6401,7 @@
             <td class="desc-cell" title="PT14-52T-96T3-US-1">PT14-52T-96T3-US-1</td>
             <td>Acer</td>
             <td><code>NH.U0GAA.001.1</code></td>
-            <td class="num-cell">3</td>
+            <td class="num-cell">2</td>
             <td class="num-cell">$ 2.000.000</td>
             <td class="num-cell">$ 2.000.000</td>
             <td>Equipos</td>
@@ -6687,7 +6431,7 @@
             <td class="desc-cell" title="AL15-21P-R5L8-CL-1">AL15-21P-R5L8-CL-1</td>
             <td>Acer</td>
             <td><code>NX.DNVAL.001.1</code></td>
-            <td class="num-cell">187</td>
+            <td class="num-cell">186</td>
             <td class="num-cell">$ 400.000</td>
             <td class="num-cell">$ 400.000</td>
             <td>Equipos</td>
@@ -6707,7 +6451,7 @@
             <td class="desc-cell" title="VG270 M3BMIIPX">VG270 M3BMIIPX</td>
             <td>Acer</td>
             <td><code>MM.TEGAA.007</code></td>
-            <td class="num-cell">29</td>
+            <td class="num-cell">27</td>
             <td class="num-cell">$ 100.000</td>
             <td class="num-cell">$ 100.000</td>
             <td>Equipos</td>
@@ -6737,7 +6481,7 @@
             <td class="desc-cell" title="KB272 EBI">KB272 EBI</td>
             <td>Acer</td>
             <td><code>MM.V5BAA.001</code></td>
-            <td class="num-cell">10</td>
+            <td class="num-cell">9</td>
             <td class="num-cell">$ 88.900</td>
             <td class="num-cell">$ 88.900</td>
             <td>Equipos</td>
@@ -6757,7 +6501,7 @@
             <td class="desc-cell" title="KG271 X1biip">KG271 X1biip</td>
             <td>Acer</td>
             <td><code>MM.TXCAA.006</code></td>
-            <td class="num-cell">39</td>
+            <td class="num-cell">40</td>
             <td class="num-cell">$ 100.000</td>
             <td class="num-cell">$ 100.000</td>
             <td>Equipos</td>
@@ -7118,7 +6862,7 @@
             <td class="desc-cell" title="ACER Urban Sleeve">ACER Urban Sleeve</td>
             <td>nan</td>
             <td><code>GP.BAG11.02J</code></td>
-            <td class="num-cell">69</td>
+            <td class="num-cell">70</td>
             <td class="num-cell">$ 14.990</td>
             <td class="num-cell">$ 14.990</td>
             <td class="num-cell"><span style="color: var(--text-muted);">—</span></td>
@@ -7388,13 +7132,13 @@
             <td class="desc-cell" title="ANV15-A31-R88H-1\NOTEBOOK ACER">ANV15-A31-R88H-1\NOTEBOOK ACER</td>
             <td>Acer</td>
             <td><code>NH.U3NAL.00A.1</code></td>
-            <td class="num-cell">29</td>
+            <td class="num-cell">28</td>
             <td class="num-cell">$ 1.000.000</td>
             <td class="num-cell">$ 1.000.000</td>
             <td class="num-cell"><span style="color: var(--text-muted);">—</span></td>
             <td class="num-cell">$ 1.549.990</td>
-            <td class="num-cell">$ 1.635.990</td>
-            <td class="num-cell">$ 1.599.990</td>
+            <td class="num-cell">$ 1.634.790</td>
+            <td class="num-cell"><span style="color: var(--text-muted);">—</span></td>
             <td class="num-cell"><a href="https://www.solotodo.cl/products/404372" target="_blank" style="color: var(--accent-cyan); text-decoration: none; font-size: 0.8rem;">Ver ↗</a></td>
             <td>Equipos</td>
         </tr><tr>
@@ -7408,7 +7152,7 @@
             <td class="num-cell">$ 1.000.000</td>
             <td class="num-cell"><span style="color: var(--text-muted);">—</span></td>
             <td class="num-cell">$ 1.259.990</td>
-            <td class="num-cell">$ 1.396.240</td>
+            <td class="num-cell">$ 1.360.490</td>
             <td class="num-cell">$ 1.399.990</td>
             <td class="num-cell"><a href="https://www.solotodo.cl/products/403925" target="_blank" style="color: var(--accent-cyan); text-decoration: none; font-size: 0.8rem;">Ver ↗</a></td>
             <td>Equipos</td>
@@ -7418,7 +7162,7 @@
             <td class="desc-cell" title="AL15-410P-R9ND-1">AL15-410P-R9ND-1</td>
             <td>Acer</td>
             <td><code>NX.X0RAL.007.1</code></td>
-            <td class="num-cell">213</td>
+            <td class="num-cell">200</td>
             <td class="num-cell">$ 500.000</td>
             <td class="num-cell">$ 500.000</td>
             <td class="num-cell"><span style="color: var(--text-muted);">—</span></td>
@@ -7433,13 +7177,13 @@
             <td class="desc-cell" title="AL15-410P-R9ND-3">AL15-410P-R9ND-3</td>
             <td>Acer</td>
             <td><code>NX.X0RAL.007.3</code></td>
-            <td class="num-cell">166</td>
+            <td class="num-cell">145</td>
             <td class="num-cell">$ 500.000</td>
             <td class="num-cell">$ 500.000</td>
             <td class="num-cell"><span style="color: var(--text-muted);">—</span></td>
             <td class="num-cell">$ 649.990</td>
-            <td class="num-cell">$ 669.240</td>
-            <td class="num-cell">$ 679.990</td>
+            <td class="num-cell">$ 667.740</td>
+            <td class="num-cell"><span style="color: var(--text-muted);">—</span></td>
             <td class="num-cell"><a href="https://www.solotodo.cl/products/404374" target="_blank" style="color: var(--accent-cyan); text-decoration: none; font-size: 0.8rem;">Ver ↗</a></td>
             <td>Equipos</td>
         </tr><tr>
@@ -7463,7 +7207,7 @@
             <td class="desc-cell" title="APRO15-41P-R562-1">APRO15-41P-R562-1</td>
             <td>Acer</td>
             <td><code>NX.DK9AL.002.1</code></td>
-            <td class="num-cell">50</td>
+            <td class="num-cell">49</td>
             <td class="num-cell">$ 600.000</td>
             <td class="num-cell">$ 600.000</td>
             <td class="num-cell"><span style="color: var(--text-muted);">—</span></td>
@@ -7478,12 +7222,12 @@
             <td class="desc-cell" title="APRO15-41P-R562-3">APRO15-41P-R562-3</td>
             <td>Acer</td>
             <td><code>NX.DK9AL.002.3</code></td>
-            <td class="num-cell">82</td>
+            <td class="num-cell">81</td>
             <td class="num-cell">$ 600.000</td>
             <td class="num-cell">$ 600.000</td>
             <td class="num-cell"><span style="color: var(--text-muted);">—</span></td>
-            <td class="num-cell">$ 749.990</td>
-            <td class="num-cell">$ 790.990</td>
+            <td class="num-cell">$ 743.990</td>
+            <td class="num-cell">$ 783.156</td>
             <td class="num-cell">$ 819.990</td>
             <td class="num-cell"><a href="https://www.solotodo.cl/products/409863" target="_blank" style="color: var(--accent-cyan); text-decoration: none; font-size: 0.8rem;">Ver ↗</a></td>
             <td>Equipos</td>
@@ -7493,12 +7237,12 @@
             <td class="desc-cell" title="AG15-72P-951Q-1">AG15-72P-951Q-1</td>
             <td>Acer</td>
             <td><code>NX.JPEAL.004.1</code></td>
-            <td class="num-cell">36</td>
+            <td class="num-cell">32</td>
             <td class="num-cell">$ 800.000</td>
             <td class="num-cell">$ 800.000</td>
             <td class="num-cell"><span style="color: var(--text-muted);">—</span></td>
-            <td class="num-cell">$ 929.990</td>
-            <td class="num-cell">$ 1.082.490</td>
+            <td class="num-cell">$ 896.090</td>
+            <td class="num-cell">$ 981.515</td>
             <td class="num-cell">$ 1.049.990</td>
             <td class="num-cell"><a href="https://www.solotodo.cl/products/410254" target="_blank" style="color: var(--accent-cyan); text-decoration: none; font-size: 0.8rem;">Ver ↗</a></td>
             <td>Equipos</td>
@@ -7523,12 +7267,12 @@
             <td class="desc-cell" title="PT14-52T-96T3-US-1">PT14-52T-96T3-US-1</td>
             <td>Acer</td>
             <td><code>NH.U0GAA.001.1</code></td>
-            <td class="num-cell">3</td>
+            <td class="num-cell">2</td>
             <td class="num-cell">$ 2.000.000</td>
             <td class="num-cell">$ 2.000.000</td>
             <td class="num-cell"><span style="color: var(--text-muted);">—</span></td>
             <td class="num-cell">$ 2.699.990</td>
-            <td class="num-cell">$ 2.924.990</td>
+            <td class="num-cell">$ 2.735.990</td>
             <td class="num-cell">$ 2.749.990</td>
             <td class="num-cell"><a href="https://www.solotodo.cl/products/421906" target="_blank" style="color: var(--accent-cyan); text-decoration: none; font-size: 0.8rem;">Ver ↗</a></td>
             <td>Equipos</td>
@@ -7543,7 +7287,7 @@
             <td class="num-cell">$ 2.000.000</td>
             <td class="num-cell"><span style="color: var(--text-muted);">—</span></td>
             <td class="num-cell">$ 2.549.990</td>
-            <td class="num-cell">$ 2.583.323</td>
+            <td class="num-cell">$ 2.614.990</td>
             <td class="num-cell">$ 2.599.990</td>
             <td class="num-cell"><a href="https://www.solotodo.cl/products/420220" target="_blank" style="color: var(--accent-cyan); text-decoration: none; font-size: 0.8rem;">Ver ↗</a></td>
             <td>Equipos</td>
@@ -7568,12 +7312,12 @@
             <td class="desc-cell" title="AL15-21P-R5L8-CL-1">AL15-21P-R5L8-CL-1</td>
             <td>Acer</td>
             <td><code>NX.DNVAL.001.1</code></td>
-            <td class="num-cell">187</td>
+            <td class="num-cell">186</td>
             <td class="num-cell">$ 400.000</td>
             <td class="num-cell">$ 400.000</td>
             <td class="num-cell"><span style="color: var(--text-muted);">—</span></td>
             <td class="num-cell">$ 504.990</td>
-            <td class="num-cell">$ 525.132</td>
+            <td class="num-cell">$ 524.275</td>
             <td class="num-cell">$ 519.990</td>
             <td class="num-cell"><a href="https://www.solotodo.cl/products/421907" target="_blank" style="color: var(--accent-cyan); text-decoration: none; font-size: 0.8rem;">Ver ↗</a></td>
             <td>Equipos</td>
@@ -7587,8 +7331,8 @@
             <td class="num-cell">$ 1.000.000</td>
             <td class="num-cell">$ 1.000.000</td>
             <td class="num-cell"><span style="color: var(--text-muted);">—</span></td>
-            <td class="num-cell">$ 1.449.990</td>
-            <td class="num-cell">$ 1.521.590</td>
+            <td class="num-cell">$ 1.448.990</td>
+            <td class="num-cell">$ 1.471.390</td>
             <td class="num-cell"><span style="color: var(--text-muted);">—</span></td>
             <td class="num-cell"><a href="https://www.solotodo.cl/products/425766" target="_blank" style="color: var(--accent-cyan); text-decoration: none; font-size: 0.8rem;">Ver ↗</a></td>
             <td>Equipos</td>
@@ -7658,12 +7402,12 @@
             <td class="desc-cell" title="VG270 M3BMIIPX">VG270 M3BMIIPX</td>
             <td>Acer</td>
             <td><code>MM.TEGAA.007</code></td>
-            <td class="num-cell">29</td>
+            <td class="num-cell">27</td>
             <td class="num-cell">$ 100.000</td>
             <td class="num-cell">$ 100.000</td>
             <td class="num-cell"><span style="color: var(--text-muted);">—</span></td>
-            <td class="num-cell">$ 135.790</td>
-            <td class="num-cell">$ 161.849</td>
+            <td class="num-cell">$ 149.990</td>
+            <td class="num-cell">$ 164.886</td>
             <td class="num-cell"><span style="color: var(--text-muted);">—</span></td>
             <td class="num-cell"><a href="https://www.solotodo.cl/products/257632" target="_blank" style="color: var(--accent-cyan); text-decoration: none; font-size: 0.8rem;">Ver ↗</a></td>
             <td>Equipos</td>
@@ -7692,8 +7436,8 @@
             <td class="num-cell">$ 200.000</td>
             <td class="num-cell">$ 200.000</td>
             <td class="num-cell"><span style="color: var(--text-muted);">—</span></td>
-            <td class="num-cell">$ 214.990</td>
-            <td class="num-cell">$ 238.740</td>
+            <td class="num-cell">$ 207.990</td>
+            <td class="num-cell">$ 220.740</td>
             <td class="num-cell">$ 229.990</td>
             <td class="num-cell"><a href="https://www.solotodo.cl/products/257896" target="_blank" style="color: var(--accent-cyan); text-decoration: none; font-size: 0.8rem;">Ver ↗</a></td>
             <td>Equipos</td>
@@ -7703,7 +7447,7 @@
             <td class="desc-cell" title="KB272 EBI">KB272 EBI</td>
             <td>Acer</td>
             <td><code>MM.V5BAA.001</code></td>
-            <td class="num-cell">10</td>
+            <td class="num-cell">9</td>
             <td class="num-cell">$ 88.900</td>
             <td class="num-cell">$ 88.900</td>
             <td class="num-cell"><span style="color: var(--text-muted);">—</span></td>
@@ -7722,8 +7466,8 @@
             <td class="num-cell">$ 92.765</td>
             <td class="num-cell">$ 92.765</td>
             <td class="num-cell"><span style="color: var(--text-muted);">—</span></td>
-            <td class="num-cell">$ 119.990</td>
-            <td class="num-cell">$ 123.118</td>
+            <td class="num-cell">$ 113.990</td>
+            <td class="num-cell">$ 122.118</td>
             <td class="num-cell">$ 119.990</td>
             <td class="num-cell"><a href="https://www.solotodo.cl/products/257893" target="_blank" style="color: var(--accent-cyan); text-decoration: none; font-size: 0.8rem;">Ver ↗</a></td>
             <td>Equipos</td>
@@ -7733,7 +7477,7 @@
             <td class="desc-cell" title="KG271 X1biip">KG271 X1biip</td>
             <td>Acer</td>
             <td><code>MM.TXCAA.006</code></td>
-            <td class="num-cell">39</td>
+            <td class="num-cell">40</td>
             <td class="num-cell">$ 100.000</td>
             <td class="num-cell">$ 100.000</td>
             <td class="num-cell"><span style="color: var(--text-muted);">—</span></td>

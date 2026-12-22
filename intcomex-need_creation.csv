@@ -3,23 +3,25 @@ pcf_id,ingram_part,description,vendor_name,vendor_part,customer_price,available_
 ,100015288.0,Axis - Control panel - I8016-LVE,Axis,01995-001,1453.0,3,Paneles,Physical,,,,,
 ,100015470.0,Axis D2110-VE Security Radar - Sensor de movimiento - cableado - blanco,Axis,01564-001,2064.0,9,Accesorios,Physical,,,,,
 ,100016773.0,Zebra Handheld TC15 Kit for LATAM TC15,Zebra,KT-TC15-ROLATAM,505.6,49,Computadoras Handheld,Physical,,,,,
-,100017171.0,"ASTRO Gaming A10 Gen 2 - Auricular - tamaño completo - cableado - conector de 3,5 mm - lila",Astro Gaming,939-002077,48.7,7,Auriculares y Manos Libres,Physical,155925,,58990,76183,72624
+,100017171.0,"ASTRO Gaming A10 Gen 2 - Auricular - tamaño completo - cableado - conector de 3,5 mm - lila",Astro Gaming,939-002077,48.7,6,Auriculares y Manos Libres,Physical,155925,,57990,75588,73286
 ,100017737.0,"Zebra TC22 WLAN Wifi 6 SE4710 6"" Display 6GB/64GB 16MP RFC 5MP FFC 2-Pin Back I/O Standard Battery NFC BT USB-C GMS ROW",Zebra,WLMT0-T22B6ABC2-A6,634.3,32,Computadoras Handheld,Physical,,,,,
-,100017868.0,"Poly Voyager 4320-M - Voyager 4300 UC series - auricular - en oreja - Bluetooth - inalámbrico, cableado - USB-C - negro - Certificado para Equipos de Microsoft, Certificado por Zoom",Poly,77Z30AA,122.8,31,Auriculares,Physical,367034,,99990,,158188
+,100017740.0,"Zebra TC27 - Terminal de recopilación de datos - resistente - Android - 64 GB - 6"" color (1080 x 2160) - cámara posterior + cámara frontal - lector de código de barras - (creador de imágenes 2D) - Host USB - Ranura para microSD - Bluetooth, NFC, Wi-F",Zebra,WCMTB-T27B6ABC2-A6,614.1,50,Computadoras Handheld,Physical,,,,,
+,100017868.0,"Poly Voyager 4320-M - Voyager 4300 UC series - auricular - en oreja - Bluetooth - inalámbrico, cableado - USB-C - negro - Certificado para Equipos de Microsoft, Certificado por Zoom",Poly,77Z30AA,143.7,30,Auriculares,Physical,367034,,99990,,161855
 ,100018032.0,"HP - Kit de montaje (montaje VESA, soporte para montaje en pared) - para sistema de videoconferencia - para Poly Studio X30",Poly,875L6AA,73.88,7,Video Conferencia,Physical,,,,,
 ,100018322.0,Poly - Kit de montaje (montaje VESA) - para sistema de videoconferencia - para Poly Studio X52,Poly,875L9AA,220.6,2,Accesorios,Physical,,,,,
 ,100018800.0,Hanwha Wisenet A - Network surveillance camera - Indoor / Outdoor,Hanwha,ANO-L6082R,308.6,6,Cámaras de Red,Physical,,,,,
 ,100019048.0,Hanwha - Camera cap adapter - SBP-120HMW,Hanwha,SBP-120HMW,32.4,9,Accesorios,Physical,,,,,
 ,100019299.0,Logitech - Meetup 2 - 960-001693,Logitech,960-001693,1134.0,8,Video Conferencia,Physical,,,,,
 ,100019402.0,Logitech - cable - USB Active Cable for Meetup 2,Logitech,952-000195,148.3,7,Accesorios,Physical,,,,,
-,100019639.0,Jabra - Headphones - Evolve 20 USB C/A MS Stereo,Jabra,4999-823-169,34.5,27,Auriculares,Physical,269060,,42990,,45015
-,100019680.0,Jabra Evolve 20 SE - Handset - Wired - USB-A / USB-C - MS Stereo,Jabra,4999-823-369,51.8,21,Auriculares y Manos Libres,Physical,277308,,57950,,65685
-,100020064.0,Jabra - Headset - Evolve2 40 SE USB C/A MS Stere,Jabra,24189-999-799,120.5,25,Auriculares,Physical,360568,,150590,,157693
+,100019637.0,Jabra - Headphones - Evolve2 50 USB C/A MS Stereo,Jabra,25089-999-799,147.7,50,Auriculares,Physical,270981,,189542,,198606
+,100019639.0,Jabra - Headphones - Evolve 20 USB C/A MS Stereo,Jabra,4999-823-169,34.5,4,Auriculares,Physical,269060,,42960,,45105
+,100019680.0,Jabra Evolve 20 SE - Handset - Wired - USB-A / USB-C - MS Stereo,Jabra,4999-823-369,51.8,21,Auriculares y Manos Libres,Physical,277308,,57950,,65668
+,100020064.0,Jabra - Headset - Evolve2 40 SE USB C/A MS Stere,Jabra,24189-999-799,120.5,24,Auriculares,Physical,360568,,148554,,157570
 ,100020162.0,"JBL Pro 308P MkII - Powered 8"" Two-Way Studio Monitor - Bi-amplified - Matte black",JBL Pro,308PMKII,253.7,9,Parlantes / Bocinas / Cornetas,Physical,,,,,
 ,100020177.0,DBX BD12 - Active Direct Box - 3-Way 0/20/40 dB Pad Switch,DBX,DBXDB12V,103.7,9,Accesorios,Physical,,,,,
 ,100020192.0,AKG - Headphones - Professional studio headphon,AKG,K72,38.2,15,Auriculares,Physical,23139,,,,
 ,100020218.0,"JBL Pro SLP14/T altavoz de pared perfil bajo 4.5"" - negro - 1 pieza",JBL Pro,JBL-SLP14/T-BK,108.8,12,Parlantes / Bocinas / Cornetas,Physical,,,,,
-,100020223.0,JBL Pro - Speaker - EON ONE MK2 BATTERY POWERED CO,JBL Pro,JBL-EONONEMK2-EK,793.8,50,Parlantes / Bocinas / Cornetas,Physical,,,,,
+,100020223.0,JBL Pro - Speaker - EON ONE MK2 BATTERY POWERED CO,JBL Pro,JBL-EONONEMK2-EK,793.9,50,Parlantes / Bocinas / Cornetas,Physical,,,,,
 ,100020243.0,AKG WMS470 Vocal Set D5 - Microphone set - Wireless,AKG,WMS470-D5-SET BD5-A-50MW,353.5,5,Micrófonos,Physical,,,,,
 ,100020244.0,AKG WMS470 Vocal Set D5 - Wireless microphone system,AKG,WMS470-D5-SET-BD7-50MW,329.9,5,Micrófonos,Physical,,,,,
 ,100020285.0,AKG C7 WL1 - condenser microphone,AKG,C7-WL1,211.7,20,Micrófonos,Physical,,,,,
@@ -51,8 +53,8 @@ pcf_id,ingram_part,description,vendor_name,vendor_part,customer_price,available_
 ,100020850.0,JBL Pro - Speaker - PRX908 8IN powered loudspeaker,JBL Pro,JBL-PRX908-EK,639.1,7,Parlantes / Bocinas / Cornetas,Physical,,,,,
 ,100020851.0,JBL Pro - Speaker - PRX912 12IN powered loudspeake,JBL Pro,JBL-PRX912-EK,683.9,2,Parlantes / Bocinas / Cornetas,Physical,,,,,
 ,100020875.0,JBL Pro - Speaker - EON715-EK,JBL Pro,JBL-EON715-EK,482.8,50,Parlantes / Bocinas / Cornetas,Physical,,,,,
-,100021362.0,Jabra Evolve3 - Headphones - Wireless - 75 MS Link390c Black,Jabra,37599-999-899,326.6,29,Auriculares,Physical,389578,,385833,,413254
-,100021369.0,Jabra Evolve3 - Headphones - Wireless - Evolve3 85 MS Link390c Black,Jabra,38599-999-899,430.1,6,Auriculares,Physical,389579,,536990,,553962
+,100021362.0,Jabra Evolve3 - Headphones - Wireless - 75 MS Link390c Black,Jabra,37599-999-899,326.8,17,Auriculares,Physical,389578,,383193,,415827
+,100021369.0,Jabra Evolve3 - Headphones - Wireless - Evolve3 85 MS Link390c Black,Jabra,38599-999-899,430.1,6,Auriculares,Physical,389579,,537490,,557935
 ,100021442.0,Poly - Mission 425 - Headset - Wired - Stereo,Poly,C01B6AA#AC3,59.7,6,Auriculares,Physical,,,,,
 ,100021443.0,Poly - Mission 625 - Headset - Wired - Stereo USB,Poly,C01C6AA#AC3,112.1,15,Auriculares,Physical,,,,,
 ,100021450.0,Jabra - Scheduler,Jabra,8020-239,583.0,3,Video Conferencia,Physical,,,,,
@@ -62,29 +64,29 @@ pcf_id,ingram_part,description,vendor_name,vendor_part,customer_price,available_
 ,100021557.0,JBL Pro - Loudspeaker - JBL-C416C/T,JBL Pro,JBL-C416C/T,133.3,4,Parlantes / Bocinas / Cornetas,Physical,,,,,
 ,100021558.0,JBL Pro - Loudspeaker - C64P/T,JBL Pro,C64P/T,163.9,20,Parlantes / Bocinas / Cornetas,Physical,,,,,
 ,100021560.0,Crown - Audio system - Power Amplifier,Crown,NXLI2500-34-EU,470.3,3,Sistemas de Audio,Physical,,,,,
+,100021562.0,Zebra - National Adapter for Printers,Zebra,ADAPT-ZEBRA,0.0,2,Accesorios,Physical,,,,,
 ,100021958.0,Soundcore - Headphones - D1203Z31,Soundcore,D1203Z31,130.5,50,Auriculares,Physical,,,,,
 ,100022004.0,Jabra - Video conferencing kit - PanaCast U30 VB UC NA,Jabra,8800-231,829.1,11,Video Conferencia,Physical,,,,,
-,100022054.0,Poly Blackwire - 3210 - Headphones - Wired - USB-C Headset +USB-C/A Adapter,Poly,8X214AA,35.4,2,Auriculares,Physical,422036,,43925,,45643
-,100022115.0,Poly - 625 - Handset - C56XPAA#AC3,Poly,C56XPAA#AC3,295.2,12,Auriculares,Physical,,,,,
+,100022054.0,Poly Blackwire - 3210 - Headphones - Wired - USB-C Headset +USB-C/A Adapter,Poly,8X214AA,35.4,2,Auriculares,Physical,422036,,43582,,46028
+,100022115.0,Poly - 625 - Handset - C56XPAA#AC3,Poly,C56XPAA#AC3,293.9,12,Auriculares,Physical,,,,,
 ,100022116.0,Poly - 625 - Handset - C56XSAA#AC3,Poly,C56XSAA#AC3,345.6,9,Auriculares,Physical,,,,,
 ,100022117.0,Poly - 625 - Handset - Wireless - C56XXAA#AC3,Poly,C56XXAA#AC3,351.1,19,Auriculares,Physical,,,,,
 ,100022142.0,Ring Battery Doorbell - B0G2D1W8YT,Ring,B0G2D1W8YT,72.8,50,Alarmas y Seguridad,Physical,,,,,
-,100022146.0,Ring - Spotlight Cam Plus Battery - B,Ring,B0BRP1XFWH,201.3,24,Cámaras,Physical,410387,,256196,,262328
-,100022151.0,Ring - Spotlight Cam Plus Battery - W,Ring,B0BRP2CBZK,203.7,21,Cámaras,Physical,410388,,256196,,263980
-,100022152.0,Ring - 2K Outdoor Cam Plus - White,Ring,B0D4RMD8D4,72.8,50,Cámaras,Physical,410396,,91272,,94573
-,100022153.0,Ring - 2K Outdoor Cam Plus - Black,Ring,B0D4SPCCY7,72.8,50,Cámaras,Physical,410395,,91260,,94570
-,100022154.0,Ring - Pan-Tilt Indoor Cam - White,Ring,B0CG2TB6H9,43.7,50,Cámaras,Physical,410394,,54761,,57490
-,100022155.0,Ring - Pan-Tilt Indoor Cam - Black,Ring,B0CG2WV95W,43.7,50,Cámaras,Physical,410393,,54761,,57490
+,100022146.0,Ring - Spotlight Cam Plus Battery - B,Ring,B0BRP1XFWH,201.3,24,Cámaras,Physical,410387,,256196,,261578
+,100022151.0,Ring - Spotlight Cam Plus Battery - W,Ring,B0BRP2CBZK,203.7,21,Cámaras,Physical,410388,,256196,,263230
+,100022152.0,Ring - 2K Outdoor Cam Plus - White,Ring,B0D4RMD8D4,72.8,50,Cámaras,Physical,410396,,90990,,94502
+,100022153.0,Ring - 2K Outdoor Cam Plus - Black,Ring,B0D4SPCCY7,72.8,50,Cámaras,Physical,410395,,90990,,94502
+,100022154.0,Ring - Pan-Tilt Indoor Cam - White,Ring,B0CG2TB6H9,43.7,50,Cámaras,Physical,410394,,54333,,57133
+,100022155.0,Ring - Pan-Tilt Indoor Cam - Black,Ring,B0CG2WV95W,43.7,50,Cámaras,Physical,410393,,54333,,57133
 ,100022156.0,Ring - Battery Doorbell Plus (2nd Gen,Ring,B0F642MFP7,130.9,50,Cámaras,Physical,,,,,
-,100022161.0,Ring Spotlight Cam Plus Battery - White - NALA,Ring,B09K1CRGN3,109.1,50,Cámaras,Physical,410386,,137378,,141479
+,100022161.0,Ring Spotlight Cam Plus Battery - White - NALA,Ring,B09K1CRGN3,109.1,50,Cámaras,Physical,410386,,137378,,141229
 ,100022163.0,Ring - 2K Battery Video Doorbell 2,Ring,B0FHJ8XWWL,72.8,50,Cámaras,Physical,,,,,
-,100022164.0,Ring Spotlight Cam Plus Battery - Black - NALA,Ring,B09K1HMTP3,109.1,50,Cámaras,Physical,409862,,137378,,141479
+,100022164.0,Ring Spotlight Cam Plus Battery - Black - NALA,Ring,B09K1HMTP3,109.1,50,Cámaras,Physical,409862,,137378,,141229
 ,100022170.0,Ring Battery Doorbell Plus - NALA,Ring,B09WZCHQDB,109.1,50,Cámaras,Physical,,,,,
 ,100022179.0,Ring - Spotlight Cam Plus -B0FZPW4N23,Ring,B0FZPW4N23,123.7,1,Alarmas y Seguridad,Physical,410391,,155723,,160895
 ,100022181.0,Ring - Spotlight Cam Plus -B0FZPZBYXZ,Ring,B0FZPZBYXZ,123.7,1,Alarmas y Seguridad,Physical,410390,,155723,,160895
-,100022183.0,Ring - Floodlight Camera 2K,Ring,B0G3626TXZ,145.5,25,Alarmas y Seguridad,Physical,410389,,182780,,188462
-,100022184.0,Ring - Floodlight Camera 2K B0G365R7H,Ring,B0G365R7HR,143.9,18,Cámaras,Physical,410392,,180848,,186451
-,100022221.0,Jabra Evolve3 - Headset - Stereo LINK 390a MS,Jabra,34599-999-999,147.4,13,Auriculares y Manos Libres,Physical,426128,,184700,,188321
-,100022223.0,Jabra Evolve3 - Headset - Stereo LINK 390c MS,Jabra,34599-999-899,147.4,3,Auriculares,Physical,426127,,184700,,188249
-,100022237.0,Jabra Evolve3 - Headset - 65 - Stereo LINK 390a MS,Jabra,36599-999-999,222.2,1,Auriculares y Manos Libres,Physical,409231,,278520,,282779
+,100022183.0,Ring - Floodlight Camera 2K,Ring,B0G3626TXZ,145.5,25,Alarmas y Seguridad,Physical,410389,,182780,,187962
+,100022184.0,Ring - Floodlight Camera 2K B0G365R7H,Ring,B0G365R7HR,143.9,18,Cámaras,Physical,410392,,180848,,185951
+,100022221.0,Jabra Evolve3 - Headset - Stereo LINK 390a MS,Jabra,34599-999-999,147.4,13,Auriculares y Manos Libres,Physical,426128,,182196,,188965
+,100022223.0,Jabra Evolve3 - Headset - Stereo LINK 390c MS,Jabra,34599-999-899,147.4,3,Auriculares,Physical,426127,,182196,,188969
 ,100022974.0,Starlink - V5 - 2536012,Starlink,2536012,143.8,50,Accesorios,Physical,,,,,
