@@ -501,7 +501,7 @@ pcf_id,ingram_part,description,vendor_name,vendor_part,customer_price,available_
 ,5515199.0,Extreme microSDXC 64GB+SD Adapter 170MB/,Sandisk,SDSQXAH-064G-GN6MA,24.87,185.0,Dispositivos de Almacenamiento,Tarjetas de Memoria Flash,,,,,,,,,,,,155741,,29990,,33485
 ,5535014.0,"Barcode Label Printer, Star, PM45A,",Honeywell,PM45A10000000201,937.4,3.0,Impresoras,Impresoras de Etiquetas Código de Barras,,,,,,,,,,,,,,,,
 ,5540009.0,ScanJet Pro 2600 f1,Hp,20G05A,214.4,11.0,Cámaras y Escáners,Escáners para el Hogar/Oficina,,,,,,,,,,,,,,,,
-,5576933.0,HP 151A Black Original LaserJet Toner IS,Hp,W1510A,116.6,1.0,Suministros y Medios,Suministros Láser,,,,,,,,,,,,260106,,138900,,160853
+,5576933.0,HP 151A Black Original LaserJet Toner IS,Hp,W1510A,116.6,1.0,Suministros y Medios,Suministros Láser,,,,,,,,,,,,260106,,138900,,160805
 ,5576934.0,HP 151X Black Original LaserJet Toner IS,Hp,W1510X,236.0,48.0,Suministros y Medios,Suministros Láser,,,,,,,,,,,,260341,,289900,,313932
 ,5602137.0,TONER HP 658A NEGRO LASERJET,Hp,W2000A,173.9,7.0,Suministros y Medios,Suministros Láser,,,,,,,,,,,,260166,,184900,,220619
 ,5604400.0,BRAZO VERTICAL PARA DOBLE MONITOR,Kensington,K53802WW,27.56,5.0,Pantallas,"Brazos, Pedestales, Montaje p/Monitores",,,,,,,,,,,,,,,,
@@ -534,7 +534,7 @@ pcf_id,ingram_part,description,vendor_name,vendor_part,customer_price,available_
 ,5721770.0,HPE DL360 Gen11 Stg Cntrl Enable Cbl Kit,Hewlett Packard Enterprise,P48918-B21,40.1,4.0,Cables,Cables y Adaptadores Almacenamiento Int,,,,,,,,,,,,,,,,
 ,5723328.0,HP 230A Blk LaserJet Toner Cartridge,Hp,W2300A,88.22,45.0,Suministros y Medios,Suministros Láser,,,,,,,,,,,,260217,,111779,,120360
 ,5723329.0,HP 230X Blk LaserJet Toner Cartridge,Hp,W2300X,168.1,6.0,Suministros y Medios,Suministros Láser,,,,,,,,,,,,260152,,177900,,214226
-,5723334.0,HP 230A Mgn LaserJet Toner Cartridge,Hp,W2303A,108.0,5.0,Suministros y Medios,Suministros Láser,,,,,,,,,,,,260079,,133854,,145714
+,5723334.0,HP 230A Mgn LaserJet Toner Cartridge,Hp,W2303A,108.0,5.0,Suministros y Medios,Suministros Láser,,,,,,,,,,,,260079,,133854,180990,148066
 ,5735143.0,CABEZAL DE IMPRESION PF-08,Canon,5706C003,123.9,1.0,Suministros y Medios,Suministros Inyección de Tinta,,,,,,,,,,,,,,,,
 ,5737439.0,Toner HP 213A Original LaserJet Cyan,Hp,W2131A,169.9,26.0,Suministros y Medios,Suministros Láser,,,,,,,,,,,,260277,,217340,,226150
 ,5737442.0,Toner HP 213A Original LaserJet Amarillo,Hp,W2132A,169.9,34.0,Suministros y Medios,Suministros Láser,,,,,,,,,,,,260274,,213476,,223961
@@ -571,7 +571,7 @@ pcf_id,ingram_part,description,vendor_name,vendor_part,customer_price,available_
 ,5909123.0,SCANNER KIT HH492 WIRELESS 2D BLK,Honeywell,HH492-R1-1USB-5,118.7,48.0,Productos POS/AIDC/Código de Barras,Escáners Portátiles (handheld),,,,,,,,,,,,,,,,
 ,5909278.0,MOUSE TRACKBALL VERT REC TB550 K72196WW,Kensington,K72196WW,29.1,18.0,Dispositivos de Entrada,Trackballs,,,,,,,,,,,,237676,,37500,,39336
 ,5909614.0,TINTA 55ML PFI-031 MAGENTA,Canon,6265C001,37.49,9.0,Suministros y Medios,Suministros para Plotters,,,,,,,,,,,,260925,,52990,,60623
-,5915075.0,Tinta HP DesignJet Plotter 300-ml Negro,Hp,498N8A,156.9,45.0,Suministros y Medios,Suministros Inyección de Tinta,,,,,,,,,,,,261554,,202850,256990,221701
+,5915075.0,Tinta HP DesignJet Plotter 300-ml Negro,Hp,498N8A,156.9,45.0,Suministros y Medios,Suministros Inyección de Tinta,,,,,,,,,,,,261554,,202850,,218761
 ,5915079.0,Tinta HP DesignJet Plotter 300-ml Cyan,Hp,676M6A,157.0,51.0,Suministros y Medios,Suministros Inyección de Tinta,,,,,,,,,,,,259861,,191258,,204741
 ,5915080.0,Tinta HP DesignJet Plotter 300-ml Magent,Hp,676M7A,157.0,44.0,Suministros y Medios,Suministros Inyección de Tinta,,,,,,,,,,,,262912,,192224,239990,210304
 ,5916016.0,KENSINGTON TRACKBALL INALAMBRICO PRO FIT,Kensington,K72194WW,26.18,24.0,Equipamiento de Oficina,"Mousepads, Apoyamuñecas y Descanso",,,,,,,,,,,,237677,,33800,,36832
