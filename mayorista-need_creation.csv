@@ -1,8 +1,8 @@
 pcf_id,ingram_part,description,vendor_name,vendor_part,customer_price,available_qty,category,subcategory,api_status,mayorista,lista,stock_pcf,stock_raw,nombre_pcf,precio_normal,precio_oferta,ficha_vacia,stock_detail,error,solotodo_id,pcf_price,min_price,mode_price,mean_price
 56062,6653898,HPE ML110 G11 3508U 1X32G 4LFF SSD SVR,Hewlett Packard Enterprise,P84098-DM5,6716.0,2.0,Computadores Servidores y Notebooks,Servidores Tower,not_found,False,0,0,0,,0,0,True,{},,,,,,
 ,1000277,RACK PDU BASIC 1U 16A208/230V 12XC13 HOR,Apc,AP9565,187.6,14.0,Protección Eléctrica y Racks,PDUs y Componentes,,,,,,,,,,,,,,,,
-,1005909,TONER HP 05X NEGRO 6500 PAG,Hp,CE505X,169.4,97.0,Suministros y Medios,Suministros Láser,,,,,,,,,,,,260299,,148900,,235261
-,1021818,TONER HP 55X NEGRO 6000 PAG,Hp,CE255X,239.2,27.0,Suministros y Medios,Suministros Láser,,,,,,,,,,,,260104,,209990,,296438
+,1005909,TONER HP 05X NEGRO 6500 PAG,Hp,CE505X,169.4,97.0,Suministros y Medios,Suministros Láser,,,,,,,,,,,,260299,,148900,,228749
+,1021818,TONER HP 55X NEGRO 6000 PAG,Hp,CE255X,239.2,27.0,Suministros y Medios,Suministros Láser,,,,,,,,,,,,260104,,209990,,296560
 ,1096738,ZEBRA WHITE PVC CARDS 30 MIL 500 CARDS,Zebra,104523-111,48.47,36.0,Suministros y Medios,Tarjetas Identificación Etiq y Portadore,,,,,,,,,,,,,,,,
 ,1188578,CARTUCHO DE TINTA LC1100Y AMARILLO,Brother,LC-1100Y,9.26,10.0,Suministros y Medios,Suministros Inyección de Tinta,,,,,,,,,,,,,,,,
 ,1188584,ETIQUETA DK1201,Brother,DK1201,7.04,109.0,Componentes de Sistema,Componentes de Gabinete,,,,,,,,,,,,,,,,
@@ -57,9 +57,9 @@ pcf_id,ingram_part,description,vendor_name,vendor_part,customer_price,available_
 ,1788157,CARTUCHO DE TINTA LC79M MAGENTA,Brother,LC-79M,16.47,10.0,Suministros y Medios,Suministros Láser,,,,,,,,,,,,,,,,
 ,1788158,CARTUCHO DE TINTALC79Y AMARILLO,Brother,LC-79Y,16.47,10.0,Suministros y Medios,Suministros Láser,,,,,,,,,,,,,,,,
 ,1788160,CINTA TZEFX231,Brother,TZE-FX231,11.16,53.0,Suministros y Medios,Etiquetas y Aplicadores,,,,,,,,,,,,,,,,
-,1798225,TÃ#NER HP 507A CIAN 6000 PÃG,Hp,CE401A,266.0,54.0,Suministros y Medios,Suministros Láser,,,,,,,,,,,,270740,,290567,,310807
-,1798226,507A YELLOW LJ TONER CART CE402A,Hp,CE402A,266.0,52.0,Suministros y Medios,Suministros Láser,,,,,,,,,,,,272850,,291126,,312947
-,1798227,TÃ#NER HP 507A MAGENTA 6000 PÃG,Hp,CE403A,266.0,54.0,Suministros y Medios,Suministros Láser,,,,,,,,,,,,260102,,290567,,312266
+,1798225,TÃ#NER HP 507A CIAN 6000 PÃG,Hp,CE401A,266.0,54.0,Suministros y Medios,Suministros Láser,,,,,,,,,,,,270740,,290567,,310929
+,1798226,507A YELLOW LJ TONER CART CE402A,Hp,CE402A,266.0,52.0,Suministros y Medios,Suministros Láser,,,,,,,,,,,,272850,,291126,,313069
+,1798227,TÃ#NER HP 507A MAGENTA 6000 PÃG,Hp,CE403A,266.0,54.0,Suministros y Medios,Suministros Láser,,,,,,,,,,,,260102,,290567,,312449
 ,1813936,CINTA TZE231,Brother,TZE-231,10.63,1690.0,Suministros y Medios,Cartuchos Ópticos CD/DVD/Magnéticos,,,,,,,,,,,,,,,,
 ,1832764,6 ft USB 2.0 Certified A to B Cable M/M,Startech.Com,USB2HAB6,5.6,5.0,Cables,Cables y Adaptadores USB,,,,,,,,,,,,,,,,
 ,1849711,CINTA TZES261,Brother,TZE-S261,19.3,52.0,Suministros y Medios,Etiquetas y Aplicadores,,,,,,,,,,,,,,,,
@@ -76,7 +76,7 @@ pcf_id,ingram_part,description,vendor_name,vendor_part,customer_price,available_
 ,1917404,CINTA TZE243,Brother,TZE-243,12.35,2.0,Suministros y Medios,Etiquetas y Aplicadores,,,,,,,,,,,,,,,,
 ,1940322,CINTA TZE261,Brother,TZE-261,18.64,13.0,Suministros y Medios,Etiquetas Código de Barra para Cartuchos,,,,,,,,,,,,,,,,
 ,1948291,CINTA TZESE4,Brother,TZE-SE4,20.59,6.0,Suministros y Medios,Etiquetas y Aplicadores,,,,,,,,,,,,,,,,
-,1966222,TONER HP 80X NEGRO 6900 PAG,Hp,CF280X,210.5,3.0,Suministros y Medios,Suministros Láser,,,,,,,,,,,,260114,,179900,,258171
+,1966222,TONER HP 80X NEGRO 6900 PAG,Hp,CF280X,210.5,3.0,Suministros y Medios,Suministros Láser,,,,,,,,,,,,260114,,179900,,258281
 ,1967412,CINTA TZES211,Brother,TZE-S211,9.21,3.0,Suministros y Medios,Etiquetas y Aplicadores,,,,,,,,,,,,,,,,
 ,1982495,CINTA TZES621,Brother,TZE-S621,9.97,6.0,Suministros y Medios,Etiquetas y Aplicadores,,,,,,,,,,,,,,,,
 ,1991372,3m Blue Snagless Cat6 UTP Patch Cable,Startech.Com,N6PATC3MBL,5.32,4.0,Cables,Cables y Adaptadores Fibra Optica,,,,,,,,,,,,,,,,
@@ -84,8 +84,8 @@ pcf_id,ingram_part,description,vendor_name,vendor_part,customer_price,available_
 ,2023891,2M MINI DISPLAYPORT TO DISPLAYPORT CABLE,Startech.Com,MDP2DPMM2MW,11.64,4.0,Cables,Cables y Adaptadores de Audio,,,,,,,,,,,,,,,,
 ,2024684,TONER 128 RENDIMIENTO 2100 PAGINAS,Canon,3500B001,62.11,10.0,Suministros y Medios,Suministros Láser,,,,,,,,,,,,260584,,83990,,88564
 ,2086056,Bandeja Ajustable 1U 113kg,Startech.Com,ADJSHELFHDV,112.8,2.0,Protección Eléctrica y Racks,Estructuras de Rack,,,,,,,,,,,,,,,,
-,2137578,TINTA HP 711 29 ML X 3 CIAN MULTIPACK,Hp,CZ134A,68.3,14.0,Suministros y Medios,Suministros Inyección de Tinta,,,,,,,,,,,,260151,,82990,,92053
-,2137579,TINTA HP 711 29 ML X 3 MAGENTA MULTIPACK,Hp,CZ135A,68.34,22.0,Suministros y Medios,Suministros Inyección de Tinta,,,,,,,,,,,,260150,,82989,,91275
+,2137578,TINTA HP 711 29 ML X 3 CIAN MULTIPACK,Hp,CZ134A,68.3,14.0,Suministros y Medios,Suministros Inyección de Tinta,,,,,,,,,,,,260151,,82990,,92140
+,2137579,TINTA HP 711 29 ML X 3 MAGENTA MULTIPACK,Hp,CZ135A,68.34,22.0,Suministros y Medios,Suministros Inyección de Tinta,,,,,,,,,,,,260150,,82989,,90599
 ,2137580,TINTA HP 711 29 ML X 3 AMARILLO PACK,Hp,CZ136A,68.89,1.0,Suministros y Medios,Suministros Inyección de Tinta,,,,,,,,,,,,355981,,81860,,90452
 ,2325418,Cable 3m HDMI a Micro,Startech.Com,HDADMM3M,12.81,6.0,Cables,Cables y Adaptadores de Video,,,,,,,,,,,,,,,,
 ,2328267,CINTA ERC-09B,Epson,ERC-09B,1.28,146.0,Suministros y Medios,Suministros Matriz de Punto,,,,,,,,,,,,,,,,
@@ -110,12 +110,12 @@ pcf_id,ingram_part,description,vendor_name,vendor_part,customer_price,available_
 ,2431324,727 CABEZAL PARA PLOTTER,Hp,B3P06A,359.9,4.0,Suministros y Medios,Suministros Inyección de Tinta,,,,,,,,,,,,,,,,
 ,2431350,TINTA HP 727 130-ML CIAN,Hp,B3P19A,96.38,7.0,Suministros y Medios,Suministros Inyección de Tinta,,,,,,,,,,,,259841,,114700,,130792
 ,2431351,TINTA HP 727 130-ML MAGENTA,Hp,B3P20A,96.63,17.0,Suministros y Medios,Suministros Inyección de Tinta,,,,,,,,,,,,259839,,114700,,130436
-,2431353,TINTA HP 727 130-ML MATE NEGRO,Hp,B3P22A,97.02,5.0,Suministros y Medios,Suministros Inyección de Tinta,,,,,,,,,,,,259842,,125500,,141291
+,2431353,TINTA HP 727 130-ML MATE NEGRO,Hp,B3P22A,97.02,5.0,Suministros y Medios,Suministros Inyección de Tinta,,,,,,,,,,,,259842,,125050,,139261
 ,2436589,CABLE 1M LIGHTNING USB BLANCO,Startech.Com,USBLT1MW,14.0,5.0,Cables,Cables y Adaptadores de Audio + Video,,,,,,,,,,,,,,,,
 ,2441222,TONER 119 NEGRO,Canon,3480B001,81.9,2.0,Suministros y Medios,Suministros Láser,,,,,,,,,,,,260571,,106735,,114438
 ,2465239,3ft Mini DisplayPort DP to DVI,Startech.Com,MDP2DVIMM3B,13.46,6.0,Pantallas,Monitores LCD/LED,,,,,,,,,,,,,,,,
 ,2465246,2 Port PCIe USB 3.0 Card w/ SATA Power,Startech.Com,PEXUSB3S23,14.71,2.0,Dispositivos de Entrada/Salida,Dispositivos de Conectividad USB,,,,,,,,,,,,,,,,
-,2470848,CARTUCHO TINTA HP 970XL NEGRO 9200 PÃG,Hp,CN625AM,142.9,25.0,Suministros y Medios,Suministros Inyección de Tinta,,,,,,,,,,,,260141,,164900,,178668
+,2470848,CARTUCHO TINTA HP 970XL NEGRO 9200 PÃG,Hp,CN625AM,142.9,25.0,Suministros y Medios,Suministros Inyección de Tinta,,,,,,,,,,,,260141,,164900,,178729
 ,2475704,CARTUCHO DE TINTA PGI-35 NEGRO,Canon,1509B020AA,8.54,114.0,Suministros y Medios,Suministros Inyección de Tinta,,,,,,,,,,,,,,,,
 ,2515733,TONER GPR-39 NEGRO REND 15100 PAGINAS,Canon,2787B003,62.51,18.0,Suministros y Medios,Suministros Láser,,,,,,,,,,,,260511,,81441,,90386
 ,2519438,CARTUCHO DE TINTA PGI-150 XL NEGRO,Canon,6435B001,10.32,96.0,Suministros y Medios,Suministros Inyección de Tinta,,,,,,,,,,,,271031,,14190,14190,14920
@@ -129,32 +129,32 @@ pcf_id,ingram_part,description,vendor_name,vendor_part,customer_price,available_
 ,2637677,TINTA PFI-107 CIAN 130ML,Canon,6706B001,62.0,17.0,Suministros y Medios,Suministros Inyección de Tinta,,,,,,,,,,,,260178,,80774,,88019
 ,2637679,TINTA PFI-107 AMARILLO 130ML,Canon,6708B001,60.54,10.0,Suministros y Medios,Suministros Inyección de Tinta,,,,,,,,,,,,259966,,78873,,85538
 ,2637704,TINTA C13S020563 NEGRO 480Â PAG,Epson,C13S020563,48.8,1.0,Productos POS/AIDC/Código de Barras,Suministros para Impresoras POS,,,,,,,,,,,,278491,,64385,,66255
-,2637706,TINTA C13S020565 MAGENTA 430Â PAG,Epson,C13S020565,17.26,8.0,Productos POS/AIDC/Código de Barras,Suministros para Impresoras POS,,,,,,,,,,,,278492,,23380,,24371
+,2637706,TINTA C13S020565 MAGENTA 430Â PAG,Epson,C13S020565,17.26,8.0,Productos POS/AIDC/Código de Barras,Suministros para Impresoras POS,,,,,,,,,,,,278492,,22769,,23970
 ,2637707,TINTA C13S020566 AMARILLO 430Â PAG,Epson,C13S020566,17.26,6.0,Productos POS/AIDC/Código de Barras,Suministros para Impresoras POS,,,,,,,,,,,,280122,,22769,,24084
 ,2664153,5m USB 2.0 Active Extension Cable - M/F,Startech.Com,USB2AAEXT5M,46.83,4.0,Cables,Cables y Adaptadores USB,,,,,,,,,,,,,,,,
 ,2682287,0.3m Short High Speed HDMI Cable MM,Startech.Com,HDMM30CM,6.95,1.0,Dispositivos Audio/Video,Cables de Proyector,,,,,,,,,,,,,,,,
 ,2683725,TINTA HP 764 300-ML CIAN,Hp,C1Q13A,139.0,1.0,Suministros y Medios,Suministros Inyección de Tinta,,,,,,,,,,,,260566,,177425,,188086
 ,2690189,APC REPLACEMENT BATTERY CARTRIDGE #140,Apc,APCRBC140,721.6,1.0,Protección Eléctrica y Racks,Baterías UPS,,,,,,,,,,,,,,,,
-,2723990,TONER HP 81A NEGRA 10500 PAG,Hp,CF281A,201.8,35.0,Suministros y Medios,Suministros Láser,,,,,,,,,,,,260932,,172550,,259120
+,2723990,TONER HP 81A NEGRA 10500 PAG,Hp,CF281A,201.8,35.0,Suministros y Medios,Suministros Láser,,,,,,,,,,,,260932,,172550,,259256
 ,2723991,TONER HP 81X NEGRO 25000 PAG,Hp,CF281X,339.9,22.0,Suministros y Medios,Suministros Láser,,,,,,,,,,,,260347,,239000,,344495
 ,2734504,KENSINGTON MOCHILA KAMET / 28 L / PARA N,Kensington,K62599,19.52,20.0,Computadores Servidores y Notebooks,Accesorios para Tablet PCs,,,,,,,,,,,,,,,,
 ,2736717,Portable USB 3.0 Hub w/ Gigabit Ethernet,Startech.Com,ST3300GU3B,38.84,7.0,Computadores Servidores y Notebooks,Dockings y Pedestales p/Notebooks,,,,,,,,,,,,,,,,
 ,2759008,HDD Duplicator w/ Image Backup Library,Startech.Com,SATDUP11IMG,347.8,5.0,Dispositivos de Almacenamiento,Componentes para Racks y Cajas de Discos,,,,,,,,,,,,,,,,
 ,2764175,CASE PSC-LA ll,Canon,2142V398,0.0,10.0,Cámaras y Escáners,Bolsos y Fundas de Cámaras,,,,,,,,,,,,,,,,
-,2766186,USB 2.0 Mini Wireless-AC Network Adapter,Startech.Com,USB433WACDB,43.76,13.0,Dispositivos de Entrada/Salida,Dispositivos de Conectividad Firewire,,,,,,,,,,,,401525,,56984,,58419
+,2766186,USB 2.0 Mini Wireless-AC Network Adapter,Startech.Com,USB433WACDB,43.76,13.0,Dispositivos de Entrada/Salida,Dispositivos de Conectividad Firewire,,,,,,,,,,,,401525,,56264,,57988
 ,2775780,CINTA TZE161,Brother,TZE-161,17.23,1.0,Suministros y Medios,Etiquetas y Aplicadores,,,,,,,,,,,,,,,,
 ,2784146,4x4 HDMI Matrix Switch w/ PAP,Startech.Com,VS424HDPIP,749.7,5.0,Cables,Cables y Adaptadores de Audio + Video,,,,,,,,,,,,,,,,
 ,2797132,CLI-8 BK,Canon,0620B035,6.77,1.0,Suministros y Medios,Suministros Inyección de Tinta,,,,,,,,,,,,260201,,7553,,9517
 ,2838815,CAJA MANTENIMIENTO C12C890501,Epson,C12C890501,34.49,2.0,Impresoras,Upgrades de Impresora,,,,,,,,,,,,,,,,
-,2841265,DCPL2540DW MFLASER B/N,Brother,DCPL2540DW,191.1,31.0,Impresoras,Multifuncionales Láser Mono,,,,,,,,,,,,18356,,186990,249990,254445
+,2841265,DCPL2540DW MFLASER B/N,Brother,DCPL2540DW,191.1,31.0,Impresoras,Multifuncionales Láser Mono,,,,,,,,,,,,18356,,186990,249990,255971
 ,2841266,HLL2320D IMPRESORA LASER B/N,Brother,HLL2320D,118.1,11.0,Impresoras,Impresoras Láser/LED monocromáticas,,,,,,,,,,,,18359,,118990,171990,152142
-,2841267,HLL2360DW IMPRESORA LASER B/N,Brother,HLL2360DW,163.8,20.0,Impresoras,Impresoras Láser/LED monocromáticas,,,,,,,,,,,,18360,,194990,,217922
+,2841267,HLL2360DW IMPRESORA LASER B/N,Brother,HLL2360DW,163.8,20.0,Impresoras,Impresoras Láser/LED monocromáticas,,,,,,,,,,,,18360,,199990,,219449
 ,2858424,Hub 4 puertos Seriales a USB Ind,Startech.Com,ICUSB2324,83.53,6.0,Dispositivos de Entrada/Salida,Dispositivos de Conectividad USB,,,,,,,,,,,,,,,,
 ,2888316,TONER HP 201A NEGRO,Hp,CF400A,81.26,14.0,Suministros y Medios,Suministros Láser,,,,,,,,,,,,259869,,97990,,107997
-,2888317,TONER HP 201X NEGRO,Hp,CF400X,109.8,22.0,Suministros y Medios,Suministros Láser,,,,,,,,,,,,276560,,89990,,146906
+,2888317,TONER HP 201X NEGRO,Hp,CF400X,109.8,22.0,Suministros y Medios,Suministros Láser,,,,,,,,,,,,276560,,89990,,146974
 ,2888318,TONER HP 201A CYAN,Hp,CF401A,95.95,13.0,Suministros y Medios,Suministros Láser,,,,,,,,,,,,259867,,118517,127990,127496
-,2888320,201A YELLOW LJ TONER CART-CF402A,Hp,CF402A,95.88,5.0,Suministros y Medios,Suministros Láser,,,,,,,,,,,,259866,,118667,,125479
-,2888322,201A MAGENTA LJ TONER CART-CF403A,Hp,CF403A,96.05,31.0,Suministros y Medios,Suministros Láser,,,,,,,,,,,,259868,,118665,,127363
+,2888320,201A YELLOW LJ TONER CART-CF402A,Hp,CF402A,95.88,5.0,Suministros y Medios,Suministros Láser,,,,,,,,,,,,259866,,118667,,125540
+,2888322,201A MAGENTA LJ TONER CART-CF403A,Hp,CF403A,96.05,31.0,Suministros y Medios,Suministros Láser,,,,,,,,,,,,259868,,118665,,127424
 ,2901891,USB 3.o to VGA video adapter - 1920x1200,Startech.Com,USB32VGAV,27.06,3.0,Cables,Cables y Adaptadores de Audio + Video,,,,,,,,,,,,,,,,
 ,2903143,CINTA TZE135,Brother,TZE-135,10.73,1.0,Suministros y Medios,Suministros Matriz de Punto,,,,,,,,,,,,,,,,
 ,2910132,TONER 131 AMARILLO REND 1500 PAGINAS,Canon,6269B001,47.18,3.0,Suministros y Medios,Suministros Láser,,,,,,,,,,,,259911,,64891,,68022
@@ -176,31 +176,31 @@ pcf_id,ingram_part,description,vendor_name,vendor_part,customer_price,available_
 ,3069166,LaserJet 550 Sheet Feeder Tray,Hp,CF404A,148.4,9.0,Impresoras,"Bandejas, Cajones y Alimentadores Sobre",,,,,,,,,,,,,,,,
 ,3069213,BANDEJA ADICIONAL 550 HOJAS PARA M5XX,Hp,F2A72A,196.9,49.0,Impresoras,"Bandejas, Cajones y Alimentadores Sobre",,,,,,,,,,,,,,,,
 ,3081016,SMART-UPS SRT 96V 3KVA BATTERY PACK,Apc,SRT96BP,984.0,7.0,Protección Eléctrica y Racks,Baterías UPS,,,,,,,,,,,,,,,,
-,3084180,TINTA HP 728 300 ML MATE NEGRO,Hp,F9J68A,180.9,43.0,Suministros y Medios,Suministros Inyección de Tinta,,,,,,,,,,,,259850,,219990,,237342
-,3084181,TINTA HP 727 300 ML CIAN,Hp,F9J76A,184.8,4.0,Suministros y Medios,Suministros Inyección de Tinta,,,,,,,,,,,,260805,,235886,,254427
-,3084184,TINTA HP 727 300 ML FOTO NEGRO,Hp,F9J79A,185.3,8.0,Suministros y Medios,Suministros Inyección de Tinta,,,,,,,,,,,,261558,,236480,,258216
+,3084180,TINTA HP 728 300 ML MATE NEGRO,Hp,F9J68A,180.9,43.0,Suministros y Medios,Suministros Inyección de Tinta,,,,,,,,,,,,259850,,219990,,237385
+,3084181,TINTA HP 727 300 ML CIAN,Hp,F9J76A,184.8,4.0,Suministros y Medios,Suministros Inyección de Tinta,,,,,,,,,,,,260805,,235886,,254528
+,3084184,TINTA HP 727 300 ML FOTO NEGRO,Hp,F9J79A,185.3,8.0,Suministros y Medios,Suministros Inyección de Tinta,,,,,,,,,,,,261558,,236480,,258389
 ,3084186,TINTA HP 729 CABEZAL PARA PLOTTER,Hp,F9J81A,459.3,2.0,Productos POS/AIDC/Código de Barras,Suministros Impresoras Códigos de Barra,,,,,,,,,,,,,,,,
 ,3098282,10 Port Industrial USB 3.0 Hub - Metal,Startech.Com,ST1030USBM,179.7,8.0,Dispositivos de Red,ROMs de Inicio y Brackets,,,,,,,,,,,,,,,,
 ,3098336,2-Port HDMI Automatic Video Switch - 4K,Startech.Com,VS221HD4KA,114.5,5.0,Pantallas,Accesorios para TV,,,,,,,,,,,,,,,,
-,3141702,TINTA HP 728 300 ML AMARILLO,Hp,F9K15A,180.2,34.0,Suministros y Medios,Suministros Inyección de Tinta,,,,,,,,,,,,259846,,220402,,241754
-,3141703,TINTA HP 728 300 ML MAGENTA,Hp,F9K16A,180.6,43.0,Suministros y Medios,Suministros Inyección de Tinta,,,,,,,,,,,,259844,,223500,,242941
-,3141704,TINTA HP 728 300 ML CIAN,Hp,F9K17A,180.8,59.0,Suministros y Medios,Suministros Inyección de Tinta,,,,,,,,,,,,259845,,221900,243990,242416
+,3141702,TINTA HP 728 300 ML AMARILLO,Hp,F9K15A,180.2,34.0,Suministros y Medios,Suministros Inyección de Tinta,,,,,,,,,,,,259846,,220402,,241795
+,3141703,TINTA HP 728 300 ML MAGENTA,Hp,F9K16A,180.6,43.0,Suministros y Medios,Suministros Inyección de Tinta,,,,,,,,,,,,259844,,223500,,243022
+,3141704,TINTA HP 728 300 ML CIAN,Hp,F9K17A,180.8,59.0,Suministros y Medios,Suministros Inyección de Tinta,,,,,,,,,,,,259845,,221900,243990,242492
 ,3156862,TONER GPR-54 NEGRO REND 17600 PAG,Canon,9436B003,78.53,9.0,Suministros y Medios,Suministros Láser,,,,,,,,,,,,260645,,92300,,110305
 ,3212236,6ft High Speed HDMI Cable - HDMI - M/M,Startech.Com,HDMM6,10.23,30.0,Cables,Cables y Adaptadores de Audio + Video,,,,,,,,,,,,,,,,
 ,3240536,Gb Fiber SFP - Cisco Compatible -10 Pack,Startech.Com,GLCLHSMD10ST,333.0,5.0,Dispositivos de Red,Transceivers,,,,,,,,,,,,,,,,
 ,3252113,10 GB FIBER SFP+ - CISCO COMPATIBLE,Startech.Com,SFP10GLRST,293.2,5.0,Dispositivos de Red,Transceivers,,,,,,,,,,,,,,,,
 ,3271321,TINTA C33S020635 NEGRO,Epson,C33S020635,115.8,2.0,Suministros y Medios,Suministros Fax/Fotocopiadoras,,,,,,,,,,,,271376,,152764,,154777
-,3271322,TINTA C33S020636 CIAN,Epson,C33S020636,115.8,1.0,Suministros y Medios,Suministros Fax/Fotocopiadoras,,,,,,,,,,,,270610,,156790,,156790
+,3271322,TINTA C33S020636 CIAN,Epson,C33S020636,115.8,1.0,Suministros y Medios,Suministros Fax/Fotocopiadoras,,,,,,,,,,,,270610,,152764,,154777
 ,3271323,TINTA C33S020637 MAGENTA,Epson,C33S020637,115.8,2.0,Suministros y Medios,Suministros Fax/Fotocopiadoras,,,,,,,,,,,,273246,,146900,,156255
 ,3271324,TINTA C33S020638 AMARILLO,Epson,C33S020638,115.8,3.0,Suministros y Medios,Suministros Fax/Fotocopiadoras,,,,,,,,,,,,270615,,149900,,153151
 ,3292311,KENSINGTON MOUSE INALAMBRICO FOR LIFE 3,Kensington,K72392,7.86,325.0,Equipamiento de Oficina,"Mousepads, Apoyamuñecas y Descanso",,,,,,,,,,,,28866,,10154,13514,11787
-,3300191,TONER 137 RENDIMIENTO 2400 PAGINAS,Canon,9435B001,69.37,8.0,Suministros y Medios,Suministros Láser,,,,,,,,,,,,260585,,87394,,96188
+,3300191,TONER 137 RENDIMIENTO 2400 PAGINAS,Canon,9435B001,69.37,8.0,Suministros y Medios,Suministros Láser,,,,,,,,,,,,260585,,87394,,96631
 ,3302466,4-Port HDMI KVM Switch - USB 3.0 - 1080p,Startech.Com,SV431HDU3A2,430.6,20.0,Dispositivos de Entrada/Salida,KVMs y Componentes,,,,,,,,,,,,,,,,
 ,3303093,TINTA PFI-1300 CROMO - 330 ML,Canon,0821C001,123.2,1.0,Suministros y Medios,Suministros Inyección de Tinta,,,,,,,,,,,,263600,,155000,,175345
 ,3310084,Soporte de 1 Monitor/Notebook,Startech.Com,ARMUNONB,170.7,1.0,Pantallas,"Brazos, Pedestales, Montaje p/Monitores",,,,,,,,,,,,,,,,
-,3334716,KENSINGTON MOUSE ALAMBRICO PRO FIT FULL-,Kensington,K72369,5.09,4.0,Equipamiento de Oficina,"Mousepads, Apoyamuñecas y Descanso",,,,,,,,,,,,39394,,6697,6900,8428
+,3334716,KENSINGTON MOUSE ALAMBRICO PRO FIT FULL-,Kensington,K72369,5.09,4.0,Equipamiento de Oficina,"Mousepads, Apoyamuñecas y Descanso",,,,,,,,,,,,39394,,6900,6900,8710
 ,3352855,BOLSA TR12X120-AL NEGRO 20K PAG,Epson,TR12X120-AL,60.3,1.0,Suministros y Medios,Suministros Inyección de Tinta,,,,,,,,,,,,260470,,81911,,102222
-,3352856,BOLSA TR12X220-AL CIAN 20K PAG,Epson,TR12X220-AL,123.5,1.0,Suministros y Medios,Suministros Inyección de Tinta,,,,,,,,,,,,260471,,159900,,163545
+,3352856,BOLSA TR12X220-AL CIAN 20K PAG,Epson,TR12X220-AL,123.5,1.0,Suministros y Medios,Suministros Inyección de Tinta,,,,,,,,,,,,260471,,157664,,161584
 ,3352857,BOLSA TR12X320-AL MAGENTA 20K PAG,Epson,TR12X320-AL,123.5,1.0,Suministros y Medios,Suministros Inyección de Tinta,,,,,,,,,,,,260473,,156250,,160146
 ,3352858,BOLSA TR12X420-AL AMARILLO 20K PAG,Epson,TR12X420-AL,123.5,1.0,Suministros y Medios,Suministros Inyección de Tinta,,,,,,,,,,,,260472,,156250,,160085
 ,3352862,BOLSA TR14X420-AL AMARILLO 50K PAG,Epson,TR14X420-AL,277.8,1.0,Suministros y Medios,Suministros Inyección de Tinta,,,,,,,,,,,,260475,,366500,,371330
@@ -225,11 +225,11 @@ pcf_id,ingram_part,description,vendor_name,vendor_part,customer_price,available_
 ,3612495,Base VESA de Techo de 37 a 75IN,Startech.Com,FPCEILPTBSP,111.5,1.0,Pantallas,"Brazos, Pedestales, Montaje p/Monitores",,,,,,,,,,,,,,,,
 ,3613967,TONER HP 37A NEGRO 11000 PAG,Hp,CF237A,205.4,7.0,Suministros y Medios,Suministros Láser,,,,,,,,,,,,261134,,262192,,274712
 ,3614449,4-PORT HDMI SWITCH - 4K 60HZ,Startech.Com,VS421HD20,60.29,8.0,Cables,Cables y Adaptadores de Audio + Video,,,,,,,,,,,,,,,,
-,3617890,TONER HP 37X NEGRO 25000 PAG,Hp,CF237X,320.1,15.0,Suministros y Medios,Suministros Láser,,,,,,,,,,,,260926,,378784,,416707
-,3617893,TONER HP 655A NEGRO 12500 PAG,Hp,CF450A,240.3,17.0,Suministros y Medios,Suministros Láser,,,,,,,,,,,,260601,,306641,,325122
-,3617894,TONER HP 655A CIAN 10500 PAG,Hp,CF451A,291.6,19.0,Suministros y Medios,Suministros Láser,,,,,,,,,,,,264503,,375824,,392722
-,3617895,TONER HP 655A AMARILLO 10500 PAG,Hp,CF452A,293.5,20.0,Suministros y Medios,Suministros Láser,,,,,,,,,,,,266117,,374588,,393552
-,3617896,TONER HP 655A MAGENTA 10500 PAG,Hp,CF453A,287.9,27.0,Suministros y Medios,Suministros Láser,,,,,,,,,,,,270368,,367366,,385438
+,3617890,TONER HP 37X NEGRO 25000 PAG,Hp,CF237X,320.1,15.0,Suministros y Medios,Suministros Láser,,,,,,,,,,,,260926,,378784,,416020
+,3617893,TONER HP 655A NEGRO 12500 PAG,Hp,CF450A,240.3,17.0,Suministros y Medios,Suministros Láser,,,,,,,,,,,,260601,,306641,,325426
+,3617894,TONER HP 655A CIAN 10500 PAG,Hp,CF451A,291.6,19.0,Suministros y Medios,Suministros Láser,,,,,,,,,,,,264503,,375824,,393178
+,3617895,TONER HP 655A AMARILLO 10500 PAG,Hp,CF452A,293.5,20.0,Suministros y Medios,Suministros Láser,,,,,,,,,,,,266117,,374588,,393917
+,3617896,TONER HP 655A MAGENTA 10500 PAG,Hp,CF453A,287.9,27.0,Suministros y Medios,Suministros Láser,,,,,,,,,,,,270368,,367366,,385611
 ,3650884,DRUM GPR 54 REND 35500 PAGINAS,Canon,9437B003,116.3,1.0,Suministros y Medios,Suministros Láser,,,,,,,,,,,,,,,,
 ,3650976,FLAT-SCREEN TV WALL MOUNT FOR 32in-70in,Startech.Com,FLATPNLWALL,72.13,7.0,Pantallas,"Brazos, Pedestales, Montaje p/Monitores",,,,,,,,,,,,,,,,
 ,3650977,Soporte VESA de Pared a 55IN,Startech.Com,FPWARTB1M,83.49,5.0,Pantallas,"Brazos, Pedestales, Montaje p/Monitores",,,,,,,,,,,,,,,,
@@ -241,8 +241,8 @@ pcf_id,ingram_part,description,vendor_name,vendor_part,customer_price,available_
 ,3707870,BANDEJA ADICIONAL 550 HOJAS X3 PARA M63X,Hp,J8J93A,1013.0,3.0,Impresoras,"Bandejas, Cajones y Alimentadores Sobre",,,,,,,,,,,,,,,,
 ,3709970,HPE 500W FS PLAT HOT PLUG POWER SUPPLY K,Hewlett Packard Enterprise,865408-B21,564.5,1.0,Cables,Cables Seriales y Adaptadores,,,,,,,,,,,,,,,,
 ,3711765,Ceiling TV Mount - Long Pole - Steel,Startech.Com,FPCEILPTBLP,213.0,10.0,Pantallas,"Brazos, Pedestales, Montaje p/Monitores",,,,,,,,,,,,,,,,
-,3713079,TONER TN416C CIAN,Brother,TN416C,131.9,6.0,Suministros y Medios,Suministros Láser,,,,,,,,,,,,259716,,167990,179990,176941
-,3713080,TONER TN416M MAGENTA,Brother,TN416M,131.9,8.0,Suministros y Medios,Suministros Láser,,,,,,,,,,,,259717,,167990,,178253
+,3713079,TONER TN416C CIAN,Brother,TN416C,131.9,6.0,Suministros y Medios,Suministros Láser,,,,,,,,,,,,259716,,167990,179990,176975
+,3713080,TONER TN416M MAGENTA,Brother,TN416M,131.9,8.0,Suministros y Medios,Suministros Láser,,,,,,,,,,,,259717,,167990,,178286
 ,3715526,Rack de Pared para Servidores 12U - 20in,Startech.Com,RK1224WALHM,600.7,2.0,Protección Eléctrica y Racks,Estructuras de Rack,,,,,,,,,,,,,,,,
 ,3746324,TINTA PFI-007 NEGRO MATE - 90 ML,Canon,2142C001,45.81,3.0,Suministros y Medios,Suministros Inyección de Tinta,,,,,,,,,,,,260305,,58990,,64822
 ,3746335,TINTA PFI-007 NEGRO - 90 ML,Canon,2143C001,45.45,3.0,Suministros y Medios,Suministros Inyección de Tinta,,,,,,,,,,,,260301,,58990,,64409
@@ -273,7 +273,7 @@ pcf_id,ingram_part,description,vendor_name,vendor_part,customer_price,available_
 ,4181188,KENSINGTON RESPALDO COJIN LUMBAR MEMORY,Kensington,L82025,17.32,11.0,Equipamiento de Oficina,"Mousepads, Apoyamuñecas y Descanso",,,,,,,,,,,,,,,,
 ,4181210,WMK-047-2 Wall Mount Support for 48â#-9,Viewsonic,WMK-047-2,59.93,126.0,Pantallas,"Brazos, Pedestales, Montaje p/Monitores",,,,,,,,,,,,,,,,
 ,4196380,TINTA HP 747 300 ML CHROMATIC AZUL,Hp,P2V85A,148.6,3.0,Suministros y Medios,Suministros Inyección de Tinta,,,,,,,,,,,,260800,,191497,,199764
-,4196381,TINTA HP 747 300 ML GRIS,Hp,P2V86A,148.1,2.0,Suministros y Medios,Suministros Inyección de Tinta,,,,,,,,,,,,260803,,188951,,202791
+,4196381,TINTA HP 747 300 ML GRIS,Hp,P2V86A,148.1,2.0,Suministros y Medios,Suministros Inyección de Tinta,,,,,,,,,,,,260803,,188951,,202912
 ,4209998,"Cable de Red 10,6m Cat6 RJ45 ETL Naranja",Startech.Com,C6PATCH35OR,14.0,1.0,Cables,Cables y Adaptadores Twisted Pair,,,,,,,,,,,,,,,,
 ,4210015,Cable de Red 30cm Amarillo Cat6 RJ45,Startech.Com,N6PATCH1YL,3.44,4.0,Cables,Cables y Adaptadores Ethernet Coaxiales,,,,,,,,,,,,,,,,
 ,4210020,"Cable de Red 2,1m Cat6 UTP RJ45 ETL Azul",Startech.Com,N6PATCH7BL,4.33,1.0,Cables,Cables y Adaptadores Twisted Pair,,,,,,,,,,,,,,,,
@@ -298,15 +298,15 @@ pcf_id,ingram_part,description,vendor_name,vendor_part,customer_price,available_
 ,4409146,KENSINGTON FILTRO DE PRIVACIDAD PARA NOT,Kensington,K52793WW,22.05,8.0,Computadores Servidores y Notebooks,Accesorios de Notebooks en kit,,,,,,,,,,,,,,,,
 ,4447845,EASY UPS 3S MODULAR,Apc,E3SXR6,2524.0,2.0,Protección Eléctrica y Racks,Baterías UPS,,,,,,,,,,,,,,,,
 ,4461947,Convertidor HDMI a RCA Adaptador,Startech.Com,HD2VID2,102.8,5.0,Componentes de Sistema,Sintonizadores de TV/Audio,,,,,,,,,,,,,,,,
-,4465492,TONER HP SAMSUNG MLT-D111L NEGRO,Hp,SU802A,62.98,103.0,Suministros y Medios,Suministros Láser,,,,,,,,,,,,267370,,80291,,84546
-,4465494,TONER HP SAMSUNG MLT-D116L NEGRO,Hp,SU832A,83.65,5.0,Suministros y Medios,Suministros Láser,,,,,,,,,,,,264732,,105603,,111722
+,4465492,TONER HP SAMSUNG MLT-D111L NEGRO,Hp,SU802A,62.98,103.0,Suministros y Medios,Suministros Láser,,,,,,,,,,,,267370,,80316,,84550
+,4465494,TONER HP SAMSUNG MLT-D116L NEGRO,Hp,SU832A,83.65,5.0,Suministros y Medios,Suministros Láser,,,,,,,,,,,,264732,,88055,,108797
 ,4466706,CABEZAL HP GT TRICOLOR/NEGRO,Hp,3YP86AL,38.55,132.0,Suministros y Medios,Suministros Láser,,,,,,,,,,,,,,,,
 ,4478872,TONER HP SAMSUNG MLT-D104S NEGRO,Hp,SU750A,65.42,3.0,Suministros y Medios,Suministros Láser,,,,,,,,,,,,265979,,80600,,84332
 ,4481079,Base de Monitor Riser Soporte Ajustable,Startech.Com,MONSTND,69.62,8.0,Pantallas,"Brazos, Pedestales, Montaje p/Monitores",,,,,,,,,,,,,,,,
 ,4489570,Thrustmaster T3PA 3 Pedals add-on,Thrustmaster,4060056,165.6,105.0,Video Juegos y Consolas,Volantes,,,,,,,,,,,,,,,,
-,4489656,TONER HP 89A NEGRO LJET,Hp,CF289A,143.8,16.0,Suministros y Medios,Suministros Láser,,,,,,,,,,,,260110,,180500,,195959
-,4490175,LASERJET MNG E60165DN B/N 65PPM A4,Hp,3GY10A,815.2,3.0,Impresoras,Impresoras Láser/LED monocromáticas,,,,,,,,,,,,70153,,500378,,854918
-,4490837,TONER HP 658A MAGENTA 6000 PAG,Hp,W2003A,262.0,9.0,Suministros y Medios,Suministros Láser,,,,,,,,,,,,260565,,310400,,349202
+,4489656,TONER HP 89A NEGRO LJET,Hp,CF289A,143.8,16.0,Suministros y Medios,Suministros Láser,,,,,,,,,,,,260110,,180500,,196046
+,4490175,LASERJET MNG E60165DN B/N 65PPM A4,Hp,3GY10A,815.2,3.0,Impresoras,Impresoras Láser/LED monocromáticas,,,,,,,,,,,,70153,,500378,,870240
+,4490837,TONER HP 658A MAGENTA 6000 PAG,Hp,W2003A,262.0,9.0,Suministros y Medios,Suministros Láser,,,,,,,,,,,,260565,,310400,,346928
 ,4504206,MOUNTING SOLUTION F/ EAGLEEYEIV,Poly,2215-68675-001,123.0,9.0,Comunicaciones,Componentes Sistemas de Videoconferencia,,,,,,,,,,,,,,,,
 ,4532602,213-064-001,Honeywell,213-064-001,42.96,4.0,Productos POS/AIDC/Código de Barras,Accesorios para Terminales Móviles AIDC,,,,,,,,,,,,,,,,
 ,4548174,Soporte VESA para 2 Monitores hasta 32in,Startech.Com,ARMDUALSS,222.7,20.0,Pantallas,"Brazos, Pedestales, Montaje p/Monitores",,,,,,,,,,,,,,,,
@@ -343,7 +343,7 @@ pcf_id,ingram_part,description,vendor_name,vendor_part,customer_price,available_
 ,4827711,SERVER RACK CABINET 42U,Startech.Com,RK4236BKB,1653.0,1.0,Protección Eléctrica y Racks,Racks,,,,,,,,,,,,,,,,
 ,4834958,WF-78xx / ET-58xx /ET-166xx / L65xx / L1,Epson,C12C934591,17.08,39.0,Suministros y Medios,Suministros Láser,,,,,,,,,,,,,,,,
 ,4844094,Tambor HP 332A Blk Laser Imaging,Hp,W1332A,140.8,22.0,Suministros y Medios,Suministros Inyección de Tinta,,,,,,,,,,,,,,,,
-,4844096,TONER HP 147A NEGRO,Hp,W1470A,173.6,40.0,Suministros y Medios,Suministros Láser,,,,,,,,,,,,260134,,215006,,235232
+,4844096,TONER HP 147A NEGRO,Hp,W1470A,173.6,40.0,Suministros y Medios,Suministros Láser,,,,,,,,,,,,260134,,215006,,235334
 ,4861965,CABLE DE PODER TIPO TREBOL,Hp,213352-001,0.0,75.0,Cables,Cables de Poder,,,,,,,,,,,,,,,,
 ,4866298,CABLE ADAPTER POWER SUPPLY,Custom,26900000000005,18.02,31.0,Componentes de Sistema,Fuentes de Poder para Computadores Espec,,,,,,,,,,,,,,,,
 ,4866694,Filtro de Privacidad de Pantalla 21.5in,Startech.Com,PRIVSCNMON21,83.6,29.0,Pantallas,Accesorios de Pantallas,,,,,,,,,,,,,,,,
@@ -372,21 +372,21 @@ pcf_id,ingram_part,description,vendor_name,vendor_part,customer_price,available_
 ,4936516,Cable de 1.8m NEMA 5-15P a C19 PC,Startech.Com,PXT515C19146,24.5,9.0,Cables,Cables de Poder,,,,,,,,,,,,,,,,
 ,4936520,Cable de 1.8m Plano NEMA 5-15P a C13,Startech.Com,PXTF1016,8.84,20.0,Cables,Cables de Poder,,,,,,,,,,,,,,,,
 ,4944989,KENSINGTON APOYA PIES ROCKING,Kensington,K58303WW,10.02,16.0,Equipamiento de Oficina,Descansa pies y espalda,,,,,,,,,,,,,,,,
-,4972442,CAJA DAÃ#ADA HP 201A AMARILLO 1400 PÃG,Hp,CF402A,95.88,1.0,Suministros y Medios,Suministros Láser,,,,,,,,,,,,259866,,118667,,125479
+,4972442,CAJA DAÃ#ADA HP 201A AMARILLO 1400 PÃG,Hp,CF402A,95.88,1.0,Suministros y Medios,Suministros Láser,,,,,,,,,,,,259866,,118667,,125540
 ,4972548,Smart Tank 530 Wireless AIO Printer,Hp,4SB24A#AKH,167.3,19.0,Impresoras,Multifuncionales Inkjet,,,,,,,,,,,,,,,,
 ,4985291,PEDANT WALL MOUNT ADAPTER,Avigilon,IRPTZ-MNT-WALL1,81.18,1.0,Seguridad de Redes,Accesorios y Cmpnts de Seguridad de Red,,,,,,,,,,,,,,,,
-,4988587,HP 712 3-Pack Tinta 29-ml Rojo,Hp,3ED78A,50.47,5.0,Suministros y Medios,Suministros Inyección de Tinta,,,,,,,,,,,,259782,,66175,,68824
+,4988587,HP 712 3-Pack Tinta 29-ml Rojo,Hp,3ED78A,50.47,5.0,Suministros y Medios,Suministros Inyección de Tinta,,,,,,,,,,,,259782,,65060,,68286
 ,4989721,MEDIA MOD (HERO9 BLACK),Gopro,ADFMD-001,58.57,3.0,Cámaras y Escáners,Kits de Accesorios para Cámaras,,,,,,,,,,,,,,,,
-,5012063,TONER HP 212A NEGRO LJ,Hp,W2120A,180.1,27.0,Suministros y Medios,Suministros Láser,,,,,,,,,,,,260283,,199900,,219495
-,5012066,TONER HP 212A CYAN LASERJET,Hp,W2121A,222.2,14.0,Suministros y Medios,Suministros Láser,,,,,,,,,,,,260130,,225990,,261823
-,5012069,Toner HP 212A Amarillo LaserJet,Hp,W2122A,223.5,28.0,Suministros y Medios,Suministros Láser,,,,,,,,,,,,260168,,243353,,267635
-,5012072,Toner HP 212A Magenta LaserJet,Hp,W2123A,222.2,18.0,Suministros y Medios,Suministros Láser,,,,,,,,,,,,260133,,243353,296990,271115
+,5012063,TONER HP 212A NEGRO LJ,Hp,W2120A,180.1,27.0,Suministros y Medios,Suministros Láser,,,,,,,,,,,,260283,,199900,,220407
+,5012066,TONER HP 212A CYAN LASERJET,Hp,W2121A,222.2,14.0,Suministros y Medios,Suministros Láser,,,,,,,,,,,,260130,,225990,,261924
+,5012069,Toner HP 212A Amarillo LaserJet,Hp,W2122A,223.5,28.0,Suministros y Medios,Suministros Láser,,,,,,,,,,,,260168,,243353,,267721
+,5012072,Toner HP 212A Magenta LaserJet,Hp,W2123A,222.2,18.0,Suministros y Medios,Suministros Láser,,,,,,,,,,,,260133,,243353,296990,271202
 ,5012610,8 inch ring light,Vivitar,VIVRL8KIT-NOC-STK-12,3.52,475.0,Cámaras y Escáners,Trípodes y Monopiés para Cámaras,,,,,,,,,,,,,,,,
 ,5038428,TONER GPR 58 CIAN REND 18000 PAG,Canon,2183C003,126.2,13.0,Suministros y Medios,Suministros Láser,,,,,,,,,,,,259874,,164409,,176100
 ,5056612,TINTA SJIC35P(Y) AMARILLO INK CART C6000,Epson,C13T44B420,33.58,2.0,Productos POS/AIDC/Código de Barras,Suministros para Impresoras POS,,,,,,,,,,,,261675,,44301,,44890
 ,5059548,STOK BCM 57414 10/25GbE 2p SFP28 Adptr,Hewlett Packard Enterprise,P26262-B21,1178.0,5.0,Dispositivos de Red,Tarjetas de Red Ethernet Gigabit,,,,,,,,,,,,406186,,1528762,,1558611
 ,5077649,Maintenance Cartridge G SERIES MC-G02,Canon,4589C001,7.91,302.0,Suministros y Medios,Cartuchos de Limpieza,,,,,,,,,,,,,,,,
-,5080963,HP 658A Yellow LaserJet Toner Cartridge,Hp,W2002A,262.0,6.0,Suministros y Medios,Suministros Láser,,,,,,,,,,,,266251,,338990,,351685
+,5080963,HP 658A Yellow LaserJet Toner Cartridge,Hp,W2002A,262.0,6.0,Suministros y Medios,Suministros Láser,,,,,,,,,,,,266251,,334344,,348460
 ,5134922,TONER T03 Negro,Canon,2725C001,252.2,20.0,Suministros y Medios,Suministros Láser,,,,,,,,,,,,260490,,274990,,339608
 ,5135728,DIGITALPERSONA UAREU 4500 READER,Digital Persona,50013-001-104,56.51,757.0,Seguridad Física,Disp de Seguridad Biométricos y Comp,,,,,,,,,,,,,,,,
 ,5137461,HP Color LaserJet Managed MFP E47528f,Hp,3QA75A,519.5,13.0,Impresoras,Multifuncionales Inkjet,,,,,,,,,,,,168892,,654400,,671979
@@ -408,13 +408,13 @@ pcf_id,ingram_part,description,vendor_name,vendor_part,customer_price,available_
 ,5267678,"Network Card, DP 10G-SFP+ NVR4 Standard",Hanwha Techwin,HD-NVR4X-STD-10GBE,595.3,1.0,Seguridad Física,Componentes de Videovigilancia,,,,,,,,,,,,,,,,
 ,5315835,EDA52WAN4/64G2PIN+US BROW,Honeywell,EDA52-11AE64N21RK,619.5,42.0,Productos POS/AIDC/Código de Barras,Terminales de Datos Portátiles,,,,,,,,,,,,,,,,
 ,5348499,HP Inktank Black Printhead,Hp,X4E75AL,20.27,928.0,Suministros y Medios,Suministros Láser,,,,,,,,,,,,,,,,
-,5349704,Toner HP 330A Negro W1330A,Hp,W1330A,95.88,20.0,Suministros y Medios,Suministros Láser,,,,,,,,,,,,264067,,110344,,128240
+,5349704,Toner HP 330A Negro W1330A,Hp,W1330A,95.88,20.0,Suministros y Medios,Suministros Láser,,,,,,,,,,,,264067,,110344,,128356
 ,5374862,Desk Mount Dual Monitor Arm - 32in VESA,Startech.Com,ARMDUALPIVOT,209.5,1.0,Pantallas,"Brazos, Pedestales, Montaje p/Monitores",,,,,,,,,,,,,,,,
 ,5386999,SATA PCIe Card Controller Card 10 Ports,Startech.Com,10P6G-PCIE-SATA-CARD,88.88,3.0,Dispositivos de Almacenamiento,Controladoras de Discos SATA,,,,,,,,,,,,,,,,
 ,5445654,Dual TV Cart - 37-60in TVs - Height Ajs,Startech.Com,STNDMTVDUO,613.9,2.0,Pantallas,"Brazos, Pedestales, Montaje p/Monitores",,,,,,,,,,,,,,,,
 ,5464478,Under Desk Keyboard Tray - Adjustable,Startech.Com,KBTRAYADJ2,112.4,2.0,Computadores Servidores y Notebooks,Accesorios de Notebooks en kit,,,,,,,,,,,,,,,,
 ,5465420,C9120AX EXTERNAL 802.11AX 4X4 4 MIMO IOT,Cisco,C9120AXE-A,1842.0,7.0,Dispositivos de Red,Access Points (AP) inalámbricos,,,,,,,,,,,,418735,,2273900,,2324098
-,5473671,T664 COLOR INK BOTTLE CARTON TRI PACK,Epson,T664520-3P,18.51,123.0,Suministros y Medios,Suministros Inyección de Tinta,,,,,,,,,,,,259808,,22490,26990,25731
+,5473671,T664 COLOR INK BOTTLE CARTON TRI PACK,Epson,T664520-3P,18.51,123.0,Suministros y Medios,Suministros Inyección de Tinta,,,,,,,,,,,,259808,,22490,29990,25796
 ,5475524,Cable 10m de Red Ethernet RJ45 - Azul,Startech.Com,N6LPATCH10MBL,16.29,12.0,Cables,Cables y Adaptadores Ethernet Coaxiales,,,,,,,,,,,,,,,,
 ,5475577,Cable 15m de Red Ethernet RJ45 - Azul,Startech.Com,N6LPATCH15MBL,16.83,5.0,Cables,Cables y Adaptadores Ethernet Coaxiales,,,,,,,,,,,,,,,,
 ,5475581,Mouse Pad with Wrist Support Non-Slip,Startech.Com,B-ERGO-MOUSE-PAD,16.8,25.0,Equipamiento de Oficina,"Mousepads, Apoyamuñecas y Descanso",,,,,,,,,,,,,,,,
@@ -423,8 +423,8 @@ pcf_id,ingram_part,description,vendor_name,vendor_part,customer_price,available_
 ,5515199,Extreme microSDXC 64GB+SD Adapter 170MB/,Sandisk,SDSQXAH-064G-GN6MA,24.87,185.0,Dispositivos de Almacenamiento,Tarjetas de Memoria Flash,,,,,,,,,,,,155741,,29990,,33524
 ,5535014,"Barcode Label Printer, Star, PM45A,",Honeywell,PM45A10000000201,937.4,3.0,Impresoras,Impresoras de Etiquetas Código de Barras,,,,,,,,,,,,,,,,
 ,5540009,ScanJet Pro 2600 f1,Hp,20G05A,214.4,11.0,Cámaras y Escáners,Escáners para el Hogar/Oficina,,,,,,,,,,,,,,,,
-,5576934,HP 151X Black Original LaserJet Toner IS,Hp,W1510X,236.0,48.0,Suministros y Medios,Suministros Láser,,,,,,,,,,,,260341,,289900,,312452
-,5602137,TONER HP 658A NEGRO LASERJET,Hp,W2000A,173.9,7.0,Suministros y Medios,Suministros Láser,,,,,,,,,,,,260166,,184900,,220102
+,5576934,HP 151X Black Original LaserJet Toner IS,Hp,W1510X,236.0,48.0,Suministros y Medios,Suministros Láser,,,,,,,,,,,,260341,,289900,,311681
+,5602137,TONER HP 658A NEGRO LASERJET,Hp,W2000A,173.9,7.0,Suministros y Medios,Suministros Láser,,,,,,,,,,,,260166,,184900,,220709
 ,5604400,BRAZO VERTICAL PARA DOBLE MONITOR,Kensington,K53802WW,27.5,4.0,Pantallas,"Brazos, Pedestales, Montaje p/Monitores",,,,,,,,,,,,,,,,
 ,5604640,Cable 3m Serie de Módem Nulo Crossover,Startech.Com,9FMNM-3M-RS232-CABLE,7.96,5.0,Cables,Cables Seriales y Adaptadores,,,,,,,,,,,,,,,,
 ,5610354,HSE251E 21.0MM B ON W HEAT SHRINK TAPE,Brother,HSE251E,26.56,32.0,Suministros y Medios,Suministros Matriz de Punto,,,,,,,,,,,,,,,,
@@ -436,7 +436,7 @@ pcf_id,ingram_part,description,vendor_name,vendor_part,customer_price,available_
 ,5619260,HDMI to DisplayPort Adapter HDMI 4K60Hz,Startech.Com,128-HDMI-DISPLAYPORT,45.96,1.0,Cables,Cables y Adaptadores de Audio + Video,,,,,,,,,,,,,,,,
 ,5620592,KENSINGTON ADAPTADOR CV5000DP USB-C A 4K,Kensington,K34680WW,10.14,20.0,Cables,Cables y Adaptadores de Video,,,,,,,,,,,,,,,,
 ,5625411,Soporte Riser de Sobremesa para Portatil,Startech.Com,ADJ-LAPTOP-RISER,106.5,29.0,Computadores Servidores y Notebooks,Accesorios de Notebooks en kit,,,,,,,,,,,,,,,,
-,5625774,TONER HP 145A NEGRO LASERJET,Hp,W1450A,66.05,690.0,Suministros y Medios,Suministros Láser,,,,,,,,,,,,260006,,77421,113990,89296
+,5625774,TONER HP 145A NEGRO LASERJET,Hp,W1450A,66.05,690.0,Suministros y Medios,Suministros Láser,,,,,,,,,,,,260006,,77421,113990,89328
 ,5634453,Foldable Laptop Riser stand Portable,Startech.Com,LAPTOP-RISER-BAR,40.9,1.0,Computadores Servidores y Notebooks,Dockings y Pedestales p/Notebooks,,,,,,,,,,,,,,,,
 ,5645511,HP LASERJET DEPARTMENT STAND,Hp,6GW53A,213.5,17.0,Impresoras,Muebles para Impresora/Plotter,,,,,,,,,,,,,,,,
 ,5666055,Network Management Card for Easy UPS,Apc,AP9544,119.4,13.0,Protección Eléctrica y Racks,Administración UPS,,,,,,,,,,,,,,,,
@@ -452,13 +452,13 @@ pcf_id,ingram_part,description,vendor_name,vendor_part,customer_price,available_
 ,5721723,HPE ML350 GEN11 NS204I U ENABLE KIT,Hewlett Packard Enterprise,P48403-B21,354.1,1.0,Computadores Servidores y Notebooks,Componentes Blade,,,,,,,,,,,,,,,,
 ,5721764,HPE DL360 Gen11 High Perf Heat Sink Kit,Hewlett Packard Enterprise,P48905-B21,149.7,1.0,Componentes de Sistema,Componentes de Tarjetas Madre,,,,,,,,,,,,,,,,
 ,5721770,HPE DL360 Gen11 Stg Cntrl Enable Cbl Kit,Hewlett Packard Enterprise,P48918-B21,40.1,4.0,Cables,Cables y Adaptadores Almacenamiento Int,,,,,,,,,,,,,,,,
-,5723328,HP 230A Blk LaserJet Toner Cartridge,Hp,W2300A,88.22,33.0,Suministros y Medios,Suministros Láser,,,,,,,,,,,,260217,,111900,,120060
-,5723329,HP 230X Blk LaserJet Toner Cartridge,Hp,W2300X,168.1,6.0,Suministros y Medios,Suministros Láser,,,,,,,,,,,,260152,,177900,,213984
+,5723328,HP 230A Blk LaserJet Toner Cartridge,Hp,W2300A,88.22,33.0,Suministros y Medios,Suministros Láser,,,,,,,,,,,,260217,,111900,,120138
+,5723329,HP 230X Blk LaserJet Toner Cartridge,Hp,W2300X,168.1,6.0,Suministros y Medios,Suministros Láser,,,,,,,,,,,,260152,,177900,,214119
 ,5735143,CABEZAL DE IMPRESION PF-08,Canon,5706C003,157.5,9.0,Suministros y Medios,Suministros Inyección de Tinta,,,,,,,,,,,,,,,,
-,5737439,Toner HP 213A Original LaserJet Cyan,Hp,W2131A,169.9,26.0,Suministros y Medios,Suministros Láser,,,,,,,,,,,,260277,,216828,,227304
-,5737442,Toner HP 213A Original LaserJet Amarillo,Hp,W2132A,169.9,34.0,Suministros y Medios,Suministros Láser,,,,,,,,,,,,260274,,214400,,223914
-,5737444,Toner HP 213A Original LJet Magenta,Hp,W2133A,169.9,32.0,Suministros y Medios,Suministros Láser,,,,,,,,,,,,260275,,11733,,206284
-,5737466,Toner HP 213A Original LaserJet Negro,Hp,W2130A,120.1,72.0,Suministros y Medios,Suministros Láser,,,,,,,,,,,,260276,,151400,,158227
+,5737439,Toner HP 213A Original LaserJet Cyan,Hp,W2131A,169.9,26.0,Suministros y Medios,Suministros Láser,,,,,,,,,,,,260277,,216828,,227365
+,5737442,Toner HP 213A Original LaserJet Amarillo,Hp,W2132A,169.9,34.0,Suministros y Medios,Suministros Láser,,,,,,,,,,,,260274,,214400,,223982
+,5737444,Toner HP 213A Original LJet Magenta,Hp,W2133A,169.9,32.0,Suministros y Medios,Suministros Láser,,,,,,,,,,,,260275,,11733,,206331
+,5737466,Toner HP 213A Original LaserJet Negro,Hp,W2130A,120.1,72.0,Suministros y Medios,Suministros Láser,,,,,,,,,,,,260276,,151400,,158288
 ,5744337,Imp Multifuncional HP Smart Tank 520,Hp,1F3W2A#AKH,111.6,128.0,Impresoras,Multifuncionales Inkjet,,,,,,,,,,,,,,,,
 ,5744338,Imp Multifuncional HP Smart Tank 580,Hp,1F3Y2A#AKH,123.6,34.0,Impresoras,Multifuncionales Inkjet,,,,,,,,,,,,,,,,
 ,5744340,Imp Multifuncional HP Smart Tank 790,Hp,4WF66A#AKH,216.1,10.0,Impresoras,Multifuncionales Inkjet,,,,,,,,,,,,,,,,
@@ -483,26 +483,26 @@ pcf_id,ingram_part,description,vendor_name,vendor_part,customer_price,available_
 ,5893153,KITDSPLY MNTPOLY STUDIO X50,Poly,875M2AA,187.0,3.0,Comunicaciones,Componentes Sistemas de Videoconferencia,,,,,,,,,,,,,,,,
 ,5906429,HP 206X Blk Original LaserJet Toner Crtg,Hp,W2110X,105.0,17.0,Suministros y Medios,Suministros Láser,,,,,,,,,,,,265122,,133978,,137676
 ,5909123,SCANNER KIT HH492 WIRELESS 2D BLK,Honeywell,HH492-R1-1USB-5,118.7,48.0,Productos POS/AIDC/Código de Barras,Escáners Portátiles (handheld),,,,,,,,,,,,,,,,
-,5909278,MOUSE TRACKBALL VERT REC TB550 K72196WW,Kensington,K72196WW,29.04,18.0,Dispositivos de Entrada,Trackballs,,,,,,,,,,,,237676,,37500,,39288
+,5909278,MOUSE TRACKBALL VERT REC TB550 K72196WW,Kensington,K72196WW,29.04,18.0,Dispositivos de Entrada,Trackballs,,,,,,,,,,,,237676,,37500,,38992
 ,5909614,TINTA 55ML PFI-031 MAGENTA,Canon,6265C001,37.42,9.0,Suministros y Medios,Suministros para Plotters,,,,,,,,,,,,260925,,52990,,58917
 ,5915075,Tinta HP DesignJet Plotter 300-ml Negro,Hp,498N8A,156.9,45.0,Suministros y Medios,Suministros Inyección de Tinta,,,,,,,,,,,,261554,,202263,256990,223872
-,5915079,Tinta HP DesignJet Plotter 300-ml Cyan,Hp,676M6A,157.0,51.0,Suministros y Medios,Suministros Inyección de Tinta,,,,,,,,,,,,259861,,192500,,204550
-,5915080,Tinta HP DesignJet Plotter 300-ml Magent,Hp,676M7A,157.0,44.0,Suministros y Medios,Suministros Inyección de Tinta,,,,,,,,,,,,262912,,192900,239990,210148
+,5915079,Tinta HP DesignJet Plotter 300-ml Cyan,Hp,676M6A,157.0,51.0,Suministros y Medios,Suministros Inyección de Tinta,,,,,,,,,,,,259861,,192500,,204605
+,5915080,Tinta HP DesignJet Plotter 300-ml Magent,Hp,676M7A,157.0,44.0,Suministros y Medios,Suministros Inyección de Tinta,,,,,,,,,,,,262912,,192900,239990,212366
 ,5916016,KENSINGTON TRACKBALL INALAMBRICO PRO FIT,Kensington,K72194WW,26.13,24.0,Equipamiento de Oficina,"Mousepads, Apoyamuñecas y Descanso",,,,,,,,,,,,237677,,33751,,36018
 ,5916676,AC POWER SUPPLY 12V 30W 1 35 X 3 5MM VI,Honeywell,3011-8248-001,82.62,6.0,Componentes de Sistema,Fuentes de Poder Genéricas,,,,,,,,,,,,,,,,
 ,5923756,POLY STUDIO X70 OPTIONAL TABLE STAND,Poly,875L3AA,107.0,4.0,Comunicaciones,Componentes Sistemas de Videoconferencia,,,,,,,,,,,,,,,,
 ,5929871,P8570D T7770D MAINTENANCE BOX,Epson,C13S210115,63.33,1.0,Impresoras,Upgrades de Impresora,,,,,,,,,,,,412167,,88900,,88900
 ,5930789,Cable de 1m Thunderbolt 4 - 40Gb - 100W,Startech.Com,TBLT4MM1M,51.07,1.0,Cables,Cables y Adaptadores USB,,,,,,,,,,,,,,,,
 ,5937830,PC42E-T USB Ethernet 200dpi Black 1 and,Honeywell,PC42E-TB02200,170.0,18.0,Impresoras,Impresoras de Etiquetas Código de Barras,,,,,,,,,,,,,,,,
-,5939023,MULTIFUNCION LASER MONO MFCL5915DW,Brother,MFCL5915DW,484.7,8.0,Impresoras,Impresoras Láser/LED monocromáticas,,,,,,,,,,,,223073,,595990,599990,636469
+,5939023,MULTIFUNCION LASER MONO MFCL5915DW,Brother,MFCL5915DW,484.7,8.0,Impresoras,Impresoras Láser/LED monocromáticas,,,,,,,,,,,,223073,,595990,599990,636597
 ,5943025,HPE ML110 GEN11 LFF PCIE CBL KIT,Hewlett Packard Enterprise,P53484-B21,77.6,1.0,Computadores Servidores y Notebooks,Componentes Blade,,,,,,,,,,,,,,,,
 ,6044102,AURICULARES USB-C POLY VOYAGER SURROUND,Hp,8G7T8AA,221.9,1.0,Comunicaciones,Auriculares Bluetooth,,,,,,,,,,,,264538,,285253,,331893
 ,6048087,C10 SET GEN II,Barco,R9861611NAB1,1199.0,3.0,Comunicaciones,Sistemas de Videoconferencia,,,,,,,,,,,,,,,,
 ,6076724,Poly BW 5220 USB-C HS +3.5mmP +USB-C/A,Hp,8X231AA,66.55,8.0,Comunicaciones,Headsets Alámbricos p/celulares,,,,,,,,,,,,257377,,83936,,93750
 ,6113512,TAMBOR DR219CL,Brother,DR219CL4PK,115.6,20.0,Suministros y Medios,Suministros Láser,,,,,,,,,,,,,,,,
-,6113513,Digital Colour Printer,Brother,HLL3280CDW,310.7,6.0,Impresoras,Impresoras Láser/LED color,,,,,,,,,,,,227830,,369990,,432522
+,6113513,Digital Colour Printer,Brother,HLL3280CDW,310.7,6.0,Impresoras,Impresoras Láser/LED color,,,,,,,,,,,,227830,,369990,,430451
 ,6113897,TONER NEGRO XL TN219XLBK 3000PG,Brother,TN219XLBK,66.2,97.0,Suministros y Medios,Suministros Láser,,,,,,,,,,,,376179,,352455,,352455
-,6113900,TONER AMARILLO XL TN219XLY 2300PG,Brother,TN219XLY,72.3,117.0,Suministros y Medios,Suministros Láser,,,,,,,,,,,,259727,,90342,,98783
+,6113900,TONER AMARILLO XL TN219XLY 2300PG,Brother,TN219XLY,72.3,117.0,Suministros y Medios,Suministros Láser,,,,,,,,,,,,259727,,90342,,98830
 ,6119108,GPR 58 DRUM UNIT CYAN,Canon,2187C003,232.3,8.0,Suministros y Medios,Suministros Láser,,,,,,,,,,,,,,,,
 ,6119109,GPR 58 DRUM UNIT MAGENTA,Canon,2188C003,211.4,2.0,Suministros y Medios,Suministros Láser,,,,,,,,,,,,,,,,
 ,6119110,GPR 58 DRUM UNIT YELLOW,Canon,2189C003,237.8,3.0,Suministros y Medios,Suministros Láser,,,,,,,,,,,,,,,,
@@ -511,7 +511,7 @@ pcf_id,ingram_part,description,vendor_name,vendor_part,customer_price,available_
 ,6123848,T02Q HIGH-CAP MAGENTA INK CARTRIDGE,Epson,T02Q320,294.3,1.0,Suministros y Medios,Suministros Inyección de Tinta,,,,,,,,,,,,263298,,370990,,387918
 ,6123860,T05B220 WF-C878R/879R YW 50.000 PAG,Epson,T05B220,194.5,2.0,Suministros y Medios,Suministros Inyección de Tinta,,,,,,,,,,,,259990,,246500,,264412
 ,6123861,T05B320 WF-C878R/879R YW 50.000 PAG,Epson,T05B320,194.5,2.0,Suministros y Medios,Suministros Inyección de Tinta,,,,,,,,,,,,259992,,244990,,260613
-,6123862,T05B EXTRA HI-CAP YELLOW INK PACK,Epson,T05B420,194.5,2.0,Suministros y Medios,Suministros Inyección de Tinta,,,,,,,,,,,,270683,,246500,,260529
+,6123862,T05B EXTRA HI-CAP YELLOW INK PACK,Epson,T05B420,194.5,2.0,Suministros y Medios,Suministros Inyección de Tinta,,,,,,,,,,,,270683,,245210,,258997
 ,6123867,T08D BLACK DURABRITE PRO CARTRIDGE,Epson,T08D120,129.7,2.0,Suministros y Medios,Suministros Inyección de Tinta,,,,,,,,,,,,260005,,163990,,172966
 ,6124412,PENCIL USB-C-AME,Apple,MUWA3AM/A,70.66,2.0,Comunicaciones,Punteros/Stylus,,,,,,,,,,,,,,,,
 ,6128998,Cable Adaptador USB a Serie RS232 de 1m,Startech.Com,1P3FFCB-USB-SERIAL,39.71,12.0,Cables,Cables Seriales y Adaptadores,,,,,,,,,,,,,,,,
@@ -549,7 +549,7 @@ pcf_id,ingram_part,description,vendor_name,vendor_part,customer_price,available_
 ,6235555,POLY STUDIO X70 TABLE STAND,Poly,875L3AA,106.7,4.0,Comunicaciones,Componentes Sistemas de Videoconferencia,,,,,,,,,,,,,,,,
 ,6246130,"TN860XL TONER YIELD UP TO 3,000 PAGES",Brother,TN860XL,59.08,40.0,Suministros y Medios,Suministros Láser,,,,,,,,,,,,260273,,76150,79990,81392
 ,6255344,CASSETTE DOBLE OPCIONAL-P2/LM4DC1,Epson,C12C937461,367.7,1.0,Suministros y Medios,Suministros Inyección de Tinta,,,,,,,,,,,,,,,,
-,6258779,TONER TN860 RENDIMIENTO HASTA 1200 PG,Brother,TN860,36.09,1.0,Suministros y Medios,Suministros Láser,,,,,,,,,,,,260272,,47640,,50648
+,6258779,TONER TN860 RENDIMIENTO HASTA 1200 PG,Brother,TN860,36.09,1.0,Suministros y Medios,Suministros Láser,,,,,,,,,,,,260272,,47640,,50537
 ,6258780,"DR860 PERFORMANCE DRUM UP TO 15,000 PAGE",Brother,DR860,91.52,8.0,Suministros y Medios,Suministros Láser,,,,,,,,,,,,,,,,
 ,6260920,CLICKSHARE CONFERENCE CX-30 SET GEN II,Barco,R9861613NAB2,1951.0,9.0,Comunicaciones,Componentes Sistemas de Videoconferencia,,,,,,,,,,,,,,,,
 ,6266970,Filtro de Privacidad Tactil de 14in,Startech.Com,14L61-PRIVACY-SCREEN,49.94,20.0,Computadores Servidores y Notebooks,Accesorios de Notebooks en kit,,,,,,,,,,,,,,,,
@@ -557,7 +557,7 @@ pcf_id,ingram_part,description,vendor_name,vendor_part,customer_price,available_
 ,6277375,Filtro 16:9 de 24 Anti Luz Azul,Startech.Com,2469-ANTI-BLUE-LIGHT,65.69,10.0,Pantallas,Filtros Anti-reflejo para Monitores,,,,,,,,,,,,,,,,
 ,6278433,FUNDA TABLET ECOFRIENDLY 12in K60393WW,Kensington,K60393WW,8.67,4.0,Computadores Servidores y Notebooks,Bolsos y Mochilas p/Notebooks,,,,,,,,,,,,,,,,
 ,6278452,FUNDA TABLET/NOTEBOOK ECOFR 14IN K60394W,Kensington,K60394WW,7.27,5.0,Computadores Servidores y Notebooks,Bolsos y Mochilas p/Notebooks,,,,,,,,,,,,,,,,
-,6278893,Adaptador USB Wi-Fi Bluetooth WD02AT,Benq,5A.F8Y28.DE1,40.99,1.0,Dispositivos de Red,Tarjetas de Red inalámbricas,,,,,,,,,,,,398402,,54681,,55271
+,6278893,Adaptador USB Wi-Fi Bluetooth WD02AT,Benq,5A.F8Y28.DE1,40.99,1.0,Dispositivos de Red,Tarjetas de Red inalámbricas,,,,,,,,,,,,398402,,55553,,55566
 ,6291138,150 WD USB-A KBD,Hp,664R5AA#ABM,8.45,1135.0,Dispositivos de Entrada,Teclados,,,,,,,,,,,,,,,,
 ,6292579,IMPRESORA SC-T5170,Epson,SCT5170SR,1666.0,1.0,Impresoras,Plotters color,,,,,,,,,,,,196449,,1559990,,2083746
 ,6340320,Soporte para Dos Monitores - 27in,Startech.Com,2MC1S-MONITOR-STAND,150.8,20.0,Pantallas,"Brazos, Pedestales, Montaje p/Monitores",,,,,,,,,,,,,,,,
@@ -565,12 +565,12 @@ pcf_id,ingram_part,description,vendor_name,vendor_part,customer_price,available_
 ,6360138,Hub USB 2.0 de 4 Puertos - 480Mbps,Startech.Com,ST4200MINI2-USB-HUB,8.76,8.0,Dispositivos de Entrada/Salida,Dispositivos de Conectividad USB,,,,,,,,,,,,,,,,
 ,6370905,KIT USB SR HONEYWELL XENON ULTRA 1960G 1,Honeywell,1960GSR-2USB-N,162.5,10.0,Productos POS/AIDC/Código de Barras,Escáners Portátiles (handheld),,,,,,,,,,,,,,,,
 ,6379270,Filtro de Privacidad para Dell P3424WE,Startech.Com,34C29-PRIVACY-SCREEN,171.9,26.0,Computadores Servidores y Notebooks,Accesorios de Notebooks en kit,,,,,,,,,,,,,,,,
-,6379931,MULTIFUNCIONAL DCP-T530DW,Brother,DCPT530DW,157.0,142.0,Impresoras,Multifuncionales Inkjet,,,,,,,,,,,,258026,,149990,179990,196001
+,6379931,MULTIFUNCIONAL DCP-T530DW,Brother,DCPT530DW,157.0,142.0,Impresoras,Multifuncionales Inkjet,,,,,,,,,,,,258026,,149990,189990,195384
 ,6385008,Adaptador USB a Serie RS232 de 30cm,Startech.Com,1P1FFC-USB-SERIAL,34.68,2.0,Cables,Cables Seriales y Adaptadores,,,,,,,,,,,,,,,,
 ,6412497,Filtro de Privacidad para Portatil 14,Startech.Com,14LM-PRIVACY-SCREEN,54.46,17.0,Computadores Servidores y Notebooks,Accesorios de Notebooks en kit,,,,,,,,,,,,,,,,
 ,6412499,Filtro de Privacidad Magnetico de 13.3,Startech.Com,133LM-PRIVACY-SCREEN,48.38,20.0,Computadores Servidores y Notebooks,Accesorios de Notebooks en kit,,,,,,,,,,,,,,,,
 ,6412504,Filtro de Privacidad Magnetico de 16,Startech.Com,161LM-PRIVACY-SCREEN,71.19,8.0,Computadores Servidores y Notebooks,Accesorios de Notebooks en kit,,,,,,,,,,,,,,,,
-,6416908,IMPRESORA MULTIFUNCIONAL 3 EN 1 DE TINTA,Brother,DCPT536DW,157.0,20.0,Impresoras,Multifuncionales Inkjet,,,,,,,,,,,,261096,,169990,169990,199871
+,6416908,IMPRESORA MULTIFUNCIONAL 3 EN 1 DE TINTA,Brother,DCPT536DW,157.0,20.0,Impresoras,Multifuncionales Inkjet,,,,,,,,,,,,261096,,169990,169990,199904
 ,6436885,MAG A650BN,Msi,306-7ZP2B23-CE0,34.54,554.0,Componentes de Sistema,Fuentes de Poder Genéricas,,,,,,,,,,,,,,,,
 ,6437454,Z3700 DUAL MOUSE INALAMBRICO NEGRO,Hp,758A8AA#ABA,11.86,346.0,Dispositivos de Entrada,Mouse,,,,,,,,,,,,,,,,
 ,6442886,MS WS25 4C Std Add Lic WW SW,Hewlett Packard Enterprise,P77105-B21,290.1,4.0,Software,SW Sistemas Operativos Windows,,,,,,,,,,,,,,,,
@@ -579,7 +579,7 @@ pcf_id,ingram_part,description,vendor_name,vendor_part,customer_price,available_
 ,6512210,TONER NEGRO T06,Canon,3526C001,145.3,34.0,Suministros y Medios,Suministros Láser,,,,,,,,,,,,260491,,179990,,197125
 ,6520823,T08K DURABRITE CYAN INK CARTRIDGE,Epson,T08K220,191.4,7.0,Suministros y Medios,Suministros Inyección de Tinta,,,,,,,,,,,,366916,,235385,,248986
 ,6520824,T08K DURABRITE YELLOW INK CARTRIDGE,Epson,T08K420,191.4,5.0,Suministros y Medios,Suministros Inyección de Tinta,,,,,,,,,,,,366915,,235385,,248603
-,6520835,T08K DURABRITE MAGENTA INK CARTRIDGE,Epson,T08K320,191.4,5.0,Suministros y Medios,Suministros Inyección de Tinta,,,,,,,,,,,,366913,,242500,,252506
+,6520835,T08K DURABRITE MAGENTA INK CARTRIDGE,Epson,T08K320,191.4,5.0,Suministros y Medios,Suministros Inyección de Tinta,,,,,,,,,,,,366913,,235385,,249652
 ,6520836,T08K DURABRITE BLACK INK CARTRIDGE,Epson,T08K120,108.7,6.0,Suministros y Medios,Suministros Inyección de Tinta,,,,,,,,,,,,366914,,136233,,142753
 ,6526313,BOTON USB-C GEN 4 (SERIES C Y CX),Barco,R9861600D01C,198.2,5.0,Comunicaciones,Componentes de Audio Conferencia,,,,,,,,,,,,,,,,
 ,6565909,BRAZO P/ MONITOR DOBLE C/PEDESTAL K58271,Kensington,K58271WW,29.1,4.0,Pantallas,"Brazos, Pedestales, Montaje p/Monitores",,,,,,,,,,,,,,,,
@@ -589,7 +589,7 @@ pcf_id,ingram_part,description,vendor_name,vendor_part,customer_price,available_
 ,6594812,SOPORTE DE PARED PARA BARRA BARCO CLICKS,Barco,R8788066K,75.88,2.0,Cámaras y Escáners,Trípodes y Monopiés para Cámaras,,,,,,,,,,,,,,,,
 ,6604226,Cable Ethernet CAT6 Delgado de 15m Negro,Startech.Com,N6PAT15MBKS,17.34,5.0,Cables,Cables y Adaptadores Twisted Pair,,,,,,,,,,,,,,,,
 ,6604489,ULTRACHROME HDX ORANGE CART 350 ML P6000,Epson,T54XA00,114.2,1.0,Suministros y Medios,Suministros Inyección de Tinta,,,,,,,,,,,,373647,,149078,,151849
-,6604490,ULTRACHROME HD LT CYAN CART 350 ML P6000,Epson,T54X500,114.2,1.0,Suministros y Medios,Suministros Inyección de Tinta,,,,,,,,,,,,367069,,154620,,154620
+,6604490,ULTRACHROME HD LT CYAN CART 350 ML P6000,Epson,T54X500,114.2,1.0,Suministros y Medios,Suministros Inyección de Tinta,,,,,,,,,,,,367069,,149078,,151849
 ,6604494,ULTRACHROME HDX GREEN CART 350 ML P6000/,Epson,T54XB00,114.2,1.0,Suministros y Medios,Suministros Inyección de Tinta,,,,,,,,,,,,373687,,149078,,151849
 ,6604495,ULTRACHROME HDX VIOLET CART 350 ML P6000,Epson,T54XD00,114.2,1.0,Suministros y Medios,Suministros Inyección de Tinta,,,,,,,,,,,,373673,,96770,,115266
 ,6605514,KENSINGTON CABLE DE SEGURIDAD SLIM MICRO,Kensington,K60600WW,5.04,1.0,Seguridad Física,Opciones de Seguridad Física y Accs,,,,,,,,,,,,,,,,
@@ -627,11 +627,11 @@ pcf_id,ingram_part,description,vendor_name,vendor_part,customer_price,available_
 ,6789829,IMPRESORA PIXMA G4180,Canon,6704C005,170.9,25.0,Suministros y Medios,Suministros Láser,,,,,,,,,,,,278097,,174990,,233222
 ,6790293,KIT GI-16 PIGM NEGRO + CAB PH-S,Canon,4659C007,83.55,77.0,Suministros y Medios,Suministros Inyección de Tinta,,,,,,,,,,,,,,,,
 ,6795376,SanDisk ExtremePRO MemCard C10U3V30 512G,Sandisk,SDSDXXJ-512G-GSCIN,265.5,4.0,Dispositivos de Almacenamiento,Tarjetas de Memoria Flash,,,,,,,,,,,,408511,,323600,,342604
-,6803760,HD ENTERPRISE 12TB SATA 3.3 512e STANDAR,Toshiba,MG09ACA12TE,526.6,45.0,Dispositivos de Almacenamiento,Discos Duros SATA,,,,,,,,,,,,422896,,589990,,669238
-,6804946,BENQ RE6504 Panel Interactivo 65in Andr,Benq,9H.F9ETK.DE8,858.1,1.0,Dispositivos Audio/Video,Dispositivos Interactivos de Presentació,,,,,,,,,,,,399526,,1088900,,1118436
+,6803760,HD ENTERPRISE 12TB SATA 3.3 512e STANDAR,Toshiba,MG09ACA12TE,526.6,45.0,Dispositivos de Almacenamiento,Discos Duros SATA,,,,,,,,,,,,422896,,589990,,669542
+,6804946,BENQ RE6504 Panel Interactivo 65in Andr,Benq,9H.F9ETK.DE8,858.1,1.0,Dispositivos Audio/Video,Dispositivos Interactivos de Presentació,,,,,,,,,,,,399526,,1088900,,1113366
 ,6807988,Unidad de correa,Brother,BU635CL,48.71,2.0,Impresoras,Upgrades de Impresora,,,,,,,,,,,,,,,,
 ,6811015,AirTag (1 Pack),Apple,MFE94BE/A,22.98,20.0,Comunicaciones,Dispositivos de Navegación/GPS,,,,,,,,,,,,,,,,
-,6812189,THINKPAD DUAL-MODE WIRELESS ANC FOLDABLE,Lenovo,4XD1T60925,157.9,40.0,Dispositivos Audio/Video,Cintillos y Audífonos para PCs,,,,,,,,,,,,430088,,201414,,208021
+,6812189,THINKPAD DUAL-MODE WIRELESS ANC FOLDABLE,Lenovo,4XD1T60925,157.9,40.0,Dispositivos Audio/Video,Cintillos y Audífonos para PCs,,,,,,,,,,,,430088,,201414,,209378
 ,6813932,CISCO CATALYST 9130AX SERIES,Cisco,C9130AXI-A,2159.0,2.0,Dispositivos de Red,Access Points (AP) inalámbricos,,,,,,,,,,,,422509,,2696916,,2771315
 ,6813934,2.4 GHZ 3DBI/5 GHZ 5DBI LOW PROFILE ANTE,Cisco,AIR-ANT2535SDW-RS=,68.55,33.0,Dispositivos de Red,Antenas y Amplificadores de Señal,,,,,,,,,,,,,,,,
 ,6814198,KENSINGTON CABLE DE SEGURIDAD UNIVERSAL,Kensington,K63389WW,21.04,25.0,Seguridad Física,Dispositivos Anti-Robo,,,,,,,,,,,,,,,,
@@ -669,7 +669,7 @@ pcf_id,ingram_part,description,vendor_name,vendor_part,customer_price,available_
 ,6836155,Kit Destornilladores PrecisiOn 7 piezas,Startech.Com,CTK100P,18.55,13.0,Protección Eléctrica y Racks,Componentes Rack,,,,,,,,,,,,,,,,
 ,6836156,Caja Disco SATA de 25 para Bahia de 35,Startech.Com,25SAT35HDD,34.28,35.0,Dispositivos de Almacenamiento,Componentes para Racks y Cajas de Discos,,,,,,,,,,,,,,,,
 ,6836157,Tubo 1.5g Pasta Termica Oxido de Metal,Startech.Com,SILVGREASE1,6.28,12.0,Componentes de Sistema,Componentes de Tarjetas Madre,,,,,,,,,,,,,,,,
-,6836159,57416 10GBASE-T 2xPCIe E Adapter,Lenovo,7ZT7A00496,483.0,5.0,Dispositivos de Red,Tarjetas de Red Ethernet,,,,,,,,,,,,385867,,493990,,596711
+,6836159,57416 10GBASE-T 2xPCIe E Adapter,Lenovo,7ZT7A00496,483.0,5.0,Dispositivos de Red,Tarjetas de Red Ethernet,,,,,,,,,,,,385867,,493990,,592735
 ,6836171,"SR630 V4 16C 32GB 1x480GB RAID 940, 1GbE",Lenovo,7DG9A03CLA,7531.0,1.0,Computadores Servidores y Notebooks,Servidores en Rack,,,,,,,,,,,,,,,,
 ,6836180,KENSINGTON MOUSE PAD WRIST PILLOW AZUL,Kensington,L57803US,4.18,33.0,Equipamiento de Oficina,"Mousepads, Apoyamuñecas y Descanso",,,,,,,,,,,,,,,,
 ,6836912,2.4 GHZ 2 DBI/5 GHZ 4 DBI DIPOLE ANT WHI,Cisco,AIR-ANT2524DW-R=,38.55,30.0,Dispositivos de Red,Antenas y Amplificadores de Señal,,,,,,,,,,,,,,,,
@@ -762,7 +762,7 @@ pcf_id,ingram_part,description,vendor_name,vendor_part,customer_price,available_
 ,6841930,KVM Switch - HDMI - 4k 60Hz,Startech.Com,SV211HDUA4K,136.1,3.0,Dispositivos de Entrada/Salida,KVMs y Componentes,,,,,,,,,,,,,,,,
 ,6841931,3FT VERTICAL FINGER DUCT CABLE ORGANIZER,Startech.Com,CMVER20UF,74.15,10.0,Cables,Administración para Cables,,,,,,,,,,,,,,,,
 ,6841932,Gigabit Fiber SFP Transceiver SM LC 20km,Startech.Com,SFPG1320C,57.06,12.0,Dispositivos de Red,Transceivers,,,,,,,,,,,,,,,,
-,6841934,2-Port 10G Fiber Network Card- Open SFP+,Startech.Com,PEX20000SFPI,560.8,5.0,Dispositivos de Entrada/Salida,Dispositivos de Conectividad Firewire,,,,,,,,,,,,400521,,712011,,727934
+,6841934,2-Port 10G Fiber Network Card- Open SFP+,Startech.Com,PEX20000SFPI,560.8,5.0,Dispositivos de Entrada/Salida,Dispositivos de Conectividad Firewire,,,,,,,,,,,,400521,,712511,,728861
 ,6841935,Thermal Paste High PerformancePack of 5,Startech.Com,SILV5-THERMAL-PASTE,24.79,6.0,Componentes de Sistema,Componentes de Tarjetas Madre,,,,,,,,,,,,,,,,
 ,6841936,Secure Tablet Stand/Mount - 7.9-13 inch,Startech.Com,SECTBLTDT,129.6,6.0,Computadores Servidores y Notebooks,Accesorios para Tablet PCs,,,,,,,,,,,,,,,,
 ,6841937,USB-C TO ETHERNET ADAPTER GBE ADAPTER,Startech.Com,US1GC30B2,20.36,59.0,Cables,Cables y Adaptadores USB,,,,,,,,,,,,401526,,27460,,28725
@@ -771,12 +771,12 @@ pcf_id,ingram_part,description,vendor_name,vendor_part,customer_price,available_
 ,6841940,USB C Multiport Adapter Dual 4K HDMI PD,Startech.Com,102B-USBC-MULTIPORT,116.0,9.0,Computadores Servidores y Notebooks,Dockings y Pedestales p/Notebooks,,,,,,,,,,,,,,,,
 ,6846053,CARTUCHO NEGRO SUPER ALTO RENDIMIENTO,Brother,LC506XXLBKS,55.42,2.0,Suministros y Medios,Suministros Inyección de Tinta,,,,,,,,,,,,398668,,71439,,76529
 ,6846060,CARTUCHO MAGENTA SUPER ALTO RENDIMIENTO,Brother,LC506XXLMS,33.14,6.0,Suministros y Medios,Suministros Inyección de Tinta,,,,,,,,,,,,398673,,42500,,45837
-,6846061,CARTUCHO AMARILLO SUPER ALTO RENDIMIENTO,Brother,LC506XXLYS,33.14,6.0,Suministros y Medios,Suministros Inyección de Tinta,,,,,,,,,,,,398665,,42500,,44992
+,6846061,CARTUCHO AMARILLO SUPER ALTO RENDIMIENTO,Brother,LC506XXLYS,33.14,6.0,Suministros y Medios,Suministros Inyección de Tinta,,,,,,,,,,,,398665,,42500,,45935
 ,6849492,GRIP PARA CAMARA COMPACTA,Gopro,AGGRP-001,77.63,20.0,Cámaras y Escáners,Kits de Accesorios para Cámaras,,,,,,,,,,,,,,,,
 ,6850418,Universal Adhesive Mount 2-Pack,Gopro,AACFT-011,11.57,36.0,Cámaras y Escáners,Trípodes y Monopiés para Cámaras,,,,,,,,,,,,,,,,
 ,6854282,SanDisk Ultra SDHC SDXC UHSI C10 U1 32GB,Sandisk,SDSDUGN-032G-GN6IN,32.69,78.0,Dispositivos de Almacenamiento,Tarjetas de Memoria Flash,,,,,,,,,,,,408513,,42494,,44471
 ,6854927,TECLADO INALAM ERGO RECARGAB NG K75493ES,Kensington,K75493ES,28.32,15.0,Dispositivos de Entrada,Teclados,,,,,,,,,,,,385859,,36583,,38045
-,6854940,AUDIFONO CLASICO EQ NEGRO 3.5MM K97602,Kensington,K97602WWAB,7.94,45.0,Comunicaciones,Accesorios y Cables para Cintillos,,,,,,,,,,,,401503,,10354,,11759
+,6854940,AUDIFONO CLASICO EQ NEGRO 3.5MM K97602,Kensington,K97602WWAB,7.94,45.0,Comunicaciones,Accesorios y Cables para Cintillos,,,,,,,,,,,,401503,,10354,,11682
 ,6855250,Camara Web Plug & Play UHD 4K 30fps 8.28,Benq,5A.F7S14.005,329.8,1.0,Cámaras y Escáners,Cámaras Web,,,,,,,,,,,,,,,,
 ,6855416,DisplayPort to HDMI Adapter - 4K 60Hz,Startech.Com,DP2HD4K60S,45.6,48.0,Cables,Cables y Adaptadores de Audio + Video,,,,,,,,,,,,,,,,
 ,6855418,5m High Speed HDMI Cable - HDMI - M/M,Startech.Com,HDMM5M,21.84,3.0,Dispositivos Audio/Video,Cables de Proyector,,,,,,,,,,,,,,,,
@@ -800,7 +800,7 @@ pcf_id,ingram_part,description,vendor_name,vendor_part,customer_price,available_
 ,6855454,Card - 1 Port RS232 Serial Adapter PCIe,Startech.Com,PEX1S953LP,52.22,8.0,Dispositivos de Entrada/Salida,Tarjetas Seriales,,,,,,,,,,,,,,,,
 ,6855455,1m Black Snagless Cat6 UTP Patch Cable,Startech.Com,N6PATC1MBK,3.64,9.0,Cables,Cables y Adaptadores Fibra Optica,,,,,,,,,,,,,,,,
 ,6855456,6ft 2m Certified HDMI 2.1 Cable - 8K/4K,Startech.Com,HDMM21V2M,25.54,2.0,Cables,Cables y Adaptadores de Audio + Video,,,,,,,,,,,,,,,,
-,6855457,USB 3.0 to Ethernet Adapter,Startech.Com,USB31000S,31.83,26.0,Cables,Cables y Adaptadores USB,,,,,,,,,,,,382317,,36129,,51616
+,6855457,USB 3.0 to Ethernet Adapter,Startech.Com,USB31000S,31.83,26.0,Cables,Cables y Adaptadores USB,,,,,,,,,,,,382317,,36129,,49947
 ,6855458,Mini DisplayPort 1.2 to HDMI 4K Adap. W.,Startech.Com,MDP2HD4KSW,29.77,14.0,Cables,Cables y Adaptadores de Audio + Video,,,,,,,,,,,,,,,,
 ,6855459,1m Blue Snagless Cat6 UTP Patch Cable,Startech.Com,N6PATC1MBL,3.64,19.0,Cables,Cables y Adaptadores Fibra Optica,,,,,,,,,,,,,,,,
 ,6855461,11 Piece PC Computer Tool Kit,Startech.Com,CTK200,23.26,5.0,Protección Eléctrica y Racks,Componentes Rack,,,,,,,,,,,,,,,,
@@ -959,7 +959,7 @@ pcf_id,ingram_part,description,vendor_name,vendor_part,customer_price,available_
 ,6881838,2M CABLE USB C TO HDMI 4K60HZ - BLACK,Startech.Com,CDP2HD2MBNL,40.87,2.0,Cables,Cables y Adaptadores de Video,,,,,,,,,,,,,,,,
 ,6881839,EXTENDER - HDMI TO CAT6 CONVERTER,Startech.Com,ST121HD20V,160.3,3.0,Dispositivos de Entrada/Salida,Conmutadores y Extensores Serial/Paralel,,,,,,,,,,,,,,,,
 ,6881840,1M (3FT) USB 3.1 USB-C TO USB-A CABLE,Startech.Com,USB31AC1M,13.12,4.0,Cables,Cables y Adaptadores USB,,,,,,,,,,,,,,,,
-,6881841,DUAL PORT PCIE GIGABIT NETWORK CARD,Startech.Com,ST2000SPEXI,177.7,3.0,Dispositivos de Entrada/Salida,Dispositivos de Conectividad Firewire,,,,,,,,,,,,387825,,219771,,228611
+,6881841,DUAL PORT PCIE GIGABIT NETWORK CARD,Startech.Com,ST2000SPEXI,177.7,3.0,Dispositivos de Entrada/Salida,Dispositivos de Conectividad Firewire,,,,,,,,,,,,387825,,219759,,228608
 ,6881843,3FT USB C TO HDMI CABLE 4K 60HZ HDR10,Startech.Com,CDP2HDMM1MH,24.78,7.0,Cables,Cables y Adaptadores de Video,,,,,,,,,,,,,,,,
 ,6881844,6IN USB 3.1 GEN 1 USB-C TO USB-A ADAPTER,Startech.Com,USB31CAADP,12.99,5.0,Cables,Cables y Adaptadores USB,,,,,,,,,,,,,,,,
 ,6881845,M.2 NGFF SSD TO SATA ADAPTER CONVERTER,Startech.Com,SAT32M225,23.25,4.0,Dispositivos de Almacenamiento,Hardware de montaje de Discos,,,,,,,,,,,,,,,,
@@ -992,7 +992,7 @@ pcf_id,ingram_part,description,vendor_name,vendor_part,customer_price,available_
 ,6889308,22U 36IN KNOCK-DOWN SERVER RACK CABINET,Startech.Com,RK2236BKF,960.4,2.0,Protección Eléctrica y Racks,Racks,,,,,,,,,,,,,,,,
 ,6889309,2 Port Dual Monitor HDMI KVM Switch 4K60,Startech.Com,SV231DHU34K6,416.1,6.0,Dispositivos de Entrada/Salida,KVMs y Componentes,,,,,,,,,,,,,,,,
 ,6889311,USB Audio Adapter Sound Card,Startech.Com,ICUSBAUDIO7D,46.83,5.0,Componentes de Sistema,Tarjetas de Sonido Externas,,,,,,,,,,,,,,,,
-,6889312,USB to Ethernet Adapter - USB 3.0/3.2 US,Startech.Com,USB31000S2,28.1,3.0,Dispositivos de Almacenamiento,Adaptadores iSCSI,,,,,,,,,,,,382317,,36129,,51616
+,6889312,USB to Ethernet Adapter - USB 3.0/3.2 US,Startech.Com,USB31000S2,28.1,3.0,Dispositivos de Almacenamiento,Adaptadores iSCSI,,,,,,,,,,,,382317,,36129,,49947
 ,6889313,Cable Management Sleeve Wire Wraps Cable,Startech.Com,WKSTNCMFLX,18.43,9.0,Cables,Herramientas y Kits,,,,,,,,,,,,,,,,
 ,6889314,USB C to DisplayPort Adapter 8K/4K 60Hz,Startech.Com,CDP2DPEC,18.27,8.0,Cables,Cables y Adaptadores de Audio,,,,,,,,,,,,,,,,
 ,6889315,USB-C MULTIPORT ADAPTER HDMI/VGA HUB,Startech.Com,DKT31CVHPD3,52.13,3.0,Computadores Servidores y Notebooks,Dockings y Pedestales p/Notebooks,,,,,,,,,,,,,,,,
